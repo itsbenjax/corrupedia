@@ -1,0 +1,14 @@
+# Corrupedia
+
+**¿Adónde fue la plata de mi comuna?** Corrupedia busca que cualquier persona pueda elegir una comuna de Chile, ver qué compró su municipalidad, por cuánto se adjudicó la compra y a qué proveedor. Desde cada ficha podrá abrir el documento oficial y comprobar los datos.
+
+Para InfraFuturo Chile 2026, la demo se limitará a una comuna y una muestra pequeña de contratos verificables. El alcance es la contratación municipal. Para informar cuánto se pagó, hará falta evidencia específica del pago.
+
+## Documentación del equipo
+
+- [MVP y recorrido de la demo](docs/mvp.md) — qué verá una persona en el mapa, en la lista y en la ficha.
+- [Fuentes candidatas](docs/fuentes.md) — dónde buscar contratos y límites comunales, y qué falta verificar.
+- [Metodología](docs/metodologia.md) — cómo respaldar cada dato y tratar los montos y la información personal.
+- [Cómo contribuir](CONTRIBUTING.md) — proponer una fuente, dividir el trabajo y preparar un pull request.
+
+El proyecto se prepara en privado con la intención de abrir su código. El equipo aún debe acordar la licencia. En esta etapa el repositorio contiene la documentación de diseño.
