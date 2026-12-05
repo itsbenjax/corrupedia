@@ -22,7 +22,7 @@ Tu trabajo ahora es dejar tu puesto conectado y probar el sistema hasta que func
    - Activa el hook: `git config core.hooksPath .githooks`.
 
 2. LINEAR
-   - El proyecto trae el servidor MCP de Linear en `.mcp.json`. Si no ves herramientas de Linear, pídeme aprobar el servidor y autenticarme con `/mcp` → linear (requiere sesión interactiva). Si .mcp.json no carga, ejecuta `claude mcp add --transport http linear https://mcp.linear.app/mcp`.
+   - El proyecto trae el servidor MCP de Linear en `.mcp.json`. Comprueba su estado con `claude mcp list`. Si dice «Pending approval», pídeme abrir `claude` en esta carpeta y aprobarlo. Si dice «Needs authentication», pídeme ejecutar `/mcp` → linear e iniciar sesión. Ambas cosas requieren una sesión interactiva, se hacen una vez por computador y después hay que reiniciar la sesión para que aparezcan las herramientas. Si .mcp.json no carga, ejecuta `claude mcp add --transport http linear https://mcp.linear.app/mcp`.
    - Lista los equipos de Linear y pregúntame cuál usa Corrupedia. Anota su prefijo de IDs (por ejemplo COR).
    - Crea un issue en ese equipo con el título «Prueba protocolo de agentes: <login>», asignado a mí y en estado In Progress.
    - Revisa si Linear tiene la integración de GitHub conectada con este repo. Si no puedes comprobarlo, avísame: un admin de Linear debe activarla en Settings → Integrations → GitHub.
@@ -65,4 +65,4 @@ Reglas: nunca hagas push directo a main, nunca pongas credenciales ni datos pers
 ## Requisitos que dependen de una persona
 
 - **Linear**: cada integrante autentica el servidor MCP con `/mcp` en una sesión interactiva. Un admin de Linear conecta una vez la integración de GitHub con este repositorio.
-- **GitHub Actions**: el workflow «Protocolo de commits» terminó en `startup_failure` en el pull request #2. El dueño del repositorio debe revisar en Settings → Actions que Actions esté habilitado y que la cuenta tenga minutos disponibles.
+- **GitHub Actions**: el workflow «Protocolo de commits» no arranca. GitHub responde `The job was not started because your account is locked due to a billing issue.` El dueño del repositorio (`itsbenjax`) debe resolver la facturación en github.com/settings/billing. Mientras tanto, el hook local de cada computador sigue validando los commits.
