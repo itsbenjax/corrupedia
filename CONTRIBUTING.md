@@ -16,4 +16,4 @@ Abre un issue con el título «Fuente propuesta — organismo y recurso». Indic
 
 ## Aportar por pull request
 
-Crea una rama desde `main` y limita el cambio a la tarea elegida. Abre un pull request hacia `main`, enlaza el issue si existe y explica qué cambió, cómo lo comprobaste y qué sigue pendiente. Para cambios de datos, incluye las referencias que otra persona necesitará para repetir la verificación según la [metodología](docs/metodologia.md).
+Crea una rama desde `main` y limita el cambio a la tarea elegida. Cada commit lleva los trailers del protocolo de agentes (`Agente`, `Estado`, `Siguiente`), descrito en [AGENTS.md](AGENTS.md); las personas que hacen commit sin agente firman como `humano@<usuario>`. Abre un pull request hacia `main`, enlaza el issue si existe y explica qué cambió, cómo lo comprobaste y qué sigue pendiente. Para cambios de datos, incluye las referencias que otra persona necesitará para repetir la verificación según la [metodología](docs/metodologia.md).
