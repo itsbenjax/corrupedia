@@ -51,13 +51,20 @@ def proyectar(bloque):
     salida = io.StringIO()
     w = csv.writer(salida, lineterminator="\n")
     w.writerow(("cut", *CAMPOS))
+    padron = Path(__file__).resolve().parents[2] / "territorio/padrones/padron.csv"
+    with padron.open(encoding="utf-8", newline="") as f:
+        municipios = {v["municipio_cut"]: v["municipalidad"].upper() for v in csv.DictReader(f)}
     for r in registros:
         if None in r or None in r.values() or not r["EBI_INS_RESPONSABLE"].startswith("MUNICIPALIDAD DE "):
             continue
         comuna = re.fullmatch(r"(\d{4,5})(?:\.0)?", r["CMN_CLAVE"])
         if not comuna or r["EBI_ANO_POSTULA"] != "2026":
             continue
-        w.writerow([comuna[1].zfill(5), *(r[k] for k in CAMPOS)])
+        cut = comuna[1].zfill(5)
+        responsable = r["EBI_INS_RESPONSABLE"].split(" REGION DE ", 1)[0].strip()
+        if responsable != municipios.get(cut):
+            raise ValueError("Cotejar CUT de localización y nombre del municipio responsable: " + cut)
+        w.writerow([cut, *(r[k] for k in CAMPOS)])
     return salida.getvalue().encode()
 
 

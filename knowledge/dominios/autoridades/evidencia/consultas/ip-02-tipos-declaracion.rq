@@ -1,0 +1,7 @@
+#! columnas="tipo","etiqueta" minimo=5
+# InfoProbidad · vocabulario de tipos de declaración
+PREFIX dip: <http://datos.cplt.cl/ontologias/infoprobidad/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?tipo ?etiqueta
+FROM <http://datos.cplt.cl/datos/infoprobidad/>
+WHERE { ?tipo a dip:TipoDeclaracion ; rdfs:label ?etiqueta } ORDER BY ?tipo

@@ -1,0 +1,6 @@
+#! columnas="clase","n" minimo=10
+# InfoProbidad · conteo de instancias por clase (agregado)
+SELECT ?clase (COUNT(?s) AS ?n)
+FROM <http://datos.cplt.cl/datos/infoprobidad/>
+WHERE { ?s a ?clase }
+GROUP BY ?clase ORDER BY DESC(?n) ?clase LIMIT 80

@@ -1,0 +1,21 @@
+#! columnas="declaracion","tipo","fechaDeclaracion","fechaAsuncion","fechaCese","organismoFuente","cargo","ultimaDelDeclarante" minimo=1
+# InfoProbidad · declaraciones con cargo ALCALDE (cargo_226) en la institución piloto (institucion_444).
+# Solo el hecho de declarar: tipo, fechas, cargo y organismo fuente. No se proyecta el nombre, el identificador
+# de persona (dip:declaracionDe), el identificador interno de la fuente ni contenido patrimonial, familiar,
+# de domicilio, estado civil, profesión, régimen patrimonial o remuneración.
+PREFIX dip: <http://datos.cplt.cl/ontologias/infoprobidad/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?declaracion ?tipo ?fechaDeclaracion ?fechaAsuncion ?fechaCese ?organismoFuente ?cargo ?ultimaDelDeclarante
+FROM <http://datos.cplt.cl/datos/infoprobidad/>
+WHERE {
+  ?declaracion a dip:Declaracion ;
+     dip:perteneceA <http://datos.cplt.cl/datos/infoprobidad/institucion_444> ;
+     dip:poseeCargo <http://datos.cplt.cl/datos/infoprobidad/cargo_226> .
+  <http://datos.cplt.cl/datos/infoprobidad/cargo_226> rdfs:label ?cargo .
+  OPTIONAL { ?declaracion dip:tipoDeclaracion ?t . ?t rdfs:label ?tipo }
+  OPTIONAL { ?declaracion dip:fechaDeclaracion ?fechaDeclaracion }
+  OPTIONAL { ?declaracion dip:fechaAsuncion ?fechaAsuncion }
+  OPTIONAL { ?declaracion dip:fechaCeseCargo ?fechaCese }
+  OPTIONAL { ?declaracion dip:organismoFuente ?of . ?of rdfs:label ?organismoFuente }
+  OPTIONAL { ?declaracion dip:ultimaDecDeclarante ?ultimaDelDeclarante }
+} ORDER BY ?fechaDeclaracion ?declaracion

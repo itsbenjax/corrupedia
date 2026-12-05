@@ -1,0 +1,11 @@
+#! columnas="institucion","etiqueta","codigo","tipo" minimo=1
+# InfoProbidad · institución piloto por código oficial IDORPortal (no por nombre)
+PREFIX dip: <http://datos.cplt.cl/ontologias/infoprobidad/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?institucion ?etiqueta ?codigo ?tipo
+FROM <http://datos.cplt.cl/datos/infoprobidad/>
+WHERE {
+  ?institucion a dip:Institucion ; dip:IDORPortal ?codigo ; rdfs:label ?etiqueta .
+  OPTIONAL { ?institucion dip:tipoInstitucion ?t . ?t rdfs:label ?tipo }
+  FILTER(STR(?codigo) = "mu228")
+} ORDER BY ?institucion

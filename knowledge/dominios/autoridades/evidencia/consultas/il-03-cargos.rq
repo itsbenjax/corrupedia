@@ -1,0 +1,10 @@
+#! columnas="cargo","etiqueta" minimo=10
+# InfoLobby · vocabulario de cargos de sujetos pasivos
+PREFIX cplt: <https://datosinfolobby.cplt.cl/ontologia/cplt#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?cargo ?etiqueta
+FROM <https://datosinfolobby.cplt.cl/infolobby>
+WHERE { ?cargo a cplt:Cargo ; rdfs:label ?etiqueta } ORDER BY ?cargo

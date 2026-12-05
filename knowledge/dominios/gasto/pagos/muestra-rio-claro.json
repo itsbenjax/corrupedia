@@ -1,0 +1,45 @@
+{
+  "id": "07108-840405-8-LP23-ep1",
+  "fecha_consulta": "2026-12-05",
+  "cut": "07108",
+  "sistema": "Mercado Público",
+  "organo_comprador": "Municipalidad de Río Claro",
+  "proveedor": "Constructora Limay SpA",
+  "codigo_licitacion": "840405-8-LP23",
+  "codigo_oc": "840405-21-SE23",
+  "acto_aprobatorio_contrato": {
+    "folio": "3910",
+    "fecha": "2023-11-22"
+  },
+  "referencia_orden_de_pago": {
+    "fuente": "gasto-pagos-rio-claro-acta-107",
+    "selector": "p. 29, glosa bajo Correspondiente a y bloque Comprobante de Egreso",
+    "folio": "1406",
+    "fecha": "2024-05-29",
+    "ejercicio_acto": "2024",
+    "etapa": "decreto de pago observado",
+    "estado_de_pago": "1",
+    "factura_folio": "52",
+    "factura_fecha": "2024-01-24",
+    "observacion_selector": "pp. 27–28, oficio de Control Interno sobre el decreto 1406"
+  },
+  "contraste_ocds": {
+    "fuente": "gasto-pagos-chilecompra-840405-8-lp23",
+    "selector": "records[0].compiledRelease",
+    "ocid": "ocds-70d2nz-840405-8-LP23",
+    "release": "e617c74d-840405-8-LP23",
+    "comprador_original": "I MUNICIPALIDAD DE RIO CLARO | SECPLAN",
+    "objeto_original": "CONSTRUCCIÓN CANCHA DE FUTBOL C.D. MAITENES COMUN",
+    "contratos_en_release": 0
+  },
+  "alcance_busqueda_pago": {
+    "fuente": "gasto-pagos-rio-claro-acta-107",
+    "fecha_sesion": "2024-06-11",
+    "selector": "pp. 27–32, oficio, decreto observado y antecedentes municipales sobre el estado de pago 1",
+    "resultado": "El decreto identifica OC y estado de pago. Falta un egreso ejecutado con folio y fecha comprobables y vinculado al acto o a un sustituto."
+  },
+  "estado_pago": "Pago no verificado",
+  "total_pagado": null,
+  "egreso_ejecutado": null,
+  "pagos": []
+}

@@ -1,0 +1,22 @@
+#! columnas="codigo","registro","cargoCodificado","descripcion","inicio","termino","registradoPor","fechaRegistro","ficha" minimo=1
+# InfoLobby · registro de sujeto pasivo MU228758074 (selector fijo). Solo campos de función pública.
+# No se proyecta el nombre, la nacionalidad ni el identificador de persona (cplt:correspondeA).
+PREFIX cplt: <https://datosinfolobby.cplt.cl/ontologia/cplt#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?codigo (?pas AS ?registro) ?cargoCodificado ?descripcion ?inicio ?termino ?registradoPor ?fechaRegistro ?ficha
+FROM <https://datosinfolobby.cplt.cl/infolobby>
+WHERE {
+  ?m a cplt:MembershipPasivo ;
+     org:organization <https://datosinfolobby.cplt.cl/infolobby/institucion/mu228> ;
+     org:member ?pas ; org:role ?r ; org:memberDuring ?i .
+  ?pas cplt:codigoURI ?codigo ; cplt:registradoPor ?registradoPor .
+  FILTER(STR(?codigo) = "MU228758074")
+  ?r rdfs:label ?cargoCodificado .
+  ?i time:hasBeginning ?b . ?b time:inXSDDateTime ?inicio .
+  OPTIONAL { ?i time:hasEnd ?e . ?e time:inXSDDateTime ?termino }
+  OPTIONAL { ?pas cplt:descripcion ?descripcion }
+  OPTIONAL { ?pas cplt:fechaRegistro ?fechaRegistro }
+  OPTIONAL { ?pas cplt:uriFicha ?ficha }
+} ORDER BY ?inicio

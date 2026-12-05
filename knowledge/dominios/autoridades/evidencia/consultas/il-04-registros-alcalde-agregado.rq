@@ -1,0 +1,19 @@
+#! columnas="descripcion","registros","primerInicio","ultimoTermino" minimo=1
+# InfoLobby · registros con cargo "Alcalde" (cargo/11) en la institución piloto, agregados por descripción.
+# Muestra que el cargo codificado mezcla titulares y subrogantes. Sin nombres ni identificadores de persona.
+PREFIX cplt: <https://datosinfolobby.cplt.cl/ontologia/cplt#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?descripcion (COUNT(DISTINCT ?pas) AS ?registros) (MIN(?inicio) AS ?primerInicio) (MAX(?termino) AS ?ultimoTermino)
+FROM <https://datosinfolobby.cplt.cl/infolobby>
+WHERE {
+  ?m a cplt:MembershipPasivo ;
+     org:organization <https://datosinfolobby.cplt.cl/infolobby/institucion/mu228> ;
+     org:role <https://datosinfolobby.cplt.cl/infolobby/cargo/11> ;
+     org:member ?pas ; org:memberDuring ?i .
+  ?i time:hasBeginning/time:inXSDDateTime ?inicio .
+  OPTIONAL { ?i time:hasEnd/time:inXSDDateTime ?termino }
+  OPTIONAL { ?pas cplt:descripcion ?descripcion }
+} GROUP BY ?descripcion ORDER BY ?descripcion

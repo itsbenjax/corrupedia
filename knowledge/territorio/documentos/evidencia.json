@@ -1,0 +1,1469 @@
+{
+  "fecha": "2026-12-05",
+  "registros": {
+    "documentos-alto-hospicio-1841": {
+      "id": "documentos-alto-hospicio-1841",
+      "cut": "01107",
+      "familia": "actos",
+      "organismo": "Municipalidad de Alto Hospicio",
+      "formato": "html",
+      "metodo": "GET HTTPS",
+      "entrada": "https://maho.cl/web/",
+      "endpoint": "https://www.bcn.cl/leychile/navegar?idNorma=1045542",
+      "periodo": "2012-10-10",
+      "granularidad": "Decreto alcaldicio",
+      "paginacion": "Documento HTML individual",
+      "localizador": "Candidato | Decreto 1841/2012, vistos y parte resolutiva. Acuerdo 117 de la sesión del 12 de junio de 2012 sobre exenciones del aseo domiciliario. | robots respondió HTML",
+      "limites": "robots respondió HTML",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.bcn.cl/robots.txt",
+          "http": 301
+        },
+        {
+          "robots": "https://www.bcn.cl/portal/",
+          "http": 200
+        }
+      ],
+      "motivo": "robots respondió HTML",
+      "estado": "restringida"
+    },
+    "documentos-alto-hospicio-9142": {
+      "id": "documentos-alto-hospicio-9142",
+      "cut": "01107",
+      "familia": "actos",
+      "organismo": "Municipalidad de Alto Hospicio",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://maho.cl/web/municipalidad/decretos-municipales/",
+      "endpoint": "https://www.maho.cl/categorias2025/7-actos%20y%20resol/1-actos%20ef%20gral/ord%20y%20regl/Adj%20ord/DECRETO%20ALC%20N%209142%20-%202023%20modificacion%20ord%20escombros.pdf",
+      "periodo": "2023-12-13",
+      "granularidad": "Decreto alcaldicio",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "P. 1, Decreto 9142/2023, parte expositiva y resolutiva. Modifica la ordenanza sobre transporte de desechos; Acuerdo 330, sesión del 12 de diciembre de 2023.",
+      "marcas": {
+        "1": [
+          "municipalidad de alto hospicio",
+          "9 142",
+          "13 de diciembre de 2023",
+          "12 de diciembre de 2023",
+          "escombros",
+          "330"
+        ]
+      },
+      "limites": "PDF acotado a 2.250 KiB en memoria; OCR de la primera página.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [
+        "1"
+      ],
+      "limite_kib": 2250,
+      "consultas": [
+        {
+          "robots": "https://www.maho.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://www.maho.cl/categorias2025/7-actos%20y%20resol/1-actos%20ef%20gral/ord%20y%20regl/Adj%20ord/DECRETO%20ALC%20N%209142%20-%202023%20modificacion%20ord%20escombros.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.maho.cl/categorias2025/7-actos%20y%20resol/1-actos%20ef%20gral/ord%20y%20regl/Adj%20ord/DECRETO%20ALC%20N%209142%20-%202023%20modificacion%20ord%20escombros.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de alto hospicio",
+            "9 142",
+            "13 de diciembre de 2023",
+            "12 de diciembre de 2023",
+            "escombros",
+            "330"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-huara-planta-1": {
+      "id": "documentos-huara-planta-1",
+      "cut": "01404",
+      "familia": "actos",
+      "organismo": "Municipalidad de Huara",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://imhuara.cl/",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/12/16/43727/01/2421839.pdf",
+      "periodo": "2023-03-08; publicación 2023-12-16",
+      "granularidad": "Reglamento municipal",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "Candidato | CVE 2421839, p. 1, Reglamento 1/2023 y vistos. Dispone fijar la planta de la Municipalidad de Huara. | límite de tamaño",
+      "limites": "límite de tamaño",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.diariooficial.interior.gob.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/12/16/43727/01/2421839.pdf",
+          "http": 200
+        }
+      ],
+      "motivo": "límite de tamaño",
+      "estado": "descubierta"
+    },
+    "documentos-antofagasta-ordenanza-2": {
+      "id": "documentos-antofagasta-ordenanza-2",
+      "cut": "02101",
+      "familia": "actos",
+      "organismo": "Municipalidad de Antofagasta",
+      "formato": "html",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.municipalidaddeantofagasta.cl",
+      "endpoint": "https://www.bcn.cl/leychile/Navegar?idNorma=1029532",
+      "periodo": "Publicación 2011-09-10",
+      "granularidad": "Ordenanza municipal",
+      "paginacion": "Documento HTML individual",
+      "localizador": "Candidato | Ordenanza 2, visto 3 y cuerpo. El certificado 343 registra la aprobación del Concejo en sesión 18 del 15 de junio de 2011 para reglamentar la entrega de fondos a personas jurídicas. | robots respondió HTML",
+      "limites": "robots respondió HTML",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.bcn.cl/robots.txt",
+          "http": 301
+        },
+        {
+          "robots": "https://www.bcn.cl/portal/",
+          "http": 200
+        }
+      ],
+      "motivo": "robots respondió HTML",
+      "estado": "restringida"
+    },
+    "documentos-antofagasta-ordenanza-3": {
+      "id": "documentos-antofagasta-ordenanza-3",
+      "cut": "02101",
+      "familia": "actos",
+      "organismo": "Municipalidad de Antofagasta",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.municipalidaddeantofagasta.cl",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/03/05/44392/01/2773103.pdf",
+      "periodo": "2025-10-09; publicación 2026-03-05",
+      "granularidad": "Ordenanza municipal",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "CVE 2773103, p. 1, Ordenanza 3, vistos y artículos 1–2. Regula la separación de residuos de envases y embalajes. Certificado 538/2025, sesión 25 del 2 de septiembre de 2025.",
+      "marcas": {
+        "1": [
+          "municipalidad de antofagasta",
+          "9 de octubre de 2025",
+          "envases y embalajes",
+          "538 2025",
+          "2 de septiembre de 2025"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/03/05/44392/01/2773103.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/03/05/44392/01/2773103.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de antofagasta",
+            "9 de octubre de 2025",
+            "envases y embalajes",
+            "538 2025",
+            "2 de septiembre de 2025"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-antofagasta-cuenta-2025": {
+      "id": "documentos-antofagasta-cuenta-2025",
+      "cut": "02101",
+      "familia": "cuenta_publica",
+      "organismo": "Municipalidad de Antofagasta",
+      "formato": "pdf",
+      "metodo": "GET HTTPS con rangos",
+      "entrada": "https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica/4545-balance-de-gestion-financiera-y-cuenta-publica-2025",
+      "endpoint": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+      "periodo": "Gestión 2025",
+      "granularidad": "Cuenta pública anual",
+      "paginacion": "Páginas PDF 100, 101",
+      "localizador": "Candidato | Pp. 100–101, Dirección de Secretaría Municipal y Oficina de Concejo Municipal. Enumera actividades y actos emitidos en 2025. | presupuesto de bytes agotado",
+      "limites": "presupuesto de bytes agotado",
+      "alternativa": "Pedir a Secretaría Municipal el capítulo de actos y fiscalización en un archivo independiente. Localizador PDF pp. 100–101.",
+      "consultas": [
+        {
+          "robots": "https://www.municipalidaddeantofagasta.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "0-65535"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "14090240-14155775"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "720896-786431"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "65536-131071"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "131072-196607"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "196608-262143"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "262144-327679"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "327680-393215"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "393216-458751"
+        },
+        {
+          "recurso": "https://www.municipalidaddeantofagasta.cl/images/phocadownload/cuenta-publica/cuenta_publica_2025.pdf",
+          "http": 206,
+          "rango": "458752-524287"
+        }
+      ],
+      "motivo": "presupuesto de bytes agotado",
+      "estado": "descubierta"
+    },
+    "documentos-chanaral-373": {
+      "id": "documentos-chanaral-373",
+      "cut": "03201",
+      "familia": "actos",
+      "organismo": "Municipalidad de Chañaral",
+      "formato": "html",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.munichanaral.cl/plan_regulador.html",
+      "endpoint": "https://www.bcn.cl/leychile/navegar?i=237011",
+      "periodo": "2004-03-17; publicación 2005-04-13",
+      "granularidad": "Decreto exento",
+      "paginacion": "Documento HTML individual",
+      "localizador": "Candidato | Decreto Exento 373, considerando 3 y decreto, numeral 1. Promulga la actualización del plan regulador según el Acuerdo 115 del 9 de diciembre de 2003. | robots respondió HTML",
+      "limites": "robots respondió HTML",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.bcn.cl/robots.txt",
+          "http": 301
+        },
+        {
+          "robots": "https://www.bcn.cl/portal/",
+          "http": 200
+        }
+      ],
+      "motivo": "robots respondió HTML",
+      "estado": "restringida"
+    },
+    "documentos-chanaral-enmienda-1711": {
+      "id": "documentos-chanaral-enmienda-1711",
+      "cut": "03201",
+      "familia": "actos",
+      "organismo": "Municipalidad de Chañaral",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.munichanaral.cl",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/09/04/42446/01/1647596.pdf",
+      "periodo": "2019-08-09; publicación 2019-09-04",
+      "granularidad": "Extracto de decreto exento",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "CVE 1647596, p. 1, extracto de decreto 1711. Promulga enmienda al Plan Regulador Comunal en la zona urbana ZU4.1.",
+      "marcas": {
+        "1": [
+          "municipalidad de chanaral",
+          "promulga enmienda",
+          "zu4 1",
+          "1 711",
+          "9 de agosto del 2019"
+        ]
+      },
+      "limites": "Extracto oficial. La versión íntegra y planos sellados quedan por cotejar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/09/04/42446/01/1647596.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/09/04/42446/01/1647596.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de chanaral",
+            "promulga enmienda",
+            "zu4 1",
+            "1 711",
+            "9 de agosto del 2019"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-canela-cuenta-obras-2024": {
+      "id": "documentos-canela-cuenta-obras-2024",
+      "cut": "04202",
+      "familia": "obras",
+      "organismo": "Municipalidad de Canela",
+      "formato": "pdf",
+      "metodo": "GET HTTPS con rangos",
+      "entrada": "https://canela.cl/municipalidad/cuenta-publica/",
+      "endpoint": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+      "periodo": "Gestión 2024",
+      "granularidad": "Informe municipal de gestión con hito agregado",
+      "paginacion": "Páginas PDF 121",
+      "localizador": "Candidato | P. 121 del PDF, sección Recepción de Obras por la EGR y SERVIU. El municipio informa 26 proyectos recepcionados durante 2024 y ejecución al 100% en 15 proyectos CSR. | presupuesto de bytes agotado",
+      "limites": "presupuesto de bytes agotado",
+      "alternativa": "Solicitar a DOM o SERVIU actas de recepción y folios de proyectos. La referencia a explorar está en p. 121 de la cuenta de gestión 2024.",
+      "consultas": [
+        {
+          "robots": "https://canela.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "0-65535"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "4259840-4325375"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "4194304-4259839"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "65536-131071"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "131072-196607"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "196608-262143"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "262144-327679"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "327680-393215"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "393216-458751"
+        },
+        {
+          "recurso": "https://canela.cl/wp-content/uploads/2025/06/Libro_Cuenta_Publica_2025.pdf",
+          "http": 206,
+          "rango": "458752-524287"
+        }
+      ],
+      "motivo": "presupuesto de bytes agotado",
+      "estado": "descubierta"
+    },
+    "documentos-los-vilos-apoyo-concejo-2024": {
+      "id": "documentos-los-vilos-apoyo-concejo-2024",
+      "cut": "04203",
+      "familia": "actos",
+      "organismo": "Municipalidad de Los Vilos",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.munilosvilos.cl",
+      "endpoint": "https://www.munilosvilos.cl/wp-content/uploads/2025/01/ACN%C2%B0006-Determina-medios-de-apoyo-para-concejales-SON%C2%B0001.pdf",
+      "periodo": "2024-12-11",
+      "granularidad": "Certificación de acuerdo del Concejo",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "P. 1, certificación del acuerdo sobre medios de apoyo para concejales, sesión ordinaria del 11 de diciembre de 2024.",
+      "marcas": {
+        "1": [
+          "municipalidad de los vilos",
+          "secretaria municipal",
+          "11 de diciembre de 2024",
+          "medios de apoyo",
+          "sesion ordinaria"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://www.munilosvilos.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://www.munilosvilos.cl/wp-content/uploads/2025/01/ACN%C2%B0006-Determina-medios-de-apoyo-para-concejales-SON%C2%B0001.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.munilosvilos.cl/wp-content/uploads/2025/01/ACN%C2%B0006-Determina-medios-de-apoyo-para-concejales-SON%C2%B0001.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de los vilos",
+            "secretaria municipal",
+            "11 de diciembre de 2024",
+            "medios de apoyo",
+            "sesion ordinaria"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-donihue-escala-2026": {
+      "id": "documentos-donihue-escala-2026",
+      "cut": "06105",
+      "familia": "remuneraciones",
+      "organismo": "Municipalidad de Doñihue",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.mdonihue.cl",
+      "endpoint": "https://transparencia.mdonihue.cl/v3/upload/782026183325_ESCALA_REMUNERACIONES_2026_OK.pdf",
+      "periodo": "Desde 2026-06-01",
+      "granularidad": "Escala de personal municipal por grado y estamento",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "P. 1, vigencia y tabla de remuneraciones del personal municipal. La fila Directivos - Profesionales, grado 6, muestra el sueldo base y la asignación municipal en pesos.",
+      "marcas": {
+        "1": [
+          "escala de remuneraciones",
+          "01 06 2026",
+          "sueldo base",
+          "asignacion municipal",
+          "directivos profesionales",
+          "751 149",
+          "1 853 692"
+        ]
+      },
+      "limites": "Escala por grado y estamento. La tabla define componentes de referencia. Las liquidaciones y la ejecución se verifican en sus propios documentos.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://transparencia.mdonihue.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://transparencia.mdonihue.cl/v3/upload/782026183325_ESCALA_REMUNERACIONES_2026_OK.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://transparencia.mdonihue.cl/v3/upload/782026183325_ESCALA_REMUNERACIONES_2026_OK.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "escala de remuneraciones",
+            "01 06 2026",
+            "sueldo base",
+            "asignacion municipal",
+            "directivos profesionales",
+            "751 149",
+            "1 853 692"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-requinoa-reglamento-concejo": {
+      "id": "documentos-requinoa-reglamento-concejo",
+      "cut": "06116",
+      "familia": "actos",
+      "organismo": "Municipalidad de Requínoa",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://requinoa.cl/Web/menu/decretos-alcaldicios",
+      "endpoint": "https://requinoa.cl/cms/docs/DA1967-JURIDICO-REGLAMENTO-CONCEJO-MUNICIPAL.pdf",
+      "periodo": "Sesión de aprobación 2024-06-27",
+      "granularidad": "Decreto y certificación del Concejo",
+      "paginacion": "Páginas PDF 1, 2",
+      "localizador": "Pp. 1–2, decreto y certificación de Secretaría Municipal. La certificación consigna aprobación unánime del reglamento del Concejo el 27 de junio de 2024.",
+      "marcas": {
+        "1": [
+          "municipalidad de requinoa",
+          "apruebase",
+          "concejo municipal"
+        ],
+        "2": [
+          "municipalidad de requinoa",
+          "27 de junio de 2024",
+          "aprueba por unanimidad",
+          "concejo municipal"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [
+        "1",
+        "2"
+      ],
+      "consultas": [
+        {
+          "robots": "https://requinoa.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://requinoa.cl/cms/docs/DA1967-JURIDICO-REGLAMENTO-CONCEJO-MUNICIPAL.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://requinoa.cl/cms/docs/DA1967-JURIDICO-REGLAMENTO-CONCEJO-MUNICIPAL.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de requinoa",
+            "apruebase",
+            "concejo municipal"
+          ],
+          "2": [
+            "municipalidad de requinoa",
+            "27 de junio de 2024",
+            "aprueba por unanimidad",
+            "concejo municipal"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-rio-claro-acta-117": {
+      "id": "documentos-rio-claro-acta-117",
+      "cut": "07108",
+      "familia": "actos",
+      "organismo": "Municipalidad de Río Claro",
+      "entrada": "https://rioclaro.cl/actas-de-concejo-municipal-ano-2022-2023-2024/",
+      "endpoint": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+      "metodo": "GET HTTPS con rangos",
+      "formato": "pdf",
+      "granularidad": "Documento candidato",
+      "periodo": "2024-09-17 según el enlace",
+      "paginacion": "Pendiente",
+      "limites": "presupuesto de bytes agotado",
+      "estado": "descubierta",
+      "localizador": "Acta 117, PDF enlazado en el índice 2022–2024. | presupuesto de bytes agotado",
+      "motivo": "presupuesto de bytes agotado",
+      "alternativa": "Pedir acta en PDF con texto o copia separada del acuerdo a Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://rioclaro.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "0-65535"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "4521984-4587519"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "196608-262143"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "393216-458751"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "786432-851967"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "1179648-1245183"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "1638400-1703935"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "2031616-2097151"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "2424832-2490367"
+        },
+        {
+          "recurso": "https://rioclaro.cl/app/uploads/2024/11/ACTA-SESION-ORDINARIA-N117-17-DE-SEPTIEMBRE-DEL-2024.pdf",
+          "http": 206,
+          "rango": "2686976-2752511"
+        }
+      ]
+    },
+    "documentos-rioclaro-3605": {
+      "id": "documentos-rioclaro-3605",
+      "cut": "07108",
+      "familia": "actos",
+      "organismo": "Municipalidad de Río Claro",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://rioclaro.cl/",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/30/44587/01/2892387.pdf",
+      "periodo": "2026-10-23; publicación 2026-10-30",
+      "granularidad": "Decreto y ordenanza municipal",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "CVE 2892387, p. 1, Decreto 3605, visto 3 y numeral 1. Aprueba la ordenanza de aseo domiciliario según Acuerdo 376 del 22 de octubre de 2026.",
+      "marcas": {
+        "1": [
+          "municipalidad de rio claro",
+          "3 605",
+          "23 de octubre de 2026",
+          "22 de octubre de 2026",
+          "376",
+          "aseo domiciliario"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/30/44587/01/2892387.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/30/44587/01/2892387.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de rio claro",
+            "3 605",
+            "23 de octubre de 2026",
+            "22 de octubre de 2026",
+            "376",
+            "aseo domiciliario"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-hualane-escala-2026-02": {
+      "id": "documentos-hualane-escala-2026-02",
+      "cut": "07302",
+      "familia": "remuneraciones",
+      "organismo": "Municipalidad de Hualañé",
+      "formato": "html",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.hualane.cl",
+      "endpoint": "https://transparencia.hualane.cl/index.php?a=2026&action=plantillas_generar_plantilla&ia=11939&ig=625&m=2",
+      "periodo": "2026-02",
+      "granularidad": "Escala municipal por grado y estamento",
+      "paginacion": "Documento HTML individual",
+      "localizador": "Candidato | Vista Municipal 2026 - Febrero, tabla de escala de remuneraciones, encabezados de grado, sueldo base y asignación municipal. | robots respondió HTML",
+      "limites": "robots respondió HTML",
+      "alternativa": "Pedir a Administración y Finanzas la tabla agregada de febrero de 2026 por grado y estamento.",
+      "consultas": [
+        {
+          "robots": "https://transparencia.hualane.cl/robots.txt",
+          "http": 200
+        }
+      ],
+      "motivo": "robots respondió HTML",
+      "estado": "restringida"
+    },
+    "documentos-talcahuano-cuenta-2025": {
+      "id": "documentos-talcahuano-cuenta-2025",
+      "cut": "08110",
+      "familia": "cuenta_publica",
+      "organismo": "Municipalidad de Talcahuano",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.talcahuano.cl/municipalidad/documentos-de-interes/cuenta-publica",
+      "endpoint": "https://www.talcahuano.cl/storage/components/documents/01KQ8937AX2140VQXSWRYBRB1B.pdf",
+      "periodo": "Gestión 2025",
+      "granularidad": "Cuenta pública anual",
+      "paginacion": "Páginas PDF 1, 10",
+      "localizador": "Pp. 1 y 10, portada y sección Ingresos Municipales. Presupuesto vigente de ingresos M$65.516.947 e ingresos reales percibidos M$48.869.325 al 31 de diciembre de 2025.",
+      "marcas": {
+        "1": [
+          "cuenta publica",
+          "2025"
+        ],
+        "10": [
+          "ingresos municipales",
+          "presupuesto vigente de ingresos al 31 12 2025",
+          "65 516 947",
+          "48 869 325"
+        ]
+      },
+      "limites": "Muestra del cuadro de ingresos de la cuenta pública. El total con saldo de caja, las partidas de gasto y los pagos se verifican por separado.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [
+        "1"
+      ],
+      "consultas": [
+        {
+          "robots": "https://www.talcahuano.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://www.talcahuano.cl/storage/components/documents/01KQ8937AX2140VQXSWRYBRB1B.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.talcahuano.cl/storage/components/documents/01KQ8937AX2140VQXSWRYBRB1B.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "cuenta publica",
+            "2025"
+          ],
+          "10": [
+            "ingresos municipales",
+            "presupuesto vigente de ingresos al 31 12 2025",
+            "65 516 947",
+            "48 869 325"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-cabrero-escala-2026": {
+      "id": "documentos-cabrero-escala-2026",
+      "cut": "08303",
+      "familia": "remuneraciones",
+      "organismo": "Contraloría General de la República (publica Municipalidad de Cabrero)",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.cabrero.cl",
+      "endpoint": "https://www.cabrero.cl/transparencia_cabrero/documentos/ESCALA%20REMUNERACIONES%20MUNICIPAL%202026.pdf",
+      "periodo": "Desde 2026-06-01",
+      "granularidad": "Escala general de sueldos municipales",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "P. 1, tabla de la Contraloría General de la República publicada por Cabrero. Vigencia junio 2026 y sueldo base por grado.",
+      "marcas": {
+        "1": [
+          "sueldo base",
+          "01 06 2026",
+          "grado",
+          "contraloria general de la republica",
+          "897 774"
+        ]
+      },
+      "limites": "Escala general reproducida por el municipio. La aplicación por cargo de Cabrero y los pagos quedan por comprobar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://www.cabrero.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://www.cabrero.cl/transparencia_cabrero/documentos/ESCALA%20REMUNERACIONES%20MUNICIPAL%202026.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.cabrero.cl/transparencia_cabrero/documentos/ESCALA%20REMUNERACIONES%20MUNICIPAL%202026.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "sueldo base",
+            "01 06 2026",
+            "grado",
+            "contraloria general de la republica",
+            "897 774"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-collipulli-acta-29": {
+      "id": "documentos-collipulli-acta-29",
+      "cut": "09202",
+      "familia": "actos",
+      "organismo": "Municipalidad de Collipulli",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://municipalidadcollipulli.cl/actas-de-concejo-municipal/",
+      "endpoint": "https://transparencia.municipalidadcollipulli.cl/2025/actas/acta29.pdf",
+      "periodo": "2025-10-08",
+      "granularidad": "Acta de sesión del Concejo",
+      "paginacion": "Páginas PDF 1, 2",
+      "localizador": "Pp. 1–2, Acta Ordinaria 29. Identifica la sesión del 8 de octubre de 2025 y registra la aprobación sin observaciones del acta anterior.",
+      "marcas": {
+        "1": [
+          "municipalidad de collipulli",
+          "acta de sesion ordinaria",
+          "08 de octubre"
+        ],
+        "2": [
+          "aprueban sin observaciones",
+          "acuerdo de concejo"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://transparencia.municipalidadcollipulli.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://transparencia.municipalidadcollipulli.cl/2025/actas/acta29.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://transparencia.municipalidadcollipulli.cl/2025/actas/acta29.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de collipulli",
+            "acta de sesion ordinaria",
+            "08 de octubre"
+          ],
+          "2": [
+            "aprueban sin observaciones",
+            "acuerdo de concejo"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-puren-346": {
+      "id": "documentos-puren-346",
+      "cut": "09208",
+      "familia": "actos",
+      "organismo": "Municipalidad de Purén",
+      "formato": "html",
+      "metodo": "GET HTTPS",
+      "entrada": "https://munipuren.cl/",
+      "endpoint": "https://www.bcn.cl/leychile/navegar?idNorma=1100711",
+      "periodo": "2017-02-17; publicación 2017-03-03",
+      "granularidad": "Extracto oficial de decreto exento",
+      "paginacion": "Documento HTML individual",
+      "localizador": "Candidato | Extracto Decreto Exento 346. Modifica el cobro de derechos del Gabinete Psicotécnico Municipal según Acuerdo 42, sesión del 8 de febrero de 2017. | robots respondió HTML",
+      "limites": "robots respondió HTML",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.bcn.cl/robots.txt",
+          "http": 301
+        },
+        {
+          "robots": "https://www.bcn.cl/portal/",
+          "http": 200
+        }
+      ],
+      "motivo": "robots respondió HTML",
+      "estado": "restringida"
+    },
+    "documentos-puren-planta-3": {
+      "id": "documentos-puren-planta-3",
+      "cut": "09208",
+      "familia": "actos",
+      "organismo": "Municipalidad de Purén",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://munipuren.cl/",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/12/27/42538/01/1703194.pdf",
+      "periodo": "2019-12-17; publicación 2019-12-27",
+      "granularidad": "Reglamento municipal",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "Candidato | CVE 1703194, p. 1, Reglamento 3 y antecedentes. Modifica la planta de personal de Purén. | límite de tamaño",
+      "limites": "límite de tamaño",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/12/27/42538/01/1703194.pdf",
+          "http": 200
+        }
+      ],
+      "motivo": "límite de tamaño",
+      "estado": "descubierta"
+    },
+    "documentos-quellon-vertedero": {
+      "id": "documentos-quellon-vertedero",
+      "cut": "10208",
+      "familia": "actos",
+      "organismo": "Municipalidad de Quellón",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://muniquellon.cl/decretos-municipales/",
+      "endpoint": "https://muniquellon.cl/wp-content/uploads/2026/10/D-A-Esterilizacion-vertedero.pdf",
+      "periodo": "2026-10-16",
+      "granularidad": "Decreto alcaldicio",
+      "paginacion": "Páginas PDF 1, 2",
+      "localizador": "Pp. 1–2, Decreto 3916. Aprueba zona de intervención sanitaria y medidas de control canino en el vertedero municipal.",
+      "marcas": {
+        "1": [
+          "municipalidad de quellon",
+          "decreto alcaldicio n3916",
+          "16 de octubre de 2026",
+          "aprueba zona de intervencion sanitaria",
+          "vertedero municipal"
+        ],
+        "2": [
+          "vertedero",
+          "caninos",
+          "control"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://muniquellon.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://muniquellon.cl/wp-content/uploads/2026/10/D-A-Esterilizacion-vertedero.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://muniquellon.cl/wp-content/uploads/2026/10/D-A-Esterilizacion-vertedero.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de quellon",
+            "decreto alcaldicio n3916",
+            "16 de octubre de 2026",
+            "aprueba zona de intervencion sanitaria",
+            "vertedero municipal"
+          ],
+          "2": [
+            "vertedero",
+            "caninos",
+            "control"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-palena-cuenta-2025": {
+      "id": "documentos-palena-cuenta-2025",
+      "cut": "10404",
+      "familia": "cuenta_publica",
+      "organismo": "Municipalidad de Palena",
+      "formato": "pdf",
+      "metodo": "GET HTTPS con rangos",
+      "entrada": "https://municipalidadpalena.cl/descarga-la-cuenta-publica-2025/",
+      "endpoint": "https://municipalidadpalena.cl/wp-content/uploads/2026/04/Cuenta-Publica-Final-PDF_compressed.pdf",
+      "periodo": "Gestión 2025",
+      "granularidad": "Cuenta pública anual",
+      "paginacion": "Páginas PDF 4",
+      "localizador": "Candidato | P. 4, Dirección de Administración y Finanzas, encabezado Cuenta Pública 2025 y funciones declaradas. | el servidor no entregó rango HTTP 206 (HTTP 200)",
+      "limites": "el servidor no entregó rango HTTP 206 (HTTP 200)",
+      "alternativa": "Solicitar a Administración y Finanzas el capítulo de ingresos y gastos o un extracto oficial por páginas.",
+      "consultas": [
+        {
+          "robots": "https://municipalidadpalena.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://municipalidadpalena.cl/wp-content/uploads/2026/04/Cuenta-Publica-Final-PDF_compressed.pdf",
+          "http": 200,
+          "rango": "0-65535"
+        }
+      ],
+      "motivo": "el servidor no entregó rango HTTP 206 (HTTP 200)",
+      "estado": "descubierta"
+    },
+    "documentos-palena-entrega-aerodromo": {
+      "id": "documentos-palena-entrega-aerodromo",
+      "cut": "10404",
+      "familia": "obras",
+      "organismo": "Municipalidad de Palena (publica SMA)",
+      "entrada": "https://municipalidadpalena.cl/",
+      "endpoint": "https://snifa.sma.gob.cl/General/Descargar/2070400009219",
+      "metodo": "GET HTTPS",
+      "formato": "pdf",
+      "granularidad": "Documento candidato",
+      "periodo": "Fecha del candidato 2026-07-21",
+      "paginacion": "Pendiente",
+      "limites": "límite de tamaño",
+      "estado": "descubierta",
+      "localizador": "P. 7 del expediente en SNIFA, candidato Decreto 2096 sobre entrega de terreno de la extensión de alcantarillado del sector Aeródromo. | límite de tamaño",
+      "motivo": "límite de tamaño",
+      "alternativa": "Solicitar a DOM el Decreto 2096 y el acta de entrega de terreno como documentos independientes.",
+      "consultas": [
+        {
+          "robots": "https://snifa.sma.gob.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://snifa.sma.gob.cl/General/Descargar/2070400009219",
+          "http": 200
+        }
+      ]
+    },
+    "documentos-guaitecas-998": {
+      "id": "documentos-guaitecas-998",
+      "cut": "11203",
+      "familia": "actos",
+      "organismo": "Municipalidad de Guaitecas",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://muniguaitecas.cl/",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/10/44421/01/2793788.pdf",
+      "periodo": "2025-09-11; publicación 2026-04-10",
+      "granularidad": "Ordenanza municipal publicada",
+      "paginacion": "Páginas PDF 1, 2",
+      "localizador": "CVE 2793788, pp. 1–2, Decreto 998. Aprueba ordenanza sobre tenencia responsable. El visto 9 identifica el Acuerdo 44 del 16 de junio de 2025.",
+      "marcas": {
+        "1": [
+          "municipalidad de guaitecas",
+          "2793788",
+          "11 de septiembre de 2025",
+          "acuerdo no 44",
+          "16 de junio de 2025"
+        ],
+        "2": [
+          "apruebase",
+          "ordenanza municipal"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://www.diariooficial.interior.gob.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/10/44421/01/2793788.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/10/44421/01/2793788.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de guaitecas",
+            "2793788",
+            "11 de septiembre de 2025",
+            "acuerdo no 44",
+            "16 de junio de 2025"
+          ],
+          "2": [
+            "apruebase",
+            "ordenanza municipal"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-guaitecas-cuenta-2025": {
+      "id": "documentos-guaitecas-cuenta-2025",
+      "cut": "11203",
+      "familia": "cuenta_publica",
+      "organismo": "Municipalidad de Guaitecas",
+      "entrada": "https://muniguaitecas.cl/pages/cuenta-publica-gestion-ano-2025-municipalidad-de-guaitecas/",
+      "endpoint": "https://muniguaitecas.cl/wp-content/uploads/2026/10/CUENTA-PUBLICA-GESTION-ANO-2025_small.pdf",
+      "metodo": "GET HTTPS con rangos",
+      "formato": "pdf",
+      "granularidad": "Documento candidato",
+      "periodo": "Gestión 2025, declarada en la ficha",
+      "paginacion": "Pendiente",
+      "limites": "el servidor no entregó rango HTTP 206 (HTTP 200)",
+      "estado": "descubierta",
+      "localizador": "Cuenta Pública 2025, PDF publicado por el municipio. | el servidor no entregó rango HTTP 206 (HTTP 200)",
+      "motivo": "el servidor no entregó rango HTTP 206 (HTTP 200)",
+      "alternativa": "Solicitar a Secretaría Municipal un extracto oficial de ejecución presupuestaria con folio y páginas.",
+      "consultas": [
+        {
+          "robots": "https://muniguaitecas.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://muniguaitecas.cl/wp-content/uploads/2026/10/CUENTA-PUBLICA-GESTION-ANO-2025_small.pdf",
+          "http": 200,
+          "rango": "0-65535"
+        }
+      ]
+    },
+    "documentos-colina-recepcion-cesfam": {
+      "id": "documentos-colina-recepcion-cesfam",
+      "cut": "13301",
+      "familia": "obras",
+      "organismo": "Municipalidad de Colina",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.colina.cl",
+      "endpoint": "https://transparencia.colina.cl/archivos/b55120b-f57e.pdf",
+      "periodo": "Recepción 2022-08-05; decreto 2022-12-22",
+      "granularidad": "Acta DOM de recepción provisoria adjunta a decreto",
+      "paginacion": "Páginas PDF 1, 3",
+      "localizador": "Pp. 1 y 3, decreto aprobatorio y acta DOM del 5 de agosto de 2022. Recepción provisoria sin observaciones del CESFAM La Reina.",
+      "marcas": {
+        "1": [
+          "direccion de obras",
+          "22 de diciembre de 2022",
+          "recepcion provisoria"
+        ],
+        "3": [
+          "05 de agosto del 2022",
+          "recepcion provisoria sin observaciones",
+          "centro de salud familiar la reina"
+        ]
+      },
+      "limites": "Hito de recepción provisoria. La recepción definitiva y los pagos requieren otros documentos.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://transparencia.colina.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://transparencia.colina.cl/archivos/b55120b-f57e.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://transparencia.colina.cl/archivos/b55120b-f57e.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "direccion de obras",
+            "22 de diciembre de 2022",
+            "recepcion provisoria"
+          ],
+          "3": [
+            "05 de agosto del 2022",
+            "recepcion provisoria sin observaciones",
+            "centro de salud familiar la reina"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-camarones-planta-1": {
+      "id": "documentos-camarones-planta-1",
+      "cut": "15102",
+      "familia": "actos",
+      "organismo": "Municipalidad de Camarones",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://municamarones.cl/",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/03/28/42316/01/1567331.pdf",
+      "periodo": "2018-11-14; publicación 2019-03-28",
+      "granularidad": "Reglamento municipal",
+      "paginacion": "Páginas PDF 1, 2",
+      "localizador": "CVE 1567331, pp. 1–2, Reglamento 1. Fija la planta municipal y enumera antecedentes de aprobación y organización.",
+      "marcas": {
+        "1": [
+          "municipalidad de camarones",
+          "14 de noviembre de 2018",
+          "28 de marzo de 2019",
+          "planta de personal"
+        ],
+        "2": [
+          "municipalidad de camarones",
+          "se aprueba",
+          "planta de personal"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/03/28/42316/01/1567331.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/03/28/42316/01/1567331.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de camarones",
+            "14 de noviembre de 2018",
+            "28 de marzo de 2019",
+            "planta de personal"
+          ],
+          "2": [
+            "municipalidad de camarones",
+            "se aprueba",
+            "planta de personal"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-general-lagos-acta-01-2026": {
+      "id": "documentos-general-lagos-acta-01-2026",
+      "cut": "15202",
+      "familia": "actos",
+      "organismo": "Municipalidad de General Lagos",
+      "entrada": "https://www.portalvisviri.cl/transparencia/concejomunicipal%20actas%202026.html",
+      "endpoint": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+      "metodo": "GET HTTPS con rangos",
+      "formato": "pdf",
+      "granularidad": "Documento candidato",
+      "periodo": "2026, según índice",
+      "paginacion": "Pendiente",
+      "limites": "presupuesto de bytes agotado",
+      "estado": "descubierta",
+      "localizador": "Acta ordinaria 01 de 2026 anunciada en el selector anual. | presupuesto de bytes agotado",
+      "motivo": "presupuesto de bytes agotado",
+      "alternativa": "Solicitar copia accesible o certificado de acuerdo al Concejo Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.portalvisviri.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "0-65535"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "2424832-2490367"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "196608-262143"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "393216-458751"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "589824-655359"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "851968-917503"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "1048576-1114111"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "1245184-1310719"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "1441792-1507327"
+        },
+        {
+          "recurso": "https://www.portalvisviri.cl/transparencia/documentos/concejomunicipal/2026/ACTA_01_2026.pdf",
+          "http": 206,
+          "rango": "1638400-1703935"
+        }
+      ]
+    },
+    "documentos-chillan-decreto-9497": {
+      "id": "documentos-chillan-decreto-9497",
+      "cut": "16101",
+      "familia": "actos",
+      "organismo": "Municipalidad de Chillán",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.municipalidadchillan.cl/sitio/",
+      "endpoint": "https://www.municipalidadchillan.cl/sitio/descargas/docs/DECRETO-9497-ORDENANZA.pdf",
+      "periodo": "Acuerdos de 2026-10-22",
+      "granularidad": "Decreto alcaldicio y ordenanza",
+      "paginacion": "Páginas PDF 1, 2",
+      "localizador": "Pp. 1–2, Decreto 9497/2026. Aprueba modificaciones y texto refundido de derechos municipales para 2027; sesión del 22 de octubre de 2026 y Acuerdo 2309.",
+      "marcas": {
+        "1": [
+          "municipalidad de chillan",
+          "9497",
+          "22 de octubre de 2026",
+          "acta"
+        ],
+        "2": [
+          "texto refundido",
+          "1 de enero de 2027",
+          "2 309 26"
+        ]
+      },
+      "limites": "Muestra puntual. La vigencia actual queda por verificar.",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "ocr": [],
+      "consultas": [
+        {
+          "robots": "https://www.municipalidadchillan.cl/robots.txt",
+          "http": 404
+        },
+        {
+          "recurso": "https://www.municipalidadchillan.cl/sitio/descargas/docs/DECRETO-9497-ORDENANZA.pdf",
+          "http": 200
+        }
+      ],
+      "proyeccion": {
+        "url_final": "https://www.municipalidadchillan.cl/sitio/descargas/docs/DECRETO-9497-ORDENANZA.pdf",
+        "formato": "pdf",
+        "fragmentos": {
+          "1": [
+            "municipalidad de chillan",
+            "9497",
+            "22 de octubre de 2026",
+            "acta"
+          ],
+          "2": [
+            "texto refundido",
+            "1 de enero de 2027",
+            "2 309 26"
+          ]
+        }
+      },
+      "estado": "muestra reproducida"
+    },
+    "documentos-quillon-decreto-6250": {
+      "id": "documentos-quillon-decreto-6250",
+      "cut": "16107",
+      "familia": "actos",
+      "organismo": "Municipalidad de Quillón",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://home.quillon.cl/",
+      "endpoint": "https://home.quillon.cl/wp-content/uploads/2024/11/DAM_6250.pdf",
+      "periodo": "2024-11, Acuerdo de 2024-11-19",
+      "granularidad": "Decreto alcaldicio y ordenanza",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "Candidato | P. 1, Decreto 6250, visto 3 y parte resolutiva. Aprueba ordenanza de buen uso de los espacios públicos; Acuerdo 977, sesión 159 del 19 de noviembre de 2024. | No se obtuvieron las marcas mínimas al extraer la página PDF.",
+      "limites": "No se obtuvieron las marcas mínimas al extraer la página PDF.",
+      "alternativa": "Solicitar el Decreto 6250 con texto accesible o certificado del Acuerdo 977 a Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://home.quillon.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://home.quillon.cl/wp-content/uploads/2024/11/DAM_6250.pdf",
+          "http": 200
+        }
+      ],
+      "motivo": "No se obtuvieron las marcas mínimas al extraer la página PDF.",
+      "estado": "descubierta"
+    },
+    "documentos-quillon-planta-1bis": {
+      "id": "documentos-quillon-planta-1bis",
+      "cut": "16107",
+      "familia": "actos",
+      "organismo": "Municipalidad de Quillón",
+      "formato": "pdf",
+      "metodo": "GET HTTPS",
+      "entrada": "https://home.quillon.cl/",
+      "endpoint": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/08/04/43619/01/2354751.pdf",
+      "periodo": "2023-01-18; publicación 2023-08-04",
+      "granularidad": "Reglamento municipal",
+      "paginacion": "Páginas PDF 1",
+      "localizador": "Candidato | CVE 2354751, p. 1, Reglamento 1 bis y vistos. Fija la planta de personal de Quillón. | límite de tamaño",
+      "limites": "límite de tamaño",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "recurso": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/08/04/43619/01/2354751.pdf",
+          "http": 200
+        }
+      ],
+      "motivo": "límite de tamaño",
+      "estado": "descubierta"
+    },
+    "documentos-yungay-planta-1": {
+      "id": "documentos-yungay-planta-1",
+      "cut": "16109",
+      "familia": "actos",
+      "organismo": "Municipalidad de Yungay",
+      "formato": "html",
+      "metodo": "GET HTTPS",
+      "entrada": "https://www.yungay.cl",
+      "endpoint": "https://www.bcn.cl/leychile/navegar?idNorma=1140448",
+      "periodo": "2019-12; publicación 2019-12-27",
+      "granularidad": "Reglamento municipal",
+      "paginacion": "Documento HTML individual",
+      "localizador": "Candidato | Reglamento 1, vistos m–n y artículos 1–3. Fija la planta de personal, con aprobación unánime en sesiones del 1 de octubre y 18 de diciembre de 2019. | robots respondió HTML",
+      "limites": "robots respondió HTML",
+      "alternativa": "Cotejar el mismo documento en Secretaría Municipal.",
+      "consultas": [
+        {
+          "robots": "https://www.bcn.cl/robots.txt",
+          "http": 301
+        },
+        {
+          "robots": "https://www.bcn.cl/portal/",
+          "http": 200
+        }
+      ],
+      "motivo": "robots respondió HTML",
+      "estado": "restringida"
+    }
+  },
+  "restricciones": {
+    "bcn.cl": "robots respondió HTML",
+    "hualane.cl": "robots respondió HTML"
+  },
+  "alcance_huella": "SHA-256 del JSON de proyección en UTF-8, claves ordenadas, separadores compactos y sin escape ASCII. Incluye URL final, formato y marcas normalizadas verificadas por página física del PDF.",
+  "nota_acceso": "Cuando robots devolvió HTML, se detuvo el acceso a contenido del dominio. En la primera serie de LeyChile se repitió la consulta de robots antes de incorporar esa respuesta a la caché de bloqueos. No se solicitó ninguna página de LeyChile en esta serie."
+}

@@ -1,0 +1,451 @@
+{
+  "_rotulo": "EJEMPLO REAL DE FICHA INTERNA · mandato de función pública · NO ES UN PERFIL PUBLICABLE · pendiente de revisión jurídica, editorial y de licencias",
+  "_alcance": "Solo campos acreditados con fuente oficial consultada el 2026-12-05. La ficha identifica el mandato, no a la persona: no contiene nombre, RUN, identificador de persona, profesión, domicilio, patrimonio, familia, antecedentes ni puntajes. Los campos sin fuente quedan vacíos con su motivo.",
+  "_fechas": "«fecha_acto» es la del documento. «fecha_en_tabla_de_la_fuente» es la columna «Fecha» de la tabla de Transparencia Activa; la fuente no explica si es la fecha del acto o la de publicación (coincide con el acto en el decreto y difiere en el acta).",
+  "ficha_id": "mandato:mu228:alcalde:2024-12-06:titular",
+  "organismo": {
+    "nombre": {
+      "valor": "Municipalidad de Providencia",
+      "traza": [
+        {
+          "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+          "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24067 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=%2B1iwbjUyNhc%2Bp5qrPVodOQ%3D%3D",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24067.csv",
+          "huella_proyeccion": "a5eecb454de431678076fb29e3adb60d7cc60a047b6b1450cb21eea1c4a53db0",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+          "fecha_acto": "2024-12-06",
+          "fecha_en_tabla_de_la_fuente": "2024-12-06",
+          "huella_bytes_documento": "463fc5a5370234d8353e1babd5b48d3149adbb93e4d684ded1c8fc2dafeeb44b",
+          "bytes_documento": 339539,
+          "texto_en_fuente": "asumo la Alcaldía de la Municipalidad de Providencia"
+        }
+      ]
+    },
+    "codigo": {
+      "valor": "mu228",
+      "traza": [
+        {
+          "fuente": "AUT-CPLT-INFOLOBBY-SPARQL",
+          "selector": "consultas/il-02-institucion-piloto.rq · identificadorOtorgaRegistrador = mu228",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/il-02-institucion-piloto.csv",
+          "huella_proyeccion": "529c99bfcdce498ab602d95733934d9a7996e799e70897a9bd56178cfcdf5b05",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "reproducida dos veces con la misma huella"
+        },
+        {
+          "fuente": "AUT-CPLT-INFOPROBIDAD-SPARQL",
+          "selector": "consultas/ip-03-institucion-piloto.rq · IDORPortal = mu228",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ip-03-institucion-piloto.csv",
+          "huella_proyeccion": "b63201bca1af9fd473561e803be98ad9180b87f2f027d395446775ec574c4789",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "reproducida dos veces con la misma huella"
+        }
+      ]
+    },
+    "cut": {
+      "valor": null,
+      "estado": "sin traza en este carril",
+      "nota": "Tomar del padrón territorial. En una consulta exploratoria no guardada, InfoLobby usó 13123 en el URI de la comuna."
+    }
+  },
+  "cargo": {
+    "valor": "Alcalde",
+    "traza": [
+      {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24072 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=sFcUWpV0Ah9P0kQs9rBRQw%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24072.csv",
+        "huella_proyeccion": "ced2ad37b4c409242a6538b6fd58e10d5243d7cc2940a5960f5cbdb89360a7eb",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+        "fecha_acto": "2024-11-29",
+        "fecha_en_tabla_de_la_fuente": "2024-12-16",
+        "huella_bytes_documento": "4babe88e563e8058d4a0264797ca71901d9044bd22fcedb5c929ebe260c45d60",
+        "bytes_documento": 957335,
+        "texto_en_fuente": "Se proclama Alcalde de la comuna de PROVIDENCIA"
+      }
+    ]
+  },
+  "calidad": {
+    "valor": "titular",
+    "traza": [
+      {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24072 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=sFcUWpV0Ah9P0kQs9rBRQw%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24072.csv",
+        "huella_proyeccion": "ced2ad37b4c409242a6538b6fd58e10d5243d7cc2940a5960f5cbdb89360a7eb",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+        "fecha_acto": "2024-11-29",
+        "fecha_en_tabla_de_la_fuente": "2024-12-16",
+        "huella_bytes_documento": "4babe88e563e8058d4a0264797ca71901d9044bd22fcedb5c929ebe260c45d60",
+        "bytes_documento": 957335
+      },
+      {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24067 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=%2B1iwbjUyNhc%2Bp5qrPVodOQ%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24067.csv",
+        "huella_proyeccion": "a5eecb454de431678076fb29e3adb60d7cc60a047b6b1450cb21eea1c4a53db0",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+        "fecha_acto": "2024-12-06",
+        "fecha_en_tabla_de_la_fuente": "2024-12-06",
+        "huella_bytes_documento": "463fc5a5370234d8353e1babd5b48d3149adbb93e4d684ded1c8fc2dafeeb44b",
+        "bytes_documento": 339539
+      }
+    ],
+    "nota": "Acreditada por proclamación del tribunal electoral y decreto de asunción. No se tomó del catálogo de cargos de ninguna fuente."
+  },
+  "titular": {
+    "nombre": {
+      "valor": null,
+      "estado": "no se copia al repositorio",
+      "donde_se_lee": "En el acta de proclamación y en el decreto de asunción enlazados en «investidura».",
+      "aviso": "La capa de texto del PDF del acta altera el primer apellido respecto de la imagen. Si alguna vez se transcribe, se hace por lectura visual."
+    },
+    "identificador_persona": {
+      "valor": null,
+      "estado": "pendiente_clave",
+      "nota": "El identificador de persona del CPLT no se solicita, compara ni guarda mientras no se aclare su origen."
+    }
+  },
+  "fechas": {
+    "inicio": {
+      "valor": "2024-12-06",
+      "traza": [
+        {
+          "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+          "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24072 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=sFcUWpV0Ah9P0kQs9rBRQw%3D%3D",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24072.csv",
+          "huella_proyeccion": "ced2ad37b4c409242a6538b6fd58e10d5243d7cc2940a5960f5cbdb89360a7eb",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+          "fecha_acto": "2024-11-29",
+          "fecha_en_tabla_de_la_fuente": "2024-12-16",
+          "huella_bytes_documento": "4babe88e563e8058d4a0264797ca71901d9044bd22fcedb5c929ebe260c45d60",
+          "bytes_documento": 957335,
+          "texto_en_fuente": "por el periodo legal que se inicia el día 6 de diciembre de 2024"
+        },
+        {
+          "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+          "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24067 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=%2B1iwbjUyNhc%2Bp5qrPVodOQ%3D%3D",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24067.csv",
+          "huella_proyeccion": "a5eecb454de431678076fb29e3adb60d7cc60a047b6b1450cb21eea1c4a53db0",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+          "fecha_acto": "2024-12-06",
+          "fecha_en_tabla_de_la_fuente": "2024-12-06",
+          "huella_bytes_documento": "463fc5a5370234d8353e1babd5b48d3149adbb93e4d684ded1c8fc2dafeeb44b",
+          "bytes_documento": 339539,
+          "texto_en_fuente": "a contar de esta fecha y siendo las 10:00 horas, asumo la Alcaldía"
+        },
+        {
+          "fuente": "AUT-CPLT-INFOLOBBY-SPARQL",
+          "selector": "consultas/il-05-registro-vigente.rq · columna inicio",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/il-05-registro-vigente.csv",
+          "huella_proyeccion": "0ef50fc9cdb743e3b24d668d9f9d6e94e5bd06f9afc4b069d2ff556563088e0f",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "reproducida dos veces con la misma huella"
+        },
+        {
+          "fuente": "AUT-CPLT-INFOPROBIDAD-SPARQL",
+          "selector": "consultas/ip-04-declaraciones-cargo.rq · columna fechaAsuncion",
+          "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ip-04-declaraciones-cargo.csv",
+          "huella_proyeccion": "36b60f0a160a7a440e1b354c651f204d48a3b31786eeda36d048f76a6d31770b",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "reproducida dos veces con la misma huella"
+        }
+      ]
+    },
+    "termino": {
+      "valor": null,
+      "nota": "Sin acto de cese en las fuentes consultadas. El registro de InfoLobby no tiene fecha de término."
+    },
+    "termino_previsto": {
+      "valor": null,
+      "estado": "sin acreditar",
+      "nota": "El acta fija el inicio y no el término. Derivarlo exige cotejar la duración del período en la ley orgánica de municipalidades, cuyo texto oficial no se pudo consultar (LeyChile respondió 401)."
+    }
+  },
+  "investidura": [
+    {
+      "acto": "Acta complementaria de proclamación de alcalde, comuna de Providencia",
+      "emisor": "Segundo Tribunal Electoral de la Región Metropolitana",
+      "fecha_acto": "2024-11-29",
+      "codigo_verificacion": {
+        "valor": null,
+        "estado": "no transcrito",
+        "nota": "El documento trae un código de verificación en letra pequeña. La capa de texto y la imagen dan cadenas distintas. No se validó en el sitio del tribunal: su certificado TLS no correspondía al dominio."
+      },
+      "traza": {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24072 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=sFcUWpV0Ah9P0kQs9rBRQw%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24072.csv",
+        "huella_proyeccion": "ced2ad37b4c409242a6538b6fd58e10d5243d7cc2940a5960f5cbdb89360a7eb",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+        "fecha_acto": "2024-11-29",
+        "fecha_en_tabla_de_la_fuente": "2024-12-16",
+        "huella_bytes_documento": "4babe88e563e8058d4a0264797ca71901d9044bd22fcedb5c929ebe260c45d60",
+        "bytes_documento": 957335
+      }
+    },
+    {
+      "acto": "Decreto alcaldicio de asunción",
+      "emisor": "Municipalidad de Providencia",
+      "fecha_acto": "2024-12-06",
+      "numero": {
+        "valor": "EX.CGR. N.º 3247",
+        "estado": "manuscrito, lectura visual, falta confirmación humana"
+      },
+      "traza": {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24067 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=%2B1iwbjUyNhc%2Bp5qrPVodOQ%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24067.csv",
+        "huella_proyeccion": "a5eecb454de431678076fb29e3adb60d7cc60a047b6b1450cb21eea1c4a53db0",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+        "fecha_acto": "2024-12-06",
+        "fecha_en_tabla_de_la_fuente": "2024-12-06",
+        "huella_bytes_documento": "463fc5a5370234d8353e1babd5b48d3149adbb93e4d684ded1c8fc2dafeeb44b",
+        "bytes_documento": 339539
+      }
+    },
+    {
+      "acto": "Sentencia de calificación y escrutinio general",
+      "emisor": "Segundo Tribunal Electoral de la Región Metropolitana",
+      "fecha_acto": "2024-11-23",
+      "estado": "listada, no abierta",
+      "nota": "La fecha y el emisor se toman del considerando del decreto de asunción. El documento no se descargó.",
+      "traza": {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24071 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=CzdtbJJS%2BuouYjR0ShLOvg%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24071.csv",
+        "huella_proyeccion": "a3cb83990290e8a1ec52b78303263d2274b6d729fbbd8ba1314e7a257800ce04",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "solo se leyó la fila de la tabla",
+        "fecha_en_tabla_de_la_fuente": "2024-12-16"
+      }
+    }
+  ],
+  "declaraciones": {
+    "_regla": "Solo el hecho de declarar. No se consultó ni se guarda el contenido patrimonial o de intereses, ni el identificador interno de la fuente.",
+    "traza": {
+      "fuente": "AUT-CPLT-INFOPROBIDAD-SPARQL",
+      "selector": "consultas/ip-04-declaraciones-cargo.rq · institucion_444 + cargo_226",
+      "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ip-04-declaraciones-cargo.csv",
+      "huella_proyeccion": "36b60f0a160a7a440e1b354c651f204d48a3b31786eeda36d048f76a6d31770b",
+      "fecha_consulta": "2026-12-05",
+      "verificacion": "reproducida dos veces con la misma huella"
+    },
+    "items": [
+      {
+        "tipo": "PRIMERA DECLARACIÓN (POR ASUNCIÓN DE CARGO)",
+        "fecha_declaracion": "2025-01-02",
+        "fecha_asuncion_informada": "2024-12-06",
+        "organismo_fuente": "CONTRALORIA GENERAL DE LA REPUBLICA",
+        "registro": "http://datos.cplt.cl/datos/infoprobidad/declaracion_2bd6da43d66976308984413ef5e9520c",
+        "ultima_del_declarante": false
+      },
+      {
+        "tipo": "ACTUALIZACIÓN PERIÓDICA (MARZO)",
+        "fecha_declaracion": "2025-03-29",
+        "fecha_asuncion_informada": "2024-12-06",
+        "organismo_fuente": "CONTRALORIA GENERAL DE LA REPUBLICA",
+        "registro": "http://datos.cplt.cl/datos/infoprobidad/declaracion_a29c8c8b53fb4ac596b2eb034420abfd",
+        "ultima_del_declarante": false
+      },
+      {
+        "tipo": "ACTUALIZACION PERIODICA (SEPTIEMBRE)",
+        "fecha_declaracion": "2025-09-30",
+        "fecha_asuncion_informada": "2024-12-06",
+        "organismo_fuente": "CONTRALORIA GENERAL DE LA REPUBLICA",
+        "registro": "http://datos.cplt.cl/datos/infoprobidad/declaracion_adc524981a69e0817337eb900ba30fbe",
+        "ultima_del_declarante": false
+      },
+      {
+        "tipo": "ACTUALIZACIÓN PERIÓDICA (MARZO)",
+        "fecha_declaracion": "2026-03-30",
+        "fecha_asuncion_informada": "2024-12-06",
+        "organismo_fuente": "CONTRALORIA GENERAL DE LA REPUBLICA",
+        "registro": "http://datos.cplt.cl/datos/infoprobidad/declaracion_465e1dd8944ab41388d19b1daf9033af",
+        "ultima_del_declarante": false
+      },
+      {
+        "tipo": "ACTUALIZACION PERIODICA (SEPTIEMBRE)",
+        "fecha_declaracion": "2026-09-30",
+        "fecha_asuncion_informada": "2024-12-06",
+        "organismo_fuente": "CONTRALORIA GENERAL DE LA REPUBLICA",
+        "registro": "http://datos.cplt.cl/datos/infoprobidad/declaracion_597cb06f5f67543e529dd14b1abdfc38",
+        "ultima_del_declarante": true
+      }
+    ],
+    "pendiente": "Transparencia Activa de Providencia enlaza una página de declaración en InfoProbidad. No se abrió ni se comprobó a cuál de estos registros corresponde."
+  },
+  "agenda_lobby": {
+    "registro_sujeto_pasivo": {
+      "valor": "MU228758074",
+      "registro": "https://datosinfolobby.cplt.cl/infolobby/pasivo/MU228758074",
+      "ficha_oficial": "http://www.infolobby.cl/Ficha/SujetoPasivo/MU228758074",
+      "traza": {
+        "fuente": "AUT-CPLT-INFOLOBBY-SPARQL",
+        "selector": "consultas/il-05-registro-vigente.rq",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/il-05-registro-vigente.csv",
+        "huella_proyeccion": "0ef50fc9cdb743e3b24d668d9f9d6e94e5bd06f9afc4b069d2ff556563088e0f",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "reproducida dos veces con la misma huella"
+      }
+    },
+    "cargo_codificado_en_fuente": {
+      "valor": "Jefe de servicio",
+      "descripcion_en_fuente": "Alcalde de Providencia",
+      "aviso": "La fuente codifica este registro como «Jefe de servicio». Una búsqueda por cargo «Alcalde» no lo devuelve."
+    },
+    "audiencias_registradas": {
+      "valor": 114,
+      "primera": "2025-01-03",
+      "ultima": "2026-10-27",
+      "al": "2026-12-05",
+      "traza": {
+        "fuente": "AUT-CPLT-INFOLOBBY-SPARQL",
+        "selector": "consultas/il-06-audiencias-conteo.rq",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/il-06-audiencias-conteo.csv",
+        "huella_proyeccion": "be3f48b29dd3d0d3211cae56d99da344c549ffa2be55a9e83d45ab7dc0481d5c",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "agregado; cambia con cada actualización mensual de la fuente"
+      },
+      "nota": "Un conteo de audiencias registradas no es una medida de conducta."
+    },
+    "muestra": {
+      "registro": "mu2287726821",
+      "ficha_oficial": "http://www.infolobby.cl/Ficha/Audiencia/mu2287726821",
+      "fecha_evento": "2025-01-17",
+      "forma": "Presencial",
+      "materias_registradas": 2,
+      "traza": {
+        "fuente": "AUT-CPLT-INFOLOBBY-SPARQL",
+        "selector": "consultas/il-07-audiencia-muestra.rq · selector fijo",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/il-07-audiencia-muestra.csv",
+        "huella_proyeccion": "e810ecf4b5ade602b8cf0dd789571b42c113b2dc84d4308725969110977f6ea2",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "reproducida dos veces con la misma huella"
+      },
+      "excluido": "asistentes, representados, lobistas, gestores, descripción, observaciones e identificador interno del registrador"
+    }
+  },
+  "vinculos": [
+    {
+      "de": "InfoLobby · registro MU228758074",
+      "a": "mandato",
+      "regla": "mandato unipersonal",
+      "estado": "confirmado_mandato",
+      "base": "código de organismo mu228; descripción «Alcalde de Providencia»; inicio 2024-12-06, igual al del acta"
+    },
+    {
+      "de": "InfoProbidad · 5 declaraciones",
+      "a": "mandato",
+      "regla": "mandato unipersonal",
+      "estado": "confirmado_mandato",
+      "base": "institución con IDORPortal mu228; cargo ALCALDE; fecha de asunción 2024-12-06, igual a la del acta"
+    },
+    {
+      "de": "InfoLobby",
+      "a": "InfoProbidad",
+      "regla": "clave de persona",
+      "estado": "pendiente_clave",
+      "base": "No se solicita ni compara el identificador de persona. Ambos registros quedan unidos solo a través del mandato."
+    }
+  ],
+  "actos_del_cargo": [
+    {
+      "acto": "Decreto alcaldicio de asunción",
+      "fecha_acto": "2024-12-06",
+      "calidad_del_firmante_en_documento": "Alcalde",
+      "traza": {
+        "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24067 · fila única · http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=%2B1iwbjUyNhc%2Bp5qrPVodOQ%3D%3D",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24067.csv",
+        "huella_proyeccion": "a5eecb454de431678076fb29e3adb60d7cc60a047b6b1450cb21eea1c4a53db0",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "lectura visual de la imagen del documento por el agente; falta confirmación humana",
+        "fecha_acto": "2024-12-06",
+        "fecha_en_tabla_de_la_fuente": "2024-12-06",
+        "huella_bytes_documento": "463fc5a5370234d8353e1babd5b48d3149adbb93e4d684ded1c8fc2dafeeb44b",
+        "bytes_documento": 339539
+      }
+    }
+  ],
+  "subrogancias": {
+    "valor": null,
+    "estado": "no extraídas",
+    "documentos_listados": 14,
+    "traza": {
+      "fuente": "AUT-MUNI-13123-TA-ALCALDE",
+      "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24088 · solo el total",
+      "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24088-total.csv",
+      "huella_proyeccion": "529b7536f067cc62bde27f45ea9c2ce8db4dcf449f07983dc79860c793e180bc",
+      "fecha_consulta": "2026-12-05",
+      "verificacion": "solo se guardó el total"
+    },
+    "nota": "La tabla «Orden de Subrogancia» lista decretos de subrogancia y de cometidos. Sus filas nombran a funcionarios y no se copiaron. Los actos dictados en esos intervalos no son del titular."
+  },
+  "organo_relacionado": [
+    {
+      "organo": "Concejo Municipal de Providencia",
+      "contenido": "Votaciones del concejo",
+      "documentos_listados": 37,
+      "atribucion": "del órgano; no se atribuye al alcalde",
+      "traza": {
+        "fuente": "AUT-MUNI-13123-TA-CONCEJO",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/22957 · solo el total",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-22957-total.csv",
+        "huella_proyeccion": "bef64d7717373b21902358e278736e0148fa5ecb7aa05855bf8059fa9a6864e7",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "solo se guardó el total"
+      }
+    },
+    {
+      "organo": "Concejo Municipal de Providencia",
+      "contenido": "Acuerdos del concejo, período 2024-2028",
+      "documentos_listados": 36,
+      "atribucion": "del órgano; no se atribuye al alcalde",
+      "traza": {
+        "fuente": "AUT-MUNI-13123-TA-CONCEJO",
+        "selector": "https://transparencia.providencia.cl/Carpeta/VerTabla/24070 · solo el total",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ta-24070-total.csv",
+        "huella_proyeccion": "aeec3444ff8a532263ab433b75272548f99d4e55397886201ddd854164fc3e83",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "solo se guardó el total"
+      }
+    }
+  ],
+  "trayectoria": {
+    "valor": [],
+    "estado": "pendiente_clave",
+    "nota": "Listar otros mandatos de la misma persona exige una clave de persona segura. Ver el ejemplo sintético."
+  },
+  "estudios": {
+    "valor": null,
+    "estado": "no se registra el dato individual",
+    "disponibilidad_en_fuente": {
+      "descripcion": "InfoProbidad tiene el predicado poseeProfesion (profesión declarada) en sus declaraciones y un vocabulario de profesiones. Se documenta que existe; no se proyecta para ninguna persona.",
+      "traza": {
+        "fuente": "AUT-CPLT-INFOPROBIDAD-SPARQL",
+        "selector": "consultas/ip-06-predicados-declaracion.rq · fila dip:poseeProfesion",
+        "evidencia": "knowledge/dominios/autoridades/evidencia/proyecciones/ip-06-predicados-declaracion.csv",
+        "huella_proyeccion": "74fab365223ff31c3eff4fc51d3ebce709cf929cb91c9269e5b9d5674a419b77",
+        "fecha_consulta": "2026-12-05",
+        "verificacion": "agregado de esquema, sin personas"
+      }
+    }
+  },
+  "fuentes": [
+    "AUT-CPLT-INFOLOBBY-SPARQL",
+    "AUT-CPLT-INFOPROBIDAD-SPARQL",
+    "AUT-MUNI-13123-TA-ALCALDE",
+    "AUT-MUNI-13123-TA-CONCEJO"
+  ],
+  "consultado": "2026-12-05",
+  "correcciones": []
+}

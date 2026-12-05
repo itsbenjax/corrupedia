@@ -1,0 +1,16 @@
+#! columnas="codigo","fechaEvento","fechaRegistro","forma","materias","registradoPor","ficha" minimo=1
+# InfoLobby · una audiencia por selector fijo (mu2287726821), en una sola fila.
+# Se excluyen asistentes, representados, lobistas, gestores, descripción, observaciones y el identificador
+# interno del registrador. Las materias se cuentan; no se copian.
+PREFIX cplt: <https://datosinfolobby.cplt.cl/ontologia/cplt#>
+SELECT ?codigo ?fechaEvento ?fechaRegistro ?forma (COUNT(DISTINCT ?m) AS ?materias) ?registradoPor ?ficha
+FROM <https://datosinfolobby.cplt.cl/infolobby>
+WHERE {
+  VALUES ?a { <https://datosinfolobby.cplt.cl/infolobby/registroaudiencia/mu2287726821> }
+  ?a a cplt:RegistroAudiencia ; cplt:codigoURI ?codigo ;
+     cplt:registraFichaPasivo <https://datosinfolobby.cplt.cl/infolobby/pasivo/MU228758074> ;
+     cplt:fechaEvento ?fechaEvento ; cplt:fechaRegistro ?fechaRegistro ; cplt:esDeTipo ?forma ;
+     cplt:registradoPor ?registradoPor ;
+     <http://www.w3.org/2000/01/rdf-schema#seeAlsoDev> ?ficha .
+  OPTIONAL { ?a cplt:materia ?m }
+} GROUP BY ?codigo ?fechaEvento ?fechaRegistro ?forma ?registradoPor ?ficha

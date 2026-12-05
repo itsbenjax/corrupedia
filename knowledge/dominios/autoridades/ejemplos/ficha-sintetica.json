@@ -1,0 +1,292 @@
+{
+  "_rotulo": "EJEMPLO SINTÉTICO · DATOS INVENTADOS · no corresponde a ninguna persona, organismo ni documento real",
+  "_proposito": "Mostrar los campos que el ejemplo real deja vacíos: término, cese, subrogancia y una corrección, y además los campos que solo existirían en un perfil publicado (nombre, trayectoria, estudios). Un perfil publicado no está autorizado y requiere revisión humana. Los identificadores, URL y huellas son ficticios y no deben consultarse.",
+  "ficha_id": "mandato:zz999:alcalde:2021-06-28:titular",
+  "organismo": {
+    "nombre": {
+      "valor": "Municipalidad de Ejemplo (sintética)",
+      "traza": [
+        {
+          "fuente": "SINT-ACTA",
+          "selector": "documento ficticio A-1",
+          "fecha_acto": "2021-06-10",
+          "fecha_consulta": "2026-12-05",
+          "huella_bytes_documento": "0000000000000000000000000000000000000000000000000000000000000000",
+          "verificacion": "sintético"
+        }
+      ]
+    },
+    "codigo": {
+      "valor": "zz999",
+      "traza": [
+        {
+          "fuente": "SINT-REGISTRO",
+          "selector": "código ficticio",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "sintético"
+        }
+      ]
+    },
+    "cut": {
+      "valor": "99999",
+      "traza": [
+        {
+          "fuente": "SINT-PADRON",
+          "selector": "fila ficticia",
+          "fecha_consulta": "2026-12-05",
+          "verificacion": "sintético"
+        }
+      ]
+    }
+  },
+  "cargo": {
+    "valor": "Alcalde",
+    "traza": [
+      {
+        "fuente": "SINT-ACTA",
+        "selector": "documento ficticio A-1",
+        "verificacion": "sintético"
+      }
+    ]
+  },
+  "calidad": {
+    "valor": "titular",
+    "traza": [
+      {
+        "fuente": "SINT-ACTA",
+        "selector": "documento ficticio A-1",
+        "verificacion": "sintético"
+      }
+    ]
+  },
+  "titular": {
+    "nombre": {
+      "valor": "Persona Sintética Uno",
+      "traza": [
+        {
+          "fuente": "SINT-ACTA",
+          "selector": "documento ficticio A-1",
+          "verificacion": "sintético"
+        }
+      ]
+    },
+    "nombres_publicados": [
+      {
+        "valor": "PERSONA SINTETICA UNO",
+        "traza": {
+          "fuente": "SINT-REGISTRO",
+          "selector": "registro ficticio R-1"
+        }
+      },
+      {
+        "valor": "Persona S. Uno",
+        "traza": {
+          "fuente": "SINT-AGENDA",
+          "selector": "registro ficticio G-1"
+        }
+      }
+    ],
+    "identificador_persona": {
+      "valor": null,
+      "nota": "No se guarda ningún identificador derivado de datos personales."
+    },
+    "_solo_en_perfil_publicado": "El nombre aparece aquí para ilustrar un perfil. La ficha interna no lo guarda."
+  },
+  "fechas": {
+    "inicio": {
+      "valor": "2021-06-28",
+      "traza": [
+        {
+          "fuente": "SINT-ACTA",
+          "selector": "documento ficticio A-1",
+          "fecha_acto": "2021-06-10",
+          "verificacion": "sintético"
+        }
+      ]
+    },
+    "termino": {
+      "valor": "2024-12-05",
+      "traza": [
+        {
+          "fuente": "SINT-ACTA",
+          "selector": "documento ficticio A-2 (proclamación de quien sucede, inicio 2024-12-06)",
+          "fecha_acto": "2024-11-29",
+          "verificacion": "sintético"
+        }
+      ]
+    },
+    "termino_previsto": {
+      "valor": "2024-12-05",
+      "estado": "derivado",
+      "norma_citada": "norma ficticia",
+      "cotejado_por": "humano@ejemplo",
+      "nota": "Solo se muestra porque una persona cotejó el texto oficial."
+    }
+  },
+  "investidura": [
+    {
+      "acto": "Acta de proclamación (ficticia)",
+      "emisor": "Tribunal Electoral de Ejemplo",
+      "fecha_acto": "2021-06-10",
+      "traza": {
+        "fuente": "SINT-ACTA",
+        "selector": "documento ficticio A-1"
+      }
+    },
+    {
+      "acto": "Decreto de asunción (ficticio)",
+      "emisor": "Municipalidad de Ejemplo (sintética)",
+      "fecha_acto": "2021-06-28",
+      "numero": {
+        "valor": "N.º 0000"
+      },
+      "traza": {
+        "fuente": "SINT-DECRETO",
+        "selector": "documento ficticio D-1"
+      }
+    }
+  ],
+  "declaraciones": {
+    "_regla": "Solo el hecho de declarar.",
+    "items": [
+      {
+        "tipo": "Primera declaración (por asunción de cargo)",
+        "fecha_declaracion": "2021-07-20",
+        "registro": "registro ficticio R-1"
+      },
+      {
+        "tipo": "Actualización periódica",
+        "fecha_declaracion": "2022-03-30",
+        "registro": "registro ficticio R-2"
+      },
+      {
+        "tipo": "Por cese de funciones",
+        "fecha_declaracion": "2024-12-20",
+        "registro": "registro ficticio R-3"
+      }
+    ],
+    "sin_registro": [
+      {
+        "tipo_esperado": "Actualización periódica 2023",
+        "texto_de_ficha": "No se encontró en la fuente al 2026-12-05.",
+        "nota": "No se escribe «no declaró»."
+      }
+    ]
+  },
+  "agenda_lobby": {
+    "registro_sujeto_pasivo": {
+      "valor": "ZZ999000001"
+    },
+    "audiencias_registradas": {
+      "valor": 12,
+      "primera": "2021-08-02",
+      "ultima": "2024-10-15",
+      "al": "2026-12-05",
+      "nota": "Un conteo de audiencias registradas no es una medida de conducta."
+    }
+  },
+  "vinculos": [
+    {
+      "de": "SINT-REGISTRO · R-1 a R-3",
+      "a": "mandato",
+      "regla": "mandato unipersonal",
+      "estado": "confirmado_mandato"
+    },
+    {
+      "de": "SINT-AGENDA · ZZ999000001",
+      "a": "mandato",
+      "regla": "mandato unipersonal",
+      "estado": "confirmado_mandato"
+    },
+    {
+      "de": "SINT-OTRO · registro con el mismo nombre en otro organismo",
+      "a": "persona",
+      "regla": "ninguna",
+      "estado": "candidato",
+      "nota": "Coincide solo el nombre. No se usa ni se suma."
+    }
+  ],
+  "actos_del_cargo": [
+    {
+      "acto": "Decreto N.º 0001 (ficticio)",
+      "fecha_acto": "2022-05-04",
+      "firmante_en_documento": "Persona Sintética Uno, Alcalde",
+      "traza": {
+        "fuente": "SINT-DECRETO",
+        "selector": "documento ficticio D-2"
+      }
+    }
+  ],
+  "subrogancias": {
+    "valor": [
+      {
+        "desde": "2023-02-06",
+        "hasta": "2023-02-17",
+        "acto": "Decreto de subrogancia N.º 0002 (ficticio)",
+        "nota": "Los actos de este intervalo no se listan en actos_del_cargo."
+      }
+    ]
+  },
+  "organo_relacionado": [
+    {
+      "organo": "Concejo Municipal de Ejemplo (sintético)",
+      "contenido": "Acuerdo N.º 00 (ficticio) que aprueba una adjudicación",
+      "atribucion": "del órgano; no se atribuye al alcalde"
+    },
+    {
+      "organo": "Municipalidad de Ejemplo (sintética)",
+      "contenido": "Contrato de obra (ficticio), etapa «adjudicación» acreditada",
+      "atribucion": "de la institución; mandato coincidente por fechas, sin autoría"
+    }
+  ],
+  "trayectoria": {
+    "valor": [
+      {
+        "ficha_id": "mandato:zz999:concejal:2016-12-06:titular",
+        "vinculo": "clave de persona segura (hipotética)",
+        "nota": "Mandato colegiado: solo podría listarse con una clave de persona segura y verificada."
+      }
+    ],
+    "_solo_en_perfil_publicado": "Exige una clave de persona segura, que hoy no existe."
+  },
+  "estudios": {
+    "profesion_declarada": {
+      "valor": "Profesión Ficticia",
+      "estado": "declarado, no verificado como título"
+    },
+    "titulos": {
+      "valor": [
+        {
+          "titulo": "Título Ficticio",
+          "institucion": "Universidad de Ejemplo (sintética)",
+          "anio": 2005,
+          "traza": {
+            "fuente": "SINT-RESENA",
+            "selector": "reseña oficial ficticia"
+          }
+        }
+      ]
+    },
+    "_solo_en_perfil_publicado": "La ficha interna solo documenta que la fuente ofrece el dato."
+  },
+  "fuentes": [
+    "SINT-ACTA",
+    "SINT-DECRETO",
+    "SINT-REGISTRO",
+    "SINT-AGENDA",
+    "SINT-PADRON",
+    "SINT-RESENA"
+  ],
+  "consultado": "2026-12-05",
+  "correcciones": [
+    {
+      "id": "corr-0000-0001",
+      "campo": "titular.nombre",
+      "tipo": "A",
+      "recibida": "2026-12-01",
+      "decision": "corregir",
+      "motivo": "El nombre se había tomado de la capa de texto de un PDF escaneado.",
+      "cerrada": "2026-12-02"
+    }
+  ]
+}

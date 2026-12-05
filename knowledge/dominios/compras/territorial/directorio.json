@@ -1,0 +1,5202 @@
+{
+  "codigos_institucion": 1296,
+  "cruces": [
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "87175",
+      "comuna": "Iquique",
+      "cut": "01101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE IQUIQUE"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "114923",
+      "comuna": "Alto Hospicio",
+      "cut": "01107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE ALTO HOSPICIO"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "94315",
+      "comuna": "Pozo Almonte",
+      "cut": "01401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "119487",
+      "comuna": "Camiña",
+      "cut": "01402",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CAMINA"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "1053458",
+      "comuna": "Colchane",
+      "cut": "01403",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COLCHANE"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116946",
+      "comuna": "Huara",
+      "cut": "01404",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE HUARA"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "118077",
+      "comuna": "Pica",
+      "cut": "01405",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PICA"
+      ],
+      "region": "Tarapacá",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Tarapacá"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "87653",
+      "comuna": "Antofagasta",
+      "cut": "02101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ANTOFAGASTA"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "117581",
+      "comuna": "Mejillones",
+      "cut": "02102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MEJILLONES"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "117579",
+      "comuna": "Sierra Gorda",
+      "cut": "02103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SIERRA GORDA"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "118079",
+      "comuna": "Taltal",
+      "cut": "02104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TALTAL"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "86917",
+      "comuna": "Calama",
+      "cut": "02201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CALAMA"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "119996",
+      "comuna": "Ollagüe",
+      "cut": "02202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE OLLAGUE"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 17,
+      "codigo_institucion": "113428",
+      "comuna": "San Pedro de Atacama",
+      "cut": "02203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN PEDRO DE ATACAMA"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115167",
+      "comuna": "Tocopilla",
+      "cut": "02301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TOCOPILLA"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "113738",
+      "comuna": "María Elena",
+      "cut": "02302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MARIA ELENA"
+      ],
+      "region": "Antofagasta",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "86872",
+      "comuna": "Copiapó",
+      "cut": "03101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COPIAPO"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "7364",
+      "comuna": "Caldera",
+      "cut": "03102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CALDERA"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "7360",
+      "comuna": "Tierra Amarilla",
+      "cut": "03103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TIERRA AMARILLA"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "109196",
+      "comuna": "Chañaral",
+      "cut": "03201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHANARAL"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7454",
+      "comuna": "Diego de Almagro",
+      "cut": "03202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE DIEGO DE ALMAGRO"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "86491",
+      "comuna": "Vallenar",
+      "cut": "03301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VALLENAR"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7328",
+      "comuna": "Alto del Carmen",
+      "cut": "03302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE ALTO DEL CARMEN"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "135567",
+      "comuna": "Freirina",
+      "cut": "03303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FREIRINA"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116406",
+      "comuna": "Huasco",
+      "cut": "03304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE HUASCO"
+      ],
+      "region": "Atacama",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87976",
+      "comuna": "La Serena",
+      "cut": "04101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE LA SERENA"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87901",
+      "comuna": "Coquimbo",
+      "cut": "04102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COQUIMBO"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "119639",
+      "comuna": "Andacollo",
+      "cut": "04103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ANDACOLLO"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116410",
+      "comuna": "La Higuera",
+      "cut": "04104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA HIGUERA"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "118075",
+          "nombre": "I MUNICIPALIDAD PAIHUANO",
+          "regiones_unidad": [
+            "Coquimbo"
+          ]
+        }
+      ],
+      "comuna": "Paiguano",
+      "cut": "04105",
+      "estado": "cruce pendiente",
+      "region": "Coquimbo"
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115303",
+      "comuna": "Vicuña",
+      "cut": "04106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VICUNA"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115164",
+      "comuna": "Illapel",
+      "cut": "04201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ILLAPEL"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "84473",
+      "comuna": "Canela",
+      "cut": "04202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CANELA"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "116401",
+      "comuna": "Los Vilos",
+      "cut": "04203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOS VILOS"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "116295",
+      "comuna": "Salamanca",
+      "cut": "04204",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SALAMANCA"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "99860",
+      "comuna": "Ovalle",
+      "cut": "04301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE OVALLE"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "115297",
+          "nombre": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
+          "regiones_unidad": [
+            "Coquimbo"
+          ]
+        }
+      ],
+      "comuna": "Combarbalá",
+      "cut": "04302",
+      "estado": "cruce pendiente",
+      "region": "Coquimbo"
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "112924",
+          "nombre": "I MUNICIPALIDAD DE MONTEPATRIA",
+          "regiones_unidad": [
+            "Coquimbo"
+          ]
+        }
+      ],
+      "comuna": "Monte Patria",
+      "cut": "04303",
+      "estado": "cruce pendiente",
+      "region": "Coquimbo"
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "117588",
+      "comuna": "Punitaqui",
+      "cut": "04304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUNITAQUI"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "114075",
+      "comuna": "Río Hurtado",
+      "cut": "04305",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RIO HURTADO"
+      ],
+      "region": "Coquimbo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Coquimbo"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87402",
+      "comuna": "Valparaíso",
+      "cut": "05101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VALPARAISO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 19,
+      "codigo_institucion": "113614",
+      "comuna": "Casablanca",
+      "cut": "05102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CASABLANCA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "94458",
+      "comuna": "Concón",
+      "cut": "05103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CONCON"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "108932",
+      "comuna": "Juan Fernández",
+      "cut": "05104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE JUAN FERNANDEZ"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "119270",
+      "comuna": "Puchuncaví",
+      "cut": "05105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUCHUNCAVI"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "138454",
+      "comuna": "Quintero",
+      "cut": "05107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUINTERO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87399",
+      "comuna": "Viña del Mar",
+      "cut": "05109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VINA DEL MAR"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "119852",
+      "comuna": "Isla de Pascua",
+      "cut": "05201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ISLA DE PASCUA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "101002",
+      "comuna": "Los Andes",
+      "cut": "05301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE LOS ANDES"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "121539",
+      "comuna": "Calle Larga",
+      "cut": "05302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CALLE LARGA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "114918",
+      "comuna": "Rinconada",
+      "cut": "05303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RINCONADA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116226",
+      "comuna": "San Esteban",
+      "cut": "05304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN ESTEBAN"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "100648",
+      "comuna": "La Ligua",
+      "cut": "05401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA LIGUA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115459",
+      "comuna": "Cabildo",
+      "cut": "05402",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CABILDO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "115302",
+      "comuna": "Papudo",
+      "cut": "05403",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PAPUDO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116223",
+      "comuna": "Petorca",
+      "cut": "05404",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PETORCA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "132199",
+      "comuna": "Zapallar",
+      "cut": "05405",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ZAPALLAR"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 16,
+      "codigo_institucion": "88203",
+      "comuna": "Quillota",
+      "cut": "05501",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUILLOTA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "115185",
+          "nombre": "I MUNICIPALIDAD DE LA CALERA",
+          "regiones_unidad": [
+            "Valparaíso"
+          ]
+        }
+      ],
+      "comuna": "Calera",
+      "cut": "05502",
+      "estado": "cruce pendiente",
+      "region": "Valparaíso"
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116733",
+      "comuna": "Hijuelas",
+      "cut": "05503",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE HIJUELAS"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "113255",
+      "comuna": "La Cruz",
+      "cut": "05504",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA CRUZ"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115468",
+      "comuna": "Nogales",
+      "cut": "05506",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NOGALES"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "100318",
+      "comuna": "San Antonio",
+      "cut": "05601",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN ANTONIO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "7294",
+      "comuna": "Algarrobo",
+      "cut": "05602",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ALGARROBO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "99569",
+      "comuna": "Cartagena",
+      "cut": "05603",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CARTAGENA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116298",
+      "comuna": "El Quisco",
+      "cut": "05604",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE EL QUISCO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7066",
+      "comuna": "El Tabo",
+      "cut": "05605",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE EL TABO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "113981",
+      "comuna": "Santo Domingo",
+      "cut": "05606",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SANTO DOMINGO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "100158",
+      "comuna": "San Felipe",
+      "cut": "05701",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN FELIPE"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "129737",
+      "comuna": "Catemu",
+      "cut": "05702",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CATEMU"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "118072",
+          "nombre": "I MUNICIPALIDAD DE LLAY LLAY",
+          "regiones_unidad": [
+            "Valparaíso"
+          ]
+        }
+      ],
+      "comuna": "Llaillay",
+      "cut": "05703",
+      "estado": "cruce pendiente",
+      "region": "Valparaíso"
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "113618",
+      "comuna": "Panquehue",
+      "cut": "05704",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PANQUEHUE"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "98280",
+      "comuna": "Putaendo",
+      "cut": "05705",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUTAENDO"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "117210",
+      "comuna": "Santa María",
+      "cut": "05706",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SANTA MARIA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87633",
+      "comuna": "Quilpué",
+      "cut": "05801",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I. MUNICIPALIDAD DE QUILPUE"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 21,
+      "codigo_institucion": "7492",
+      "comuna": "Limache",
+      "cut": "05802",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LIMACHE"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "114724",
+      "comuna": "Olmué",
+      "cut": "05803",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE OLMUE"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7233",
+      "comuna": "Villa Alemana",
+      "cut": "05804",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VILLA ALEMANA"
+      ],
+      "region": "Valparaíso",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87167",
+      "comuna": "Rancagua",
+      "cut": "06101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RANCAGUA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "165106",
+      "comuna": "Codegua",
+      "cut": "06102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CODEGUA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "113254",
+      "comuna": "Coinco",
+      "cut": "06103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COINCO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 11,
+      "codigo_institucion": "119266",
+      "comuna": "Coltauco",
+      "cut": "06104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COLTAUCO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "123788",
+      "comuna": "Doñihue",
+      "cut": "06105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE DONIHUE"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "148507",
+      "comuna": "Graneros",
+      "cut": "06106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE GRANEROS"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 13,
+      "codigo_institucion": "116296",
+      "comuna": "Las Cabras",
+      "cut": "06107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAS CABRAS"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "113852",
+      "comuna": "Machalí",
+      "cut": "06108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE MACHALI"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115609",
+      "comuna": "Malloa",
+      "cut": "06109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MALLOA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "99101",
+      "comuna": "Mostazal",
+      "cut": "06110",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MOSTAZAL"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "119273",
+      "comuna": "Olivar",
+      "cut": "06111",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE OLIVAR"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "118861",
+      "comuna": "Peumo",
+      "cut": "06112",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PEUMO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "118621",
+      "comuna": "Pichidegua",
+      "cut": "06113",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PICHIDEGUA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "115010",
+      "comuna": "Quinta de Tilcoco",
+      "cut": "06114",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUINTA DE TILCOCO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "100555",
+      "comuna": "Rengo",
+      "cut": "06115",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RENGO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "116215",
+      "comuna": "Requínoa",
+      "cut": "06116",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE REQUINOA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "135559",
+      "comuna": "San Vicente",
+      "cut": "06117",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN VICENTE"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "117179",
+      "comuna": "Pichilemu",
+      "cut": "06201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE PICHILEMU"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "165285",
+      "comuna": "La Estrella",
+      "cut": "06202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA ESTRELLA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7365",
+      "comuna": "Litueche",
+      "cut": "06203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LITUECHE"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "115304",
+          "nombre": "I MUNICIPALIDAD DE MARCHIGUE",
+          "regiones_unidad": [
+            "Lib. Gral. Bdo. O'Higgins"
+          ]
+        }
+      ],
+      "comuna": "Marchihue",
+      "cut": "06204",
+      "estado": "cruce pendiente",
+      "region": "Libertador General Bernardo O'Higgins"
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "118625",
+      "comuna": "Navidad",
+      "cut": "06205",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NAVIDAD"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "118971",
+      "comuna": "Paredones",
+      "cut": "06206",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PAREDONES"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "7482",
+      "comuna": "San Fernando",
+      "cut": "06301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN FERNANDO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "92414",
+      "comuna": "Chépica",
+      "cut": "06302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHEPICA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "116404",
+      "comuna": "Chimbarongo",
+      "cut": "06303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHIMBARONGO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "113258",
+      "comuna": "Lolol",
+      "cut": "06304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOLOL"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "116750",
+      "comuna": "Nancagua",
+      "cut": "06305",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NANCAGUA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "123526",
+      "comuna": "Palmilla",
+      "cut": "06306",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PALMILLA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "118619",
+      "comuna": "Peralillo",
+      "cut": "06307",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PERALILLO"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "118087",
+      "comuna": "Placilla",
+      "cut": "06308",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PLACILLA"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116402",
+      "comuna": "Pumanque",
+      "cut": "06309",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUMANQUE"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "117584",
+      "comuna": "Santa Cruz",
+      "cut": "06310",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SANTA CRUZ"
+      ],
+      "region": "Libertador General Bernardo O'Higgins",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Lib. Gral. Bdo. O'Higgins"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "84480",
+      "comuna": "Talca",
+      "cut": "07101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TALCA"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "102316",
+      "comuna": "Constitución",
+      "cut": "07102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CONSTITUCION"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "133311",
+      "comuna": "Curepto",
+      "cut": "07103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CUREPTO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "116944",
+      "comuna": "Empedrado",
+      "cut": "07104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE EMPEDRADO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "118070",
+      "comuna": "Maule",
+      "cut": "07105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MAULE"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "116729",
+      "comuna": "Pelarco",
+      "cut": "07106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PELARCO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115166",
+      "comuna": "Pencahue",
+      "cut": "07107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PENCAHUE"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "89591",
+      "comuna": "Río Claro",
+      "cut": "07108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RIO CLARO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "93774",
+      "comuna": "San Clemente",
+      "cut": "07109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN CLEMENTE"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "113913",
+      "comuna": "San Rafael",
+      "cut": "07110",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN RAFAEL"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "7351",
+      "comuna": "Cauquenes",
+      "cut": "07201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CAUQUENES"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7501",
+      "comuna": "Chanco",
+      "cut": "07202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHANCO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "113978",
+      "comuna": "Pelluhue",
+      "cut": "07203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PELLUHUE"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 11,
+      "codigo_institucion": "87838",
+      "comuna": "Curicó",
+      "cut": "07301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CURICO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule",
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "118855",
+      "comuna": "Hualañé",
+      "cut": "07302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE HUALANE"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "114398",
+      "comuna": "Licantén",
+      "cut": "07303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LICANTEN"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "84961",
+      "comuna": "Molina",
+      "cut": "07304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE MOLINA"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "117589",
+      "comuna": "Rauco",
+      "cut": "07305",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RAUCO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "141881",
+      "comuna": "Romeral",
+      "cut": "07306",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I.MUNICIPALIDAD DE ROMERAL"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "7356",
+      "comuna": "Sagrada Familia",
+      "cut": "07307",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD  DE SAGRADA FAMILIA"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "116299",
+      "comuna": "Teno",
+      "cut": "07308",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TENO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "114914",
+      "comuna": "Vichuquén",
+      "cut": "07309",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VICHUQUEN"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "86545",
+      "comuna": "Linares",
+      "cut": "07401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LINARES"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "124195",
+      "comuna": "Colbún",
+      "cut": "07402",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE COLBUN"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "120788",
+      "comuna": "Longaví",
+      "cut": "07403",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LONGAVI"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "94459",
+      "comuna": "Parral",
+      "cut": "07404",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PARRAL"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "113252",
+      "comuna": "Retiro",
+      "cut": "07405",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE RETIRO"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "86407",
+      "comuna": "San Javier",
+      "cut": "07406",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN JAVIER"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7363",
+      "comuna": "Villa Alegre",
+      "cut": "07407",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VILLA ALEGRE"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "116738",
+      "comuna": "Yerbas Buenas",
+      "cut": "07408",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE YERBAS BUENAS"
+      ],
+      "region": "Maule",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 19,
+      "codigo_institucion": "87382",
+      "comuna": "Concepción",
+      "cut": "08101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CONCEPCION"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío",
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "100448",
+      "comuna": "Coronel",
+      "cut": "08102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CORONEL"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "100523",
+      "comuna": "Chiguayante",
+      "cut": "08103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHIGUAYANTE"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115285",
+      "comuna": "Florida",
+      "cut": "08104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FLORIDA"
+      ],
+      "region": "Biobío",
+      "region_compatible": false,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "140867",
+      "comuna": "Hualqui",
+      "cut": "08105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE HUALQUI"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "113259",
+      "comuna": "Lota",
+      "cut": "08106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOTA"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "142575",
+      "comuna": "Penco",
+      "cut": "08107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PENCO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "100704",
+      "comuna": "San Pedro de la Paz",
+      "cut": "08108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN PEDRO DE LA PAZ"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Atacama",
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "118623",
+      "comuna": "Santa Juana",
+      "cut": "08109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SANTA JUANA"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 11,
+      "codigo_institucion": "86586",
+      "comuna": "Talcahuano",
+      "cut": "08110",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TALCAHUANO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "98443",
+      "comuna": "Tomé",
+      "cut": "08111",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TOME"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "123786",
+      "comuna": "Hualpén",
+      "cut": "08112",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE HUALPEN"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "118096",
+      "comuna": "Lebu",
+      "cut": "08201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LEBU"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "7050",
+      "comuna": "Arauco",
+      "cut": "08202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ARAUCO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "119488",
+      "comuna": "Cañete",
+      "cut": "08203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CANETE"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "141884",
+      "comuna": "Contulmo",
+      "cut": "08204",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CONTULMO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "127036",
+      "comuna": "Curanilahue",
+      "cut": "08205",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CURANILAHUE"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "118620",
+          "nombre": "I MUNICIPALIDAD DE LOS ALAMOS DEPTO COMUNAL",
+          "regiones_unidad": [
+            "Bío-Bío",
+            "Metropolitana"
+          ]
+        }
+      ],
+      "comuna": "Los Alamos",
+      "cut": "08206",
+      "estado": "cruce pendiente",
+      "region": "Biobío"
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "183037",
+      "comuna": "Tirúa",
+      "cut": "08207",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TIRUA"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "87187",
+      "comuna": "Los Angeles",
+      "cut": "08301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOS ANGELES"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "119484",
+      "comuna": "Antuco",
+      "cut": "08302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ANTUCO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "120186",
+      "comuna": "Cabrero",
+      "cut": "08303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CABRERO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116405",
+      "comuna": "Laja",
+      "cut": "08304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAJA"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "115311",
+      "comuna": "Mulchén",
+      "cut": "08305",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MULCHEN"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "135561",
+      "comuna": "Nacimiento",
+      "cut": "08306",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NACIMIENTO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "142508",
+      "comuna": "Negrete",
+      "cut": "08307",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NEGRETE"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116940",
+      "comuna": "Quilaco",
+      "cut": "08308",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUILACO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115979",
+      "comuna": "Quilleco",
+      "cut": "08309",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUILLECO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "136421",
+      "comuna": "San Rosendo",
+      "cut": "08310",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN ROSENDO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "118860",
+      "comuna": "Santa Bárbara",
+      "cut": "08311",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SANTA BARBARA"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "114395",
+      "comuna": "Tucapel",
+      "cut": "08312",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TUCAPEL"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "120004",
+      "comuna": "Yumbel",
+      "cut": "08313",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE YUMBEL"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "182336",
+      "comuna": "Alto Biobío",
+      "cut": "08314",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE ALTO BIOBIO"
+      ],
+      "region": "Biobío",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Bío-Bío"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7321",
+      "comuna": "Temuco",
+      "cut": "09101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TEMUCO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115186",
+      "comuna": "Carahue",
+      "cut": "09102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CARAHUE"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "129738",
+      "comuna": "Cunco",
+      "cut": "09103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CUNCO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "118093",
+      "comuna": "Curarrehue",
+      "cut": "09104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CURARREHUE"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "118089",
+      "comuna": "Freire",
+      "cut": "09105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FREIRE"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "124203",
+      "comuna": "Galvarino",
+      "cut": "09106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE GALVARINO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "117586",
+      "comuna": "Gorbea",
+      "cut": "09107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE GORBEA"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "124577",
+      "comuna": "Lautaro",
+      "cut": "09108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAUTARO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "113851",
+      "comuna": "Loncoche",
+      "cut": "09109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LONCOCHE"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "121617",
+      "comuna": "Melipeuco",
+      "cut": "09110",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD MELIPEUCO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "114924",
+      "comuna": "Nueva Imperial",
+      "cut": "09111",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NUEVA IMPERIAL"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "90886",
+      "comuna": "Padre Las Casas",
+      "cut": "09112",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PADRE LAS CASAS"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "133899",
+      "comuna": "Perquenco",
+      "cut": "09113",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PERQUENCO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "116411",
+      "comuna": "Pitrufquén",
+      "cut": "09114",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PITRUFQUEN"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "86943",
+      "comuna": "Pucón",
+      "cut": "09115",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUCON"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "115313",
+      "comuna": "Saavedra",
+      "cut": "09116",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAAVEDRA"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115280",
+      "comuna": "Teodoro Schmidt",
+      "cut": "09117",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD TEODORO SCHMIDT"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "117582",
+      "comuna": "Toltén",
+      "cut": "09118",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE TOLTEN"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115009",
+      "comuna": "Vilcún",
+      "cut": "09119",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VILCUN"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 22,
+      "codigo_institucion": "118084",
+      "comuna": "Villarrica",
+      "cut": "09120",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VILLARRICA"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía",
+        "Maule",
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "165105",
+      "comuna": "Cholchol",
+      "cut": "09121",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE CHOLCHOL"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 35,
+      "codigo_institucion": "100156",
+      "comuna": "Angol",
+      "cut": "09201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ANGOL"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 15,
+      "codigo_institucion": "113853",
+      "comuna": "Collipulli",
+      "cut": "09202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COLLIPULLI"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 16,
+      "codigo_institucion": "121613",
+      "comuna": "Curacautín",
+      "cut": "09203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CURACAUTIN"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "132741",
+      "comuna": "Ercilla",
+      "cut": "09204",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ERCILLA"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "119994",
+      "comuna": "Lonquimay",
+      "cut": "09205",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LONQUIMAY"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "116408",
+      "comuna": "Los Sauces",
+      "cut": "09206",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOS SAUCES"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "138211",
+      "comuna": "Lumaco",
+      "cut": "09207",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE LUMACO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116945",
+      "comuna": "Purén",
+      "cut": "09208",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUREN"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 12,
+      "codigo_institucion": "118073",
+      "comuna": "Renaico",
+      "cut": "09209",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RENAICO"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115163",
+      "comuna": "Traiguén",
+      "cut": "09210",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE TRAIGUEN"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 18,
+      "codigo_institucion": "116399",
+      "comuna": "Victoria",
+      "cut": "09211",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VICTORIA"
+      ],
+      "region": "La Araucanía",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Araucanía"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "86507",
+      "comuna": "Puerto Montt",
+      "cut": "10101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUERTO MONTT"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115011",
+      "comuna": "Calbuco",
+      "cut": "10102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CALBUCO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "182424",
+      "comuna": "Cochamó",
+      "cut": "10103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD COCHAMO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "119651",
+      "comuna": "Fresia",
+      "cut": "10104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FRESIA"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "84478",
+      "comuna": "Frutillar",
+      "cut": "10105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FRUTILLAR"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "7304",
+      "comuna": "Los Muermos",
+      "cut": "10106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOS MUERMOS"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "7064",
+      "comuna": "Llanquihue",
+      "cut": "10107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LLANQUIHUE"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "120791",
+      "comuna": "Maullín",
+      "cut": "10108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MAULLIN"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "102868",
+      "comuna": "Puerto Varas",
+      "cut": "10109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUERTO VARAS"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "100127",
+      "comuna": "Castro",
+      "cut": "10201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CASTRO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "98452",
+      "comuna": "Ancud",
+      "cut": "10202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ANCUD"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "115168",
+      "comuna": "Chonchi",
+      "cut": "10203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHONCHI"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "114393",
+      "comuna": "Curaco de Vélez",
+      "cut": "10204",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CURACO DE VELEZ"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "115165",
+      "comuna": "Dalcahue",
+      "cut": "10205",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE DALCAHUE"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "116403",
+      "comuna": "Puqueldón",
+      "cut": "10206",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUQUELDON"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "112919",
+      "comuna": "Queilén",
+      "cut": "10207",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUEILEN"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "110102",
+      "comuna": "Quellón",
+      "cut": "10208",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE QUELLÓN"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "125066",
+      "comuna": "Quemchi",
+      "cut": "10209",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUEMCHI"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 18,
+      "codigo_institucion": "116731",
+      "comuna": "Quinchao",
+      "cut": "10210",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUINCHAO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "84959",
+      "comuna": "Osorno",
+      "cut": "10301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE OSORNO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "104899",
+      "comuna": "Puerto Octay",
+      "cut": "10302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD PUERTO OCTAY"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "114916",
+      "comuna": "Purranque",
+      "cut": "10303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PURRANQUE"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "105334",
+      "comuna": "Puyehue",
+      "cut": "10304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUYEHUE"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7367",
+      "comuna": "Río Negro",
+      "cut": "10305",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RIO NEGRO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "118085",
+      "comuna": "San Juan de la Costa",
+      "cut": "10306",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE SAN JUAN DE LA COSTA"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "111960",
+      "comuna": "San Pablo",
+      "cut": "10307",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN PABLO"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "114392",
+      "comuna": "Chaitén",
+      "cut": "10401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHAITEN"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "118068",
+      "comuna": "Futaleufú",
+      "cut": "10402",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FUTALEUFU"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "106170",
+      "comuna": "Hualaihué",
+      "cut": "10403",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE HUALAIHUE"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "110393",
+      "comuna": "Palena",
+      "cut": "10404",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PALENA"
+      ],
+      "region": "Los Lagos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Lagos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 14,
+      "codigo_institucion": "7071",
+      "comuna": "Coyhaique",
+      "cut": "11101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COYHAIQUE"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "123529",
+      "comuna": "Lago Verde",
+      "cut": "11102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAGO VERDE"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "100049",
+      "comuna": "Aysén",
+      "cut": "11201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE AYSEN"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "116747",
+      "comuna": "Cisnes",
+      "cut": "11202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CISNES"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "165107",
+          "nombre": "I MUNICIPALIDAD DE LAS GUAITECAS",
+          "regiones_unidad": [
+            "Aysén"
+          ]
+        }
+      ],
+      "comuna": "Guaitecas",
+      "cut": "11203",
+      "estado": "cruce pendiente",
+      "region": "Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "116942",
+      "comuna": "Cochrane",
+      "cut": "11301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COCHRANE"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "115463",
+      "comuna": "O'Higgins",
+      "cut": "11302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE O HIGGINS"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "7301",
+      "comuna": "Tortel",
+      "cut": "11303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE TORTEL"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 15,
+      "codigo_institucion": "154782",
+      "comuna": "Chile Chico",
+      "cut": "11401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHILE CHICO"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 13,
+      "codigo_institucion": "120002",
+      "comuna": "Río Ibáñez",
+      "cut": "11402",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD RIO IBANEZ"
+      ],
+      "region": "Aysén del General Carlos Ibáñez del Campo",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Aysén"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 13,
+      "codigo_institucion": "86580",
+      "comuna": "Punta Arenas",
+      "cut": "12101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUNTA ARENAS"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "119999",
+      "comuna": "Laguna Blanca",
+      "cut": "12102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAGUNA BLANCA"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "115301",
+      "comuna": "Río Verde",
+      "cut": "12103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE RIO VERDE"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115795",
+      "comuna": "San Gregorio",
+      "cut": "12104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE SAN GREGORIO"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "116407",
+      "comuna": "Cabo de Hornos",
+      "cut": "12201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CABO DE HORNOS"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "115798",
+      "comuna": "Porvenir",
+      "cut": "12301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I.MUNICIPALIDAD DE PORVENIR"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "117585",
+      "comuna": "Primavera",
+      "cut": "12302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PRIMAVERA"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "224045",
+      "comuna": "Timaukel",
+      "cut": "12303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE TIMAUKEL"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "98448",
+      "comuna": "Natales",
+      "cut": "12401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE NATALES"
+      ],
+      "region": "Magallanes y de la Antártica Chilena",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Magallanes y Antártica"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "106000",
+          "nombre": "ILUSTRE MUNICIPALIDAD DE TORRES DEL PAIN",
+          "regiones_unidad": [
+            "Magallanes y Antártica"
+          ]
+        }
+      ],
+      "comuna": "Torres del Paine",
+      "cut": "12402",
+      "estado": "cruce pendiente",
+      "region": "Magallanes y de la Antártica Chilena"
+    },
+    {
+      "cantidad_codigos_unidad": 50,
+      "codigo_institucion": "86568",
+      "comuna": "Santiago",
+      "cut": "13101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SANTIAGO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7241",
+      "comuna": "Cerrillos",
+      "cut": "13102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CERRILLOS"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "86664",
+      "comuna": "Cerro Navia",
+      "cut": "13103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I.MUNICIPALIDAD DE CERRO NAVIA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "84958",
+      "comuna": "Conchalí",
+      "cut": "13104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CONCHALI"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "7496",
+          "nombre": "I MUNICIPALIDAD DE LA COMUNA DE EL BOSQUE",
+          "regiones_unidad": [
+            "Metropolitana"
+          ]
+        }
+      ],
+      "comuna": "El Bosque",
+      "cut": "13105",
+      "estado": "cruce pendiente",
+      "region": "Metropolitana de Santiago"
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "87824",
+      "comuna": "Estación Central",
+      "cut": "13106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD ESTACION CENTRAL"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "100739",
+      "comuna": "Huechuraba",
+      "cut": "13107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE HUECHURABA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 6,
+      "codigo_institucion": "99105",
+      "comuna": "Independencia",
+      "cut": "13108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE INDEPENDENCIA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "100488",
+      "comuna": "La Cisterna",
+      "cut": "13109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA CISTERNA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "86766",
+      "comuna": "La Florida",
+      "cut": "13110",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA FLORIDA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "112097",
+      "comuna": "La Granja",
+      "cut": "13111",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA GRANJA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "83825",
+      "comuna": "La Pintana",
+      "cut": "13112",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA PINTANA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "7366",
+      "comuna": "La Reina",
+      "cut": "13113",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA REINA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "86571",
+      "comuna": "Las Condes",
+      "cut": "13114",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAS CONDES"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "100155",
+      "comuna": "Lo Barnechea",
+      "cut": "13115",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD LO BARNECHEA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "86518",
+      "comuna": "Lo Espejo",
+      "cut": "13116",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LO ESPEJO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "87373",
+      "comuna": "Lo Prado",
+      "cut": "13117",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LO PRADO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "84300",
+      "comuna": "Macul",
+      "cut": "13118",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE MACUL"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "93619",
+      "comuna": "Maipú",
+      "cut": "13119",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MAIPU"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "86764",
+      "comuna": "Ñuñoa",
+      "cut": "13120",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NUNOA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "87104",
+      "comuna": "Pedro Aguirre Cerda",
+      "cut": "13121",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD PEDRO AGUIRRE CERDA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "87172",
+      "comuna": "Peñalolén",
+      "cut": "13122",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PENALOLEN"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 12,
+      "codigo_institucion": "88102",
+      "comuna": "Providencia",
+      "cut": "13123",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PROVIDENCIA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "84149",
+      "comuna": "Pudahuel",
+      "cut": "13124",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE PUDAHUEL"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "88313",
+      "comuna": "Quilicura",
+      "cut": "13125",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE QUILICURA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "88075",
+      "comuna": "Quinta Normal",
+      "cut": "13126",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE QUINTA NORMAL"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "7325",
+      "comuna": "Recoleta",
+      "cut": "13127",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RECOLETA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana",
+        "Valparaíso"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "87185",
+      "comuna": "Renca",
+      "cut": "13128",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RENCA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 1,
+      "codigo_institucion": "7135",
+      "comuna": "San Joaquín",
+      "cut": "13129",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD SAN JOAQUIN"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "7498",
+      "comuna": "San Miguel",
+      "cut": "13130",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN MIGUEL"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "7355",
+      "comuna": "San Ramón",
+      "cut": "13131",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN RAMON"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana",
+        "Sin información"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 36,
+      "codigo_institucion": "98462",
+      "comuna": "Vitacura",
+      "cut": "13132",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE VITACURA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "87388",
+      "comuna": "Puente Alto",
+      "cut": "13201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PUENTE ALTO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "100072",
+      "comuna": "Pirque",
+      "cut": "13202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PIRQUE"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "115457",
+      "comuna": "San José de Maipo",
+      "cut": "13203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN JOSE DE MAIPO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "99322",
+      "comuna": "Colina",
+      "cut": "13301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COLINA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "118067",
+      "comuna": "Lampa",
+      "cut": "13302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAMPA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "116218",
+          "nombre": "I MUNICIPALIDAD DE TIL TIL",
+          "regiones_unidad": [
+            "Metropolitana"
+          ]
+        }
+      ],
+      "comuna": "Tiltil",
+      "cut": "13303",
+      "estado": "cruce pendiente",
+      "region": "Metropolitana de Santiago"
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "86548",
+      "comuna": "San Bernardo",
+      "cut": "13401",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN BERNARDO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "100090",
+      "comuna": "Buin",
+      "cut": "13402",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE BUIN"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "116219",
+      "comuna": "Calera de Tango",
+      "cut": "13403",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CALERA DE TANGO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "100728",
+      "comuna": "Paine",
+      "cut": "13404",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PAINE"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 2,
+      "codigo_institucion": "98901",
+      "comuna": "Melipilla",
+      "cut": "13501",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE MELIPILLA"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "111124",
+      "comuna": "Alhué",
+      "cut": "13502",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ALHUE"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "125602",
+      "comuna": "Curacaví",
+      "cut": "13503",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CURACAVI"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "120798",
+      "comuna": "María Pinto",
+      "cut": "13504",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MARIA PINTO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "142855",
+      "comuna": "San Pedro",
+      "cut": "13505",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN PEDRO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "99765",
+      "comuna": "Talagante",
+      "cut": "13601",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE TALAGANTE"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116741",
+      "comuna": "El Monte",
+      "cut": "13602",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE EL MONTE"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "117181",
+      "comuna": "Isla de Maipo",
+      "cut": "13603",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ISLA DE MAIPO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "117406",
+      "comuna": "Padre Hurtado",
+      "cut": "13604",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PADRE HURTADO"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "100137",
+      "comuna": "Peñaflor",
+      "cut": "13605",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE PEÑAFLOR"
+      ],
+      "region": "Metropolitana de Santiago",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Metropolitana"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "84152",
+      "comuna": "Valdivia",
+      "cut": "14101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD VALDIVIA"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "119089",
+      "comuna": "Corral",
+      "cut": "14102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "MUNICIPALIDAD DE CORRAL"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "106876",
+      "comuna": "Lanco",
+      "cut": "14103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LANCO"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "7159",
+      "comuna": "Los Lagos",
+      "cut": "14104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LOS LAGOS"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115464",
+      "comuna": "Máfil",
+      "cut": "14105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MAFIL"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "120001",
+      "comuna": "Mariquina",
+      "cut": "14106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE MARIQUINA"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116744",
+      "comuna": "Paillaco",
+      "cut": "14107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PAILLACO"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 10,
+      "codigo_institucion": "115284",
+      "comuna": "Panguipulli",
+      "cut": "14108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PANGUIPULLI"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "114725",
+      "comuna": "La Unión",
+      "cut": "14201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LA UNION"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "106880",
+      "comuna": "Futrono",
+      "cut": "14202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE FUTRONO"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "113735",
+      "comuna": "Lago Ranco",
+      "cut": "14203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE LAGO RANCO"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "117580",
+      "comuna": "Río Bueno",
+      "cut": "14204",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE RIO BUENO"
+      ],
+      "region": "Los Ríos",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Los Ríos"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "86624",
+      "comuna": "Arica",
+      "cut": "15101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE ARICA"
+      ],
+      "region": "Arica y Parinacota",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Arica y Parinacota"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "294421",
+      "comuna": "Camarones",
+      "cut": "15102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CAMARONES"
+      ],
+      "region": "Arica y Parinacota",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Arica y Parinacota"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "119479",
+      "comuna": "Putre",
+      "cut": "15201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE PUTRE"
+      ],
+      "region": "Arica y Parinacota",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Arica y Parinacota"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "118859",
+      "comuna": "General Lagos",
+      "cut": "15202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS"
+      ],
+      "region": "Arica y Parinacota",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Arica y Parinacota"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 9,
+      "codigo_institucion": "88254",
+      "comuna": "Chillán",
+      "cut": "16101",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE CHILLAN"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Maule",
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "118069",
+      "comuna": "Bulnes",
+      "cut": "16102",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE BULNES"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "116221",
+      "comuna": "Chillán Viejo",
+      "cut": "16103",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE CHILLAN VIEJO"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "123784",
+      "comuna": "El Carmen",
+      "cut": "16104",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE EL CARMEN"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "117587",
+      "comuna": "Pemuco",
+      "cut": "16105",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PEMUCO"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "118071",
+      "comuna": "Pinto",
+      "cut": "16106",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PINTO"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 16,
+      "codigo_institucion": "135562",
+      "comuna": "Quillón",
+      "cut": "16107",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE QUILLON"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "116409",
+      "comuna": "San Ignacio",
+      "cut": "16108",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN IGNACIO"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "115294",
+      "comuna": "Yungay",
+      "cut": "16109",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE YUNGAY"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "124198",
+      "comuna": "Quirihue",
+      "cut": "16201",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE QUIRIHUE"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "114925",
+      "comuna": "Cobquecura",
+      "cut": "16202",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COBQUECURA"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 7,
+      "codigo_institucion": "116742",
+      "comuna": "Coelemu",
+      "cut": "16203",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COELEMU"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7051",
+      "comuna": "Ninhue",
+      "cut": "16204",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE NINHUE"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "115299",
+      "comuna": "Portezuelo",
+      "cut": "16205",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE PORTEZUELO"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7418",
+      "comuna": "Ranquil",
+      "cut": "16206",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE RANQUIL"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "candidatos": [
+        {
+          "codigo_institucion": "145365",
+          "nombre": "I MUNICIPALIDAD DE TREHUACO",
+          "regiones_unidad": [
+            "Ñuble"
+          ]
+        }
+      ],
+      "comuna": "Treguaco",
+      "cut": "16207",
+      "estado": "cruce pendiente",
+      "region": "Ñuble"
+    },
+    {
+      "cantidad_codigos_unidad": 5,
+      "codigo_institucion": "100107",
+      "comuna": "San Carlos",
+      "cut": "16301",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE SAN CARLOS"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "7146",
+      "comuna": "Coihueco",
+      "cut": "16302",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE COIHUECO"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 4,
+      "codigo_institucion": "134356",
+      "comuna": "Ñiquén",
+      "cut": "16303",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "ILUSTRE MUNICIPALIDAD DE ÑIQUEN"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 8,
+      "codigo_institucion": "128889",
+      "comuna": "San Fabián",
+      "cut": "16304",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN FABIAN"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    },
+    {
+      "cantidad_codigos_unidad": 3,
+      "codigo_institucion": "7158",
+      "comuna": "San Nicolás",
+      "cut": "16305",
+      "estado": "coincidencia nominal de directorio",
+      "nombres_institucion": [
+        "I MUNICIPALIDAD DE SAN NICOLAS"
+      ],
+      "region": "Ñuble",
+      "region_compatible": true,
+      "regiones_unidad": [
+        "Ñuble"
+      ]
+    }
+  ],
+  "filas": 7572,
+  "miembro": "Instituciones_compradoras.csv",
+  "recibo": {
+    "ETag": "0x8DF3443826DE98B",
+    "Last-Modified": "Tue, 27 Oct 2026 16:01:06 GMT",
+    "bytes": 129908,
+    "consulta_utc": "2026-12-05T21:40:57+00:00",
+    "http": 200,
+    "sha256_http": "54c06e331fb3b9fcdfe7c9635a012d54bd5615add1a4fd1f5a03ec373140a908",
+    "tipo": "application/zip",
+    "url": "https://transparenciachc.blob.core.windows.net/oc-da/Instituciones_compradoras.zip"
+  },
+  "sha256_padron": "df316fe8b1d117d3e3e202d64751d3bc9ab5edfe504dabe72c5b0d476e9b5058"
+}
