@@ -1,7 +1,9 @@
 """Reglas mínimas para enlazar evidencia. Las claves deben proceder de las fuentes."""
 from dataclasses import dataclass
 from datetime import date
-from decimal import Decimal
+from decimal import Decimal, InvalidOperation
+import re
+import unicodedata
 
 
 def misma_licitacion(a, b):
@@ -15,7 +17,7 @@ def relacion_mandato(a, b):
     campos = ("sistema_autoridad", "id_publico_autoridad", "organo", "cargo", "inicio")
     if not all(a.get(k) and a[k] == b.get(k) for k in campos):
         return "revisión humana"
-    if a.get("fin") and b.get("fin") and a["fin"] != b["fin"]:
+    if a.get("fin") != b.get("fin"):
         return "revisión humana"
     return "mismo mandato"
 
@@ -23,7 +25,7 @@ def relacion_mandato(a, b):
 def estado_http(status, contenido_esperado=False, acceso_restringido=False):
     if acceso_restringido or status in (401, 403, 429):
         return "restringida"
-    if status in (404, 410) or 500 <= status < 600:
+    if 400 <= status < 600:
         return "caída"
     if 200 <= status < 300 and contenido_esperado:
         return "verificada"
@@ -54,12 +56,30 @@ class Contrato:
     documento: str
     ordenes: tuple = ()
 
+    def __post_init__(self):
+        if not isinstance(self.ordenes, (tuple, list)) or any(
+                not isinstance(oc, str) or not oc or oc.strip() != oc for oc in self.ordenes):
+            raise ValueError("Las órdenes deben ser una colección de códigos exactos")
+        object.__setattr__(self, "ordenes", tuple(self.ordenes))
+
 
 def clave_contable(valor):
     # Los folios se conservan como texto para mantener ceros iniciales.
     if type(valor) not in (str, int):
         return ""
-    return str(valor).strip().upper()
+    texto = unicodedata.normalize("NFC", str(valor)).strip().upper()
+    if any(unicodedata.category(c) in ("Cf", "Cc") for c in texto):
+        raise ValueError("Carácter invisible en una clave: conciliar con el emisor")
+    return texto
+
+
+def indicio_variante(clave):
+    """Detecta variantes ambiguas para revisión. Esta forma nunca se usa para unir."""
+    partes = []
+    for valor in clave:
+        letras = "".join(c for c in unicodedata.normalize("NFKD", valor) if c.isalnum())
+        partes.append(re.sub(r"[0-9]+", lambda m: m[0].lstrip("0") or "0", letras))
+    return tuple(partes)
 
 
 def vinculo_exacto(contrato, referencia):
@@ -86,17 +106,26 @@ def pagos_documentados(contrato, movimientos, moneda):
             contrato.proceso, contrato.documento, moneda)):
         raise ValueError("Falta identificar el contrato o la moneda")
     vistos = {}
+    variantes = {}
     for m in movimientos:
-        if (m.get("moneda") != moneda or m.get("etapa") != "pago ejecutado"
+        if (m.get("contrato", contrato) != contrato or m.get("moneda") != moneda or m.get("etapa") != "pago ejecutado"
                 or not vinculo_exacto(contrato, m.get("respaldo_vinculo"))
                 or not m.get("fuente_pago")):
             continue
         clave = tuple(clave_contable(m.get(k)) for k in ("organo_pagador", "ejercicio", "id_egreso", "linea"))
         if not all(clave) or m.get("importe") is None:
             continue
-        importe = Decimal(str(m["importe"]))
+        try:
+            importe = Decimal(str(m["importe"]))
+        except InvalidOperation as exc:
+            raise ValueError("Importe sin normalización decimal documentada") from exc
         if not importe.is_finite() or importe < 0:
             raise ValueError("Reverso o importe inválido: conciliar antes de sumar")
+        if importe == 0:
+            continue
+        indicio = indicio_variante(clave)
+        if variantes.setdefault(indicio, clave) != clave:
+            raise ValueError("Posibles variantes de un mismo egreso: conciliar folio y línea en origen")
         if clave in vistos and vistos[clave] != importe:
             raise ValueError("Dos importes para la misma línea de egreso")
         vistos[clave] = importe

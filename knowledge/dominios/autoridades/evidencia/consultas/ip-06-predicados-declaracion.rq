@@ -1,0 +1,7 @@
+#! columnas="predicado","n" minimo=10
+# InfoProbidad · predicados presentes en las declaraciones (agregado). Sirve para fijar la lista de exclusión.
+PREFIX dip: <http://datos.cplt.cl/ontologias/infoprobidad/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?predicado (COUNT(*) AS ?n)
+FROM <http://datos.cplt.cl/datos/infoprobidad/>
+WHERE { ?s a dip:Declaracion ; ?predicado ?o } GROUP BY ?predicado ORDER BY ?predicado

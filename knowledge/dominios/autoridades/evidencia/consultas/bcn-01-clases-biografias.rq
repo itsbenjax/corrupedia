@@ -1,0 +1,5 @@
+#! columnas="clase","n" minimo=5
+# BCN Datos Abiertos Enlazados · clases de la ontología de biografías (agregado)
+SELECT ?clase (COUNT(?s) AS ?n)
+WHERE { ?s a ?clase . FILTER(STRSTARTS(STR(?clase), "http://datos.bcn.cl/ontologies/bcn-biographies#")) }
+GROUP BY ?clase ORDER BY DESC(?n) ?clase LIMIT 25

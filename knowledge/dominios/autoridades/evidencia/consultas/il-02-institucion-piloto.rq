@@ -1,0 +1,15 @@
+#! columnas="institucion","nombre","codigo","grupo","region" minimo=1
+# InfoLobby · institución piloto por código oficial (no por nombre)
+PREFIX cplt: <https://datosinfolobby.cplt.cl/ontologia/cplt#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?institucion ?nombre ?codigo ?grupo ?region
+FROM <https://datosinfolobby.cplt.cl/infolobby>
+WHERE {
+  ?institucion a cplt:Institucion ; cplt:identificadorOtorgaRegistrador ?codigo ; foaf:name ?nombre .
+  OPTIONAL { ?institucion cplt:perteneceAGrupo ?grupo }
+  OPTIONAL { ?institucion cplt:regionInstitucion ?region }
+  FILTER(STR(?codigo) = "mu228")
+} ORDER BY ?institucion

@@ -1,0 +1,8 @@
+#! columnas="cargo","etiqueta" minimo=1
+# InfoProbidad · etiquetas del vocabulario de cargos que contienen «alcalde» (vocabulario, sin personas)
+PREFIX dip: <http://datos.cplt.cl/ontologias/infoprobidad/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?cargo ?etiqueta
+FROM <http://datos.cplt.cl/datos/infoprobidad/>
+WHERE { ?cargo a dip:Cargo ; rdfs:label ?etiqueta . FILTER(CONTAINS(LCASE(STR(?etiqueta)), "alcalde")) }
+ORDER BY ?cargo

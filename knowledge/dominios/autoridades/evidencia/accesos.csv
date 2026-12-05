@@ -1,0 +1,25 @@
+fecha,recurso,resultado,decision
+2026-12-05,https://www.infolobby.cl/robots.txt,200 «User-agent: * / Disallow:» (sin restricciones),se consulta
+2026-12-05,https://www.infoprobidad.cl/robots.txt,404 (no hay robots.txt),se consulta con pausa
+2026-12-05,https://datosinfolobby.cplt.cl/sparql,200 en consultas por selector; 504 en un agregado con filtro de texto; 400 (error SP031) con BIND o VALUES de URI fija,se acotaron las consultas; sin reintento en bucle
+2026-12-05,https://datos.cplt.cl/sparql,200,se consulta
+2026-12-05,https://datos.infolobby.cl/ (HTTPS),certificado TLS no corresponde al dominio,no se acepta; el dominio vigente es datosinfolobby.cplt.cl
+2026-12-05,https://datos.infoprobidad.cl/,el dominio no resuelve,se usa datos.cplt.cl
+2026-12-05,https://datosinfolobby.cplt.cl/catalogos/pasivos.csv,HEAD 200; 20403702 bytes; modificado 2026-11-11,no se descarga
+2026-12-05,https://datosinfolobby.cplt.cl/catalogos/audiencias.csv,HEAD 200; 514673856 bytes; modificado 2026-11-11,no se descarga
+2026-12-05,https://datos.cplt.cl/catalogos/infoprobidad/csvdeclaraciones,HEAD 200; 48903686 bytes,no se descarga
+2026-12-05,https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=<id>,401 en seis solicitudes de un mismo lote (una por norma),detenido; restringida
+2026-12-05,https://www.bcn.cl/robots.txt,401,detenido; restringida
+2026-12-05,https://datos.bcn.cl/robots.txt,200 «Crawl-delay: 10» y «Allow: /»,se consulta una vez con espera
+2026-12-05,https://www.leylobby.gob.cl/robots.txt,403,detenido; restringida
+2026-12-05,https://www.portaltransparencia.cl/robots.txt,403,detenido; restringida
+2026-12-05,https://www.diariooficial.interior.gob.cl/robots.txt,403,detenido; restringida
+2026-12-05,https://www.serviciocivil.cl/robots.txt,403,detenido; restringida
+2026-12-05,https://www.contraloria.cl/robots.txt,200 «User-agent: * / Disallow: /»,prohibición respetada; restringida
+2026-12-05,https://www.consejotransparencia.cl/robots.txt,200 (solo excluye /wp-admin/),no se consultó el sitio
+2026-12-05,https://datos.gob.cl/robots.txt,200 «Disallow: /api/» y «Crawl-Delay: 10»,no se consultó el sitio
+2026-12-05,https://www.servel.cl/robots.txt,404 (no hay robots.txt),se abrió una página de documentos
+2026-12-05,https://www.tribunalcalificador.cl/robots.txt,301,no se siguió
+2026-12-05,https://www.segundotribunalelectoral.cl/robots.txt,certificado TLS no corresponde al dominio,no se acepta; sin acceso
+2026-12-05,https://transparencia.providencia.cl/robots.txt,404 (no hay robots.txt),se consulta con pausa
+2026-12-05,http://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=<id>,200 application/pdf; cabecera «X-Robots-Tag: otherbot: noindex»,se descargan dos documentos del mandato; se guarda la huella y se borran

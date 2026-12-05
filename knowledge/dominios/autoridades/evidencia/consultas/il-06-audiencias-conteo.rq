@@ -1,0 +1,13 @@
+#! columnas="audiencias","primera","ultima" minimo=1
+# InfoLobby · número y rango de audiencias asociadas al registro MU228758074 (agregado)
+PREFIX cplt: <https://datosinfolobby.cplt.cl/ontologia/cplt#>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX time: <http://www.w3.org/2006/time#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT (COUNT(DISTINCT ?a) AS ?audiencias) (MIN(STR(?fe)) AS ?primera) (MAX(STR(?fe)) AS ?ultima)
+FROM <https://datosinfolobby.cplt.cl/infolobby>
+WHERE {
+  ?a a cplt:RegistroAudiencia ; cplt:registraFichaPasivo <https://datosinfolobby.cplt.cl/infolobby/pasivo/MU228758074> .
+  OPTIONAL { ?a cplt:fechaEvento ?fe }
+}

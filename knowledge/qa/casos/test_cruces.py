@@ -14,9 +14,12 @@ class CasosDeCruce(unittest.TestCase):
                  sistema_autoridad="ejemplo", id_publico_autoridad="a", organo="municipio X")
         self.assertEqual(relacion_mandato(a, dict(a, id_publico_autoridad="b")), "revisión humana")
         self.assertEqual(relacion_mandato(a, dict(a, inicio="2020-12-06")), "revisión humana")
+        self.assertEqual(relacion_mandato(a, dict(a, fin="2026-01-01")), "revisión humana")
         self.assertEqual(relacion_mandato(a, dict(a)), "mismo mandato")
 
     def test_url_caida_y_pantalla_de_acceso(self):
+        self.assertEqual(estado_http(400), "caída")
+        self.assertEqual(estado_http(302), "descubierta")
         self.assertEqual(estado_http(404), "caída")
         self.assertEqual(estado_http(403), "restringida")
         self.assertEqual(estado_http(200, acceso_restringido=True), "restringida")
@@ -52,6 +55,24 @@ class CasosDeCruce(unittest.TestCase):
                              ("Pago no verificado", None))
         with self.assertRaises(ValueError):
             pagos_documentados(contrato, [base, dict(base, importe="41")], "CLP")
+
+    def test_folios_ambiguos_y_orden_mal_tipificada(self):
+        with self.assertRaises(ValueError):
+            Contrato("X", "Órgano", "P", "C", "OC-123")
+        c = Contrato("X", "Órgano", "P", "C", ["OC-123"])
+        prueba = dict(fuente="comprobante", selector="fila 5", sistema="X", organo_comprador="Órgano",
+                      proceso="P", tipo="codigo_oc", valor="OC-123")
+        m = dict(moneda="CLP", importe="100", etapa="pago ejecutado", respaldo_vinculo=prueba,
+                 fuente_pago="tesorería", organo_pagador="Órgano", ejercicio=2026, id_egreso="0008", linea="01")
+        for variante in (dict(id_egreso=8), dict(id_egreso="00-08"), dict(id_egreso="00\u200b08"),
+                         dict(organo_pagador="Organo")):
+            with self.subTest(variante=variante), self.assertRaises(ValueError):
+                pagos_documentados(c, [m, dict(m, **variante)], "CLP")
+        with self.assertRaises(ValueError):
+            pagos_documentados(c, [dict(m, importe="12.875.443")], "CLP")
+        for omitido in (dict(importe=0), dict(respaldo_vinculo=dict(prueba, valor="OC-12")),
+                        dict(contrato=Contrato("X", "Órgano", "P2", "C2"))):
+            self.assertEqual(pagos_documentados(c, [dict(m, **omitido)], "CLP"), ("Pago no verificado", None))
 
     def test_recinto_y_comprador_insuficientes(self):
         a = dict(sistema="Mercado Público", organo_comprador="X", codigo_licitacion="X-10", recinto="P")

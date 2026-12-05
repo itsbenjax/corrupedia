@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-05",
+  "informe_2025": {
+    "entrada": "https://www.chilecompra.gob.cl/estadisticas-mercado-publico/",
+    "url": "https://www.chilecompra.gob.cl/wp-content/uploads/2026/07/Cifras_Nacionales_MercadoPublico_2025.pdf",
+    "http": 200,
+    "bytes": 375491,
+    "sha256_http": "3d2e5df867d1a85d1f6c2c749b595aaba82fc8682a9f7ad5903bd58db5d3c12d",
+    "Last-Modified": "Tue, 10 Nov 2026 21:37:51 GMT",
+    "ETag": "\"5bac3-65ff2e3edc9c0\"",
+    "paginas": 11,
+    "paginas_montos": {
+      "1": {"nacional_millones_usd": 21953, "nacional_ordenes": 1868361},
+      "2": {"sector": "Municipalidades", "municipal_millones_usd": 4406, "participacion_pct": "20,1"}
+    }
+  },
+  "portal": {
+    "url": "https://datos-abiertos.chilecompra.cl/organismos-compradores/municipalidades",
+    "seccion": "Organismos compradores del sector",
+    "seleccion": {"ejercicio": 2025, "mecanismo": "Todos"},
+    "resultados_tabla": 422,
+    "filas_primera_pagina": 10,
+    "actualizacion_visible": "05-12-2026",
+    "cotejo_tabla": [
+      {"nombre": "I MUNICIPALIDAD DE VINA DEL MAR", "ordenes": 2654, "monto_clp": 172806783405},
+      {"nombre": "I MUNICIPALIDAD DE MAIPU", "ordenes": 1398, "monto_clp": 151208265207},
+      {"nombre": "I MUNICIPALIDAD DE LAS CONDES", "ordenes": 742, "monto_clp": 130718259530},
+      {"nombre": "I MUNICIPALIDAD DE TEMUCO", "ordenes": 6425, "monto_clp": 85985394243}
+    ],
+    "criterio_monto": "Monto bruto (monto neto más impuestos), según la nota de la tabla",
+    "asset_publico": {
+      "url": "https://datos-abiertos.chilecompra.cl/static/js/main.9b1b258a.js",
+      "bytes": 3122315,
+      "sha256_http": "a40a52057ebc5ca1556437bab0587991dd885e385a05b22e040398234cbefe80",
+      "selectores": ["Organismos compradores del sector", "Info_Sector_Compradores_", "REACT_APP_DATA_HISTORIC_BUYERS_URL"]
+    }
+  },
+  "robots": {
+    "datos-abiertos.chilecompra.cl": "HTTP 200, Disallow vacío",
+    "api.mercadopublico.cl": "HTTP 404",
+    "transparenciachc.blob.core.windows.net": "HTTP 400 OutOfRangeInput en /robots.txt, el ZIP se abre mediante el botón público",
+    "www.chilecompra.gob.cl": "HTTP 200, exclusión /wp-admin/ ajena a la ruta del informe"
+  },
+  "otros_destinos": {
+    "www.mercadopublico.cl": "Carril B detuvo el host de fichas tras HTTP 403; no se consultó",
+    "www.analiza.cl": "SSL_ERROR_SYSCALL verificado en HTTPS; destino detenido",
+    "api_v1": "Documentación consultable; métodos por organismo requieren ticket. Sin llamada a métodos autenticados"
+  }
+}
