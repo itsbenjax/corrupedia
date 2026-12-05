@@ -1,6 +1,6 @@
 # Corrupedia Chile · base de conocimiento
 
-**Corte del 5 de diciembre de 2026.** El padrón oficial identifica 346 comunas administradas por 345 municipalidades. Todas tienen un manifiesto con fuentes, estado y localizadores de evidencia. Para saber qué está comprobado en una comuna, empiece por su fila en la matriz y abra el manifiesto del CUT. Cada familia se mide por territorio, período y tipo de prueba. [Matriz de las 16 regiones](cobertura/resumen.md) · [345 municipalidades](cobertura/municipios.csv) · [Catálogo de fuentes](catalogo/fuentes.csv)
+**Corte del 5 de diciembre de 2026.** El padrón oficial identifica 346 comunas administradas por 345 municipalidades. Todas tienen un manifiesto con fuentes, estado y localizadores de evidencia. El catálogo reúne 583 registros de fuente, 105 con muestra reproducida en la unidad indicada. Para saber qué está comprobado en una comuna, empiece por su fila en la matriz y abra el manifiesto del CUT. Cada familia se mide por territorio, período y tipo de prueba. [Matriz de las 16 regiones](cobertura/resumen.md) · [345 municipalidades](cobertura/municipios.csv) · [Catálogo de fuentes](catalogo/fuentes.csv)
 
 ## Cómo seguir una afirmación
 
