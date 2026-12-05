@@ -1,0 +1,110 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "04302",
+  "region_cut": "04",
+  "region": "Coquimbo",
+  "comuna_asiento": "Combarbalá",
+  "entidad": "Municipalidad de Combarbalá",
+  "comunas_administradas": [
+    {
+      "cut": "04302",
+      "nombre": "Combarbalá"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "sin muestra en este corte",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "descubierta",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/04.csv",
+      "localizador": "CUT 04302; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/04.csv",
+      "localizador": "CUT 04302; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/04.csv",
+      "localizador": "CUT 04302; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/04.csv",
+      "localizador": "CUT 04302; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 60, id 12953, rol F124-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU060 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU060"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-04302",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.municombarbala.cl/direccion-de-obras-municipales-dom/"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-04302",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "04302 | https://www.municombarbala.cl | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-04302",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU060"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "04302",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "07301",
+  "region_cut": "07",
+  "region": "Maule",
+  "comuna_asiento": "Curicó",
+  "entidad": "Municipalidad de Curicó",
+  "comunas_administradas": [
+    {
+      "cut": "07301",
+      "nombre": "Curicó"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "descubierta",
+    "obras": "sin muestra en este corte",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07301; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07301; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07301; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07301; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 78, id 12971, rol F142-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU078 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU078"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 63 · institución 87838 en directorio · 5228 OC"
+    },
+    {
+      "familia": "actos",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07301",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://actas.municurico.cl/"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-07301",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "07301 | https://www.curico.cl/home/ | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07301",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU078"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "07301",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

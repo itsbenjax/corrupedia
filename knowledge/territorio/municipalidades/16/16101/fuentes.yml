@@ -1,0 +1,138 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "16101",
+  "region_cut": "16",
+  "region": "Ñuble",
+  "comuna_asiento": "Chillán",
+  "entidad": "Municipalidad de Chillán",
+  "comunas_administradas": [
+    {
+      "cut": "16101",
+      "nombre": "Chillán"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "muestra reproducida",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "muestra reproducida",
+    "obras": "descubierta",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/16.csv",
+      "localizador": "CUT 16101; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/16.csv",
+      "localizador": "CUT 16101; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/16.csv",
+      "localizador": "CUT 16101; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/16.csv",
+      "localizador": "CUT 16101; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 42, id 12935, rol F106-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU042 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU042"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-3.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2467-108-LE26 · publicado 2026-09-28 · institución 88254 · unidad CL-MP-3459 · adjudicaciones activas 9714907"
+    },
+    {
+      "familia": "adjudicaciones",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-3.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2467-108-LE26 · publicado 2026-09-28 · institución 88254 · unidad CL-MP-3459 · adjudicaciones activas 9714907"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 34 · institución 88254 en directorio · 6181 OC"
+    },
+    {
+      "familia": "actos",
+      "estado": "muestra reproducida",
+      "fuente": "documentos-chillan-decreto-9497",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "Pp. 1–2, Decreto 9497/2026. Aprueba modificaciones y texto refundido de derechos municipales para 2027; sesión del 22 de octubre de 2026 y Acuerdo 2309."
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-16101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadchillan.cl/sitio/menu/tramites/edificacion.php"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-16101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "16101 | https://www.municipalidadchillan.cl/sitio/ | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-16101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU042"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "16101",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": "territorio-mop-dpa-16101-2018"
+      }
+    ]
+  }
+}

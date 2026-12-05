@@ -1,0 +1,131 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "15101",
+  "region_cut": "15",
+  "region": "Arica y Parinacota",
+  "comuna_asiento": "Arica",
+  "entidad": "Municipalidad de Arica",
+  "comunas_administradas": [
+    {
+      "cut": "15101",
+      "nombre": "Arica"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "muestra reproducida",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "sin muestra en este corte",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "No Recepcionado",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/15.csv",
+      "localizador": "CUT 15101; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/15.csv",
+      "localizador": "CUT 15101; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/15.csv",
+      "localizador": "CUT 15101; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "No Recepcionado",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/15.csv",
+      "localizador": "CUT 15101; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 13, id 12905, rol F76-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU012 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU012"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-1.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2585-49-LE26 · publicado 2026-04-22 · institución 86624 · unidad CL-MP-3576 · adjudicaciones activas 9658157"
+    },
+    {
+      "familia": "adjudicaciones",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-1.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2585-49-LE26 · publicado 2026-04-22 · institución 86624 · unidad CL-MP-3576 · adjudicaciones activas 9658157"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 35 · institución 86624 en directorio · 2514 OC"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-15101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "15101 | https://www.muniarica.cl | verificada"
+    },
+    {
+      "familia": "transferencias",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-15101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.muniarica.cl/tramites/subvenciones-municipales"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-15101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU012"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "15101",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

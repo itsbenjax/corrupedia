@@ -1,0 +1,103 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "11303",
+  "region_cut": "11",
+  "region": "Aysén del General Carlos Ibáñez del Campo",
+  "comuna_asiento": "Tortel",
+  "entidad": "Municipalidad de Tortel",
+  "comunas_administradas": [
+    {
+      "cut": "11303",
+      "nombre": "Tortel"
+    }
+  ],
+  "familias": {
+    "sitio": "restringida",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "sin muestra en este corte",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11303; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11303; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11303; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11303; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 327, id 13219, rol F390-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU326 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU326"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 353 · institución 7301 en directorio · 415 OC"
+    },
+    {
+      "familia": "sitio",
+      "estado": "restringida",
+      "fuente": "portales-sitio-11303",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "11303 | https://www.tortel.cl | HTTP 403"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "11303",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

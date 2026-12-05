@@ -1,0 +1,159 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "07108",
+  "region_cut": "07",
+  "region": "Maule",
+  "comuna_asiento": "Río Claro",
+  "entidad": "Municipalidad de Río Claro",
+  "comunas_administradas": [
+    {
+      "cut": "07108",
+      "nombre": "Río Claro"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "Pago no verificado",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "muestra reproducida",
+    "obras": "descubierta",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "descubierta",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07108; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07108; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07108; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/07.csv",
+      "localizador": "CUT 07108; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 273, id 13164, rol F335-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU271 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU271"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 255 · institución 89591 en directorio · 696 OC"
+    },
+    {
+      "familia": "pago_contrato",
+      "estado": "Pago no verificado",
+      "fuente": "gasto-pagos-rio-claro-acta-107",
+      "evidencia": "knowledge/dominios/gasto/pagos/muestra-rio-claro.json",
+      "localizador": "Acta ordinaria 107 pp. 27–29, decreto 1406 y OC 840405-21-SE23; falta prueba de salida ejecutada."
+    },
+    {
+      "familia": "actos",
+      "estado": "descubierta",
+      "fuente": "documentos-rio-claro-acta-117",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "Acta 117, PDF enlazado en el índice 2022–2024. | presupuesto de bytes agotado"
+    },
+    {
+      "familia": "actos",
+      "estado": "muestra reproducida",
+      "fuente": "documentos-rioclaro-3605",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "CVE 2892387, p. 1, Decreto 3605, visto 3 y numeral 1. Aprueba la ordenanza de aseo domiciliario según Acuerdo 376 del 22 de octubre de 2026."
+    },
+    {
+      "familia": "actos",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07108",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/actas-ordinarias/"
+    },
+    {
+      "familia": "compras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07108",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/departamento-de-administracion-y-adquisiciones/"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07108",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/direccion-de-obras-municipales/"
+    },
+    {
+      "familia": "remuneraciones",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07108",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/departamento-de-remuneraciones/"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-07108",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "07108 | https://rioclaro.cl/ | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-07108",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU271"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "07108",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

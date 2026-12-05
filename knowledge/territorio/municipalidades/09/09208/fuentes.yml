@@ -1,0 +1,138 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "09208",
+  "region_cut": "09",
+  "region": "La Araucanía",
+  "comuna_asiento": "Purén",
+  "entidad": "Municipalidad de Purén",
+  "comunas_administradas": [
+    {
+      "cut": "09208",
+      "nombre": "Purén"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "descubierta",
+    "actos": "restringida",
+    "obras": "descubierta",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/09.csv",
+      "localizador": "CUT 09208; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/09.csv",
+      "localizador": "CUT 09208; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/09.csv",
+      "localizador": "CUT 09208; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/09.csv",
+      "localizador": "CUT 09208; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 243, id 13134, rol F305-26"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 356 · institución 116945 en directorio · 1050 OC"
+    },
+    {
+      "familia": "actos",
+      "estado": "restringida",
+      "fuente": "documentos-puren-346",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "Candidato | Extracto Decreto Exento 346. Modifica el cobro de derechos del Gabinete Psicotécnico Municipal según Acuerdo 42, sesión del 8 de febrero de 2017. | robots respondió HTML"
+    },
+    {
+      "familia": "actos",
+      "estado": "descubierta",
+      "fuente": "documentos-puren-planta-3",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "Candidato | CVE 1703194, p. 1, Reglamento 3 y antecedentes. Modifica la planta de personal de Purén. | límite de tamaño"
+    },
+    {
+      "familia": "compras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-09208",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/departamento-de-adquisiciones/"
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-09208",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/transparencia/cuentas-publicas/"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-09208",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/direccion-de-obras-municipales/"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-09208",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "09208 | https://munipuren.cl/ | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-09208",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/transparencia-y-gestion-documental/"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "09208",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

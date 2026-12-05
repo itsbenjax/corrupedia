@@ -19,4 +19,4 @@ Desde una vista cenital 3D de Chile, la persona elige una región y luego una co
 
 Elegir una comuna con pocos contratos reales cuyos documentos oficiales puedan abrirse. Por cada contrato, comprobar monto y proveedor en el acto correspondiente y repetir el recorrido por mapa y por lista hasta ese mismo documento. Si se muestran cifras agregadas, identificarlas como totales de la muestra y mantener separados adjudicaciones y pagos.
 
-Quedan pendientes la selección de la comuna y la verificación de los contratos. El [catálogo de fuentes](fuentes.md) orienta esa selección.
+Providencia es la comuna piloto de la base de conocimiento. Se cotejaron seis expedientes, con el alcance documental y contable de cada uno. La aceptación de la demo requiere comprobar el recorrido desde mapa y lista hasta esos respaldos en la aplicación. [Expedientes del piloto](../knowledge/dominios/compras/evidencia.md) · [Cobertura territorial](../knowledge/cobertura/resumen.md)

@@ -1,0 +1,166 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "14101",
+  "region_cut": "14",
+  "region": "Los Ríos",
+  "comuna_asiento": "Valdivia",
+  "entidad": "Municipalidad de Valdivia",
+  "comunas_administradas": [
+    {
+      "cut": "14101",
+      "nombre": "Valdivia"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "muestra reproducida",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "muestra reproducida",
+    "iniciativas": "muestra reproducida",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/14.csv",
+      "localizador": "CUT 14101; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/14.csv",
+      "localizador": "CUT 14101; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/14.csv",
+      "localizador": "CUT 14101; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/14.csv",
+      "localizador": "CUT 14101; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 331, id 13223, rol F394-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU330 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU330"
+    },
+    {
+      "familia": "iniciativas",
+      "estado": "muestra reproducida",
+      "fuente": "obras-bip-postulaciones",
+      "evidencia": "knowledge/dominios/obras/postulaciones-2026.csv",
+      "localizador": "BIP 40072121-0, postulación 2026"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-4.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2282-89-LE26 · publicado 2026-07-30 · institución 84152 · unidad CL-MP-3276 · adjudicaciones activas 9694906"
+    },
+    {
+      "familia": "adjudicaciones",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-4.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2282-89-LE26 · publicado 2026-07-30 · institución 84152 · unidad CL-MP-3276 · adjudicaciones activas 9694906"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 13 · institución 84152 en directorio · 3335 OC"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-14101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://munivaldivia.cl/direccion-de-obras-municipales/"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-valdivia-acta-151-obras",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "documento | P. 12, Acuerdo 151 del Concejo, obras de urbanización Circunvalación Sur, oferta de $397.770.240 IVA incluido y 355 días. Acuerdo de adjudicación | https://www.munivaldivia.cl/doctos/transparencia/concejo/actas/co05052015.pdf"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-valdivia-permiso-muestra",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "documento | Formulario 2-4.1, p. 1, permiso de obra nueva; superficie total 217,5 m² y destino habitacional. Permiso de obra privada | https://www.munivaldivia.cl/doctos/transparencia/dom/obranueva1722024.pdf"
+    },
+    {
+      "familia": "obras",
+      "estado": "muestra reproducida",
+      "fuente": "portales-valdivia-convenio-obras",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "documento | Convenio 2035, pp. 9–10, Plaza Pedro de Valdivia y Plaza Chile. Tope de M$1.713.953 y regla de recepción provisoria | https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf"
+    },
+    {
+      "familia": "obras",
+      "estado": "verificada",
+      "fuente": "portales-valdivia-obras-ficha",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "ficha | Funciones declaradas de la DOM, sin índice de expedientes | https://munivaldivia.cl/direccion-de-obras-municipales/"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-14101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "14101 | https://munivaldivia.cl/ | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-14101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU330"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "14101",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

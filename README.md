@@ -4,6 +4,10 @@
 
 Para InfraFuturo Chile 2026, la demo se limitará a una comuna y una muestra pequeña de contratos verificables. El alcance es la contratación municipal. Para informar cuánto se pagó, hará falta evidencia específica del pago.
 
+## Datos disponibles
+
+La base de conocimiento incluye el padrón nacional, los manifiestos municipales, los expedientes de Providencia y la cobertura por familia de datos. Cada observación indica el período y la fuente que permite comprobarla. [Base de conocimiento](knowledge/README.md) · [Cobertura por región](knowledge/cobertura/resumen.md)
+
 ## Documentación del equipo
 
 - [MVP y recorrido de la demo](docs/mvp.md) — qué verá una persona en el mapa, en la lista y en la ficha.

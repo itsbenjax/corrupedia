@@ -31,6 +31,19 @@ La planificación OCDS para el PAC 3482-1-PC26 registra 200.000.000 CLP. El CSV 
 
 El índice municipal filtrado por MONTECARMELO muestra cuatro filas. Además de finiquito y modificación de la concesión anterior, aparecen una intervención de estacionamiento de una comunidad y un estudio de 2015. En el filtro de adjudicaciones 2026 aparecen dos filas, ambas de cafetería. Esas consultas sostienen un negativo limitado a los resultados del índice. El archivo 2026 Sem2 no trae OC de plaza, electricidad ni cafetería nueva en el miembro de OC de licitaciones, cuyo último envío observado es el 30-10. El orden de los actos de cafetería se establece con los originales. El record OCDS consultado todavía muestra activa la adjudicación 9680141 a Soy Granadina, pese a que su `publishedDate` es posterior al decreto de readjudicación. Para la cafetería anterior, el contrato OCDS 3482-78-CL22 muestra estado activo y término 10-01-2026, mientras los actos municipales documentan el término anticipado con efecto en junio. Queda pendiente conciliar ese período con todos los actos previos. [Índice de contratos](https://transparencia.providencia.cl/Carpeta/VerTabla/23215/1?criterio=MONTECARMELO) · [Índice de adjudicaciones](https://transparencia.providencia.cl/Carpeta/VerTabla/24152/1?criterio=MONTECARMELO) · [EX 1689, pp. 2–3](https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=JaV3CPpBgjx4vg9u7lv2mA%3D%3D) · [OC 2025 Sem1](https://chc-oc-files.mercadopublico.cl/entcode/2025/Sem1/88102.7z)
 
+## Períodos revisados para pago
+
+| Expediente | Libro diario revisado | Alcance al 05-12-2026 |
+| --- | --- | --- |
+| 2490-68-LR26 · Arbolado | Octubre de 2026 | Mes de firma y emisión de ambas OC. El documento de origen del candidato antecede a la firma. Queda pendiente revisar noviembre y rastrear el acta de entrega. |
+| 2490-54-LE26 · Cafetería nueva | Octubre de 2026 | Publicación el 18-06-2026 y cierre OCDS el 09-07-2026. En el mes de la readjudicación del 09-10-2026, la búsqueda exacta del código no arrojó coincidencias. EX 1689, resolutivos 2 y 5, identifica a la nueva adjudicataria y establece la concesión sin costo municipal. Queda pendiente localizar el contrato de readjudicación. |
+| 2490-38-LE20 · Cafetería anterior | Ninguno | El finiquito documenta término efectivo el 24-06-2026 y saldo final de la liquidación del 06-07-2026. Falta reconstruir obligaciones y revisar libros de la vigencia. |
+| 2490-100-LP26 · Plaza | Octubre de 2026 | Búsqueda exacta del código en el mes de publicación, anterior al cierre de ofertas del 04-11-2026. Adjudicación programada para el 29-01-2027. |
+| 2490-109-LP26 · Electricidad | Octubre de 2026 | Búsqueda exacta del código en el mes de publicación, anterior al cierre programado del 18-11-2026. Adjudicación programada para el 31-12-2026. |
+| 2460-7-LE25 · Ferias | Abril de 2025 | Devengo y salida institucional localizados en ese mes, con documento de origen fechado el 27-03-2025. Falta una clave documental que vincule el egreso a la OC. |
+
+Los seis expedientes conservan **Pago no verificado**, `total_pagado: null` y `pagos: []`. El corte del 05-12-2026 identifica cuándo se hizo la consulta. La cobertura contable se limita a los libros indicados en la tabla. [Paquetes OCDS](muestras-ocds.json) · [EX 1689, resolutivos 2 y 5](https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=JaV3CPpBgjx4vg9u7lv2mA%3D%3D) · [Evidencia de los libros](../gasto/evidencia.md)
+
 ## Reproducción
 
 - **OCDS.** Los seis endpoints exactos están en [muestras-ocds.json](muestras-ocds.json), junto con el OCID, la huella SHA-256 de la respuesta original y una proyección mínima. Selector raíz `records[0].compiledRelease`. Resolver cada `awards[].id` y `contracts[].awardID` dentro de su OCID. La API individual respondió sin ticket. El portal documenta listas con año, mes y posiciones usando `listaOCDSAgnoMes`, con variantes `Convenio` y `TratoDirecto`. La política HTTPS enlazada en las respuestas devolvió HTTP 404. La licencia declarada es CC0 1.0 para el paquete. Cuatro procesos muestran `tender.status=active` aun cuando la fecha de cierre del calendario ya pasó en este corte. Se conserva el estado bruto y se muestran por separado los hitos efectivos y programados. [Portal OCDS](https://datos-abiertos.chilecompra.cl/descargas/procesos-ocds)
@@ -40,3 +53,13 @@ El índice municipal filtrado por MONTECARMELO muestra cuatro filas. Además de 
 - **PDF y HTML municipales.** Las huellas en [fuentes.json](fuentes.json) son SHA-256 de los bytes antes de extraer. Abrir el enlace, localizar página y resolutivo o cláusula indicados, y cotejar contra el caso. Para los escaneos EX 1669, 1575, 1689 y 1695 se aplicó OCR acotado con Vision de macOS. La numeración se refiere a páginas PDF. Reproducir las tablas mediante el campo `criterio` y el número de acto. Los índices dinámicos pueden cambiar. Los acuerdos se leyeron por página del documento original indexado. [Índice municipal de contratos](https://transparencia.providencia.cl/Carpeta/VerTabla/23215) · [Acuerdo 74, p. 11](https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=r5oC55%2BEszhds1Zunc6FxQ%3D%3D#page=11)
 
 Ejecutar `python3 knowledge/dominios/compras/verificar.py` desde la raíz. Para la prueba de orígenes, descargar los nueve archivos con sus nombres de caché listados en los dos manifiestos y ejecutar `python3 knowledge/dominios/compras/verificar.py --cache RUTA_TEMPORAL`. Hacer las consultas de una en una por dominio y detenerse ante 401, 403, CAPTCHA o prohibición. Una diferencia de hash requiere revisar el nuevo corte antes de sustituir las muestras. Conservar las descargas en caché temporal fuera de Git. [Evidencia financiera](../gasto/evidencia.md)
+
+La opción `--probar-guardas` muta copias en memoria y exige el error de validación correspondiente en once pruebas.
+
+- Devengo numérico en compras, importe en un hito y tipo de hito `pago`.
+- `ejecutado` numérico e `importe_pagado` dentro de un caso de gasto.
+- Folio institucional candidato repetido en dos casos.
+- Comprador de otro expediente, estado que declara el expediente pagado y tipo de importe «Estimado» con mayúscula inicial.
+- Ausencia de `periodos_libro_diario` o `siguiente_comprobacion`.
+
+La prueba también acepta invertir el orden de los casos de gasto. Puede ejecutarse offline y combinarse con `--cache` para cotejar las seis respuestas OCDS y las tres descargas 7z de origen.

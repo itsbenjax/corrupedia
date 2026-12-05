@@ -22,12 +22,13 @@ def relacion_mandato(a, b):
     return "mismo mandato"
 
 
-def estado_http(status, contenido_esperado=False, acceso_restringido=False):
-    if acceso_restringido or status in (401, 403, 429):
+def estado_http(status, contenido_esperado=False, acceso_restringido=None):
+    """Se requiere lectura de contenido y comprobación explícita de la pantalla de acceso."""
+    if acceso_restringido or status in (401, 403, 407, 429, 451):
         return "restringida"
     if 400 <= status < 600:
         return "caída"
-    if 200 <= status < 300 and contenido_esperado:
+    if 200 <= status < 300 and contenido_esperado and acceso_restringido is False:
         return "verificada"
     return "descubierta"
 
@@ -70,6 +71,9 @@ def clave_contable(valor):
     texto = unicodedata.normalize("NFC", str(valor)).strip().upper()
     if any(unicodedata.category(c) in ("Cf", "Cc") for c in texto):
         raise ValueError("Carácter invisible en una clave: conciliar con el emisor")
+    if any(not (c.isascii() or (c.isalpha() and "LATIN" in unicodedata.name(c, "")) or c in "–— ")
+           for c in texto):
+        raise ValueError("Alfabeto o carácter ambiguo en una clave: cotejar la grafía del emisor")
     return texto
 
 
@@ -110,11 +114,13 @@ def pagos_documentados(contrato, movimientos, moneda):
     for m in movimientos:
         if (m.get("contrato", contrato) != contrato or m.get("moneda") != moneda or m.get("etapa") != "pago ejecutado"
                 or not vinculo_exacto(contrato, m.get("respaldo_vinculo"))
-                or not m.get("fuente_pago")):
+                or not isinstance(m.get("fuente_pago"), str) or not m["fuente_pago"].strip()):
             continue
         clave = tuple(clave_contable(m.get(k)) for k in ("organo_pagador", "ejercicio", "id_egreso", "linea"))
         if not all(clave) or m.get("importe") is None:
             continue
+        if type(m["importe"]) not in (int, str, Decimal):
+            raise ValueError("El importe debe conservar precisión decimal")
         try:
             importe = Decimal(str(m["importe"]))
         except InvalidOperation as exc:

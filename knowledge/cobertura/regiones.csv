@@ -1,0 +1,289 @@
+region_cut,region,familia,probadas,denominador,sin muestra en este corte,sin fuente localizada,descubierta,caída,restringida,No Recepcionado,Pago no verificado,verificada,muestra reproducida
+01,Tarapacá,sitio,5,7,0,0,1,1,0,0,0,5,0
+01,Tarapacá,transparencia,0,7,1,0,6,0,0,0,0,0,0
+01,Tarapacá,presupuesto,7,7,0,0,0,0,0,0,0,0,7
+01,Tarapacá,ejecucion,7,7,0,0,0,0,0,0,0,0,7
+01,Tarapacá,transferencias_agregadas,7,7,0,0,0,0,0,0,0,0,7
+01,Tarapacá,transferencias_registradas,0,7,7,0,0,0,0,0,0,0,0
+01,Tarapacá,transferencias_instrumentos,0,7,7,0,0,0,0,0,0,0,0
+01,Tarapacá,compras,7,7,0,0,0,0,0,0,0,0,7
+01,Tarapacá,adjudicaciones,1,7,6,0,0,0,0,0,0,0,1
+01,Tarapacá,pago_contrato,0,7,7,0,0,0,0,0,0,0,0
+01,Tarapacá,cuenta_publica,0,7,5,0,2,0,0,0,0,0,0
+01,Tarapacá,actos,1,7,5,0,1,0,0,0,0,0,1
+01,Tarapacá,obras,0,7,5,0,2,0,0,0,0,0,0
+01,Tarapacá,iniciativas,0,7,7,0,0,0,0,0,0,0,0
+01,Tarapacá,dotacion,5,7,0,0,0,0,0,2,0,0,5
+01,Tarapacá,remuneraciones,0,7,7,0,0,0,0,0,0,0,0
+01,Tarapacá,mandato,0,7,7,0,0,0,0,0,0,0,0
+01,Tarapacá,fiscalizacion_ta,7,7,0,0,0,0,0,0,0,0,7
+02,Antofagasta,sitio,5,9,0,0,2,1,1,0,0,5,0
+02,Antofagasta,transparencia,0,9,0,0,9,0,0,0,0,0,0
+02,Antofagasta,presupuesto,8,9,0,0,0,0,0,1,0,0,8
+02,Antofagasta,ejecucion,8,9,0,0,0,0,0,1,0,0,8
+02,Antofagasta,transferencias_agregadas,8,9,0,0,0,0,0,1,0,0,8
+02,Antofagasta,transferencias_registradas,0,9,9,0,0,0,0,0,0,0,0
+02,Antofagasta,transferencias_instrumentos,0,9,9,0,0,0,0,0,0,0,0
+02,Antofagasta,compras,9,9,0,0,0,0,0,0,0,0,9
+02,Antofagasta,adjudicaciones,1,9,8,0,0,0,0,0,0,0,1
+02,Antofagasta,pago_contrato,0,9,9,0,0,0,0,0,0,0,0
+02,Antofagasta,cuenta_publica,0,9,5,0,3,0,0,0,0,1,0
+02,Antofagasta,actos,1,9,8,0,0,0,0,0,0,0,1
+02,Antofagasta,obras,0,9,5,0,4,0,0,0,0,0,0
+02,Antofagasta,iniciativas,0,9,9,0,0,0,0,0,0,0,0
+02,Antofagasta,dotacion,8,9,0,0,0,0,0,1,0,0,8
+02,Antofagasta,remuneraciones,0,9,9,0,0,0,0,0,0,0,0
+02,Antofagasta,mandato,0,9,9,0,0,0,0,0,0,0,0
+02,Antofagasta,fiscalizacion_ta,9,9,0,0,0,0,0,0,0,0,9
+03,Atacama,sitio,5,9,0,0,4,0,0,0,0,5,0
+03,Atacama,transparencia,0,9,0,0,9,0,0,0,0,0,0
+03,Atacama,presupuesto,9,9,0,0,0,0,0,0,0,0,9
+03,Atacama,ejecucion,9,9,0,0,0,0,0,0,0,0,9
+03,Atacama,transferencias_agregadas,9,9,0,0,0,0,0,0,0,0,9
+03,Atacama,transferencias_registradas,0,9,9,0,0,0,0,0,0,0,0
+03,Atacama,transferencias_instrumentos,0,9,9,0,0,0,0,0,0,0,0
+03,Atacama,compras,9,9,0,0,0,0,0,0,0,0,9
+03,Atacama,adjudicaciones,1,9,8,0,0,0,0,0,0,0,1
+03,Atacama,pago_contrato,0,9,9,0,0,0,0,0,0,0,0
+03,Atacama,cuenta_publica,0,9,8,0,1,0,0,0,0,0,0
+03,Atacama,actos,1,9,8,0,0,0,0,0,0,0,1
+03,Atacama,obras,0,9,6,0,3,0,0,0,0,0,0
+03,Atacama,iniciativas,1,9,8,0,0,0,0,0,0,0,1
+03,Atacama,dotacion,9,9,0,0,0,0,0,0,0,0,9
+03,Atacama,remuneraciones,0,9,9,0,0,0,0,0,0,0,0
+03,Atacama,mandato,0,9,9,0,0,0,0,0,0,0,0
+03,Atacama,fiscalizacion_ta,9,9,0,0,0,0,0,0,0,0,9
+04,Coquimbo,sitio,9,15,0,0,5,0,1,0,0,9,0
+04,Coquimbo,transparencia,0,15,0,0,15,0,0,0,0,0,0
+04,Coquimbo,presupuesto,15,15,0,0,0,0,0,0,0,0,15
+04,Coquimbo,ejecucion,15,15,0,0,0,0,0,0,0,0,15
+04,Coquimbo,transferencias_agregadas,15,15,0,0,0,0,0,0,0,0,15
+04,Coquimbo,transferencias_registradas,0,15,15,0,0,0,0,0,0,0,0
+04,Coquimbo,transferencias_instrumentos,0,15,14,0,0,0,0,0,0,1,0
+04,Coquimbo,compras,12,15,3,0,0,0,0,0,0,0,12
+04,Coquimbo,adjudicaciones,1,15,14,0,0,0,0,0,0,0,1
+04,Coquimbo,pago_contrato,0,15,15,0,0,0,0,0,0,0,0
+04,Coquimbo,cuenta_publica,0,15,13,0,2,0,0,0,0,0,0
+04,Coquimbo,actos,1,15,14,0,0,0,0,0,0,0,1
+04,Coquimbo,obras,0,15,7,0,8,0,0,0,0,0,0
+04,Coquimbo,iniciativas,1,15,14,0,0,0,0,0,0,0,1
+04,Coquimbo,dotacion,15,15,0,0,0,0,0,0,0,0,15
+04,Coquimbo,remuneraciones,0,15,14,0,1,0,0,0,0,0,0
+04,Coquimbo,mandato,1,15,14,0,0,0,0,0,0,0,1
+04,Coquimbo,fiscalizacion_ta,15,15,0,0,0,0,0,0,0,0,15
+05,Valparaíso,sitio,18,38,0,0,17,0,3,0,0,18,0
+05,Valparaíso,transparencia,0,38,0,0,38,0,0,0,0,0,0
+05,Valparaíso,presupuesto,37,38,0,0,0,0,0,1,0,0,37
+05,Valparaíso,ejecucion,37,38,0,0,0,0,0,1,0,0,37
+05,Valparaíso,transferencias_agregadas,37,38,0,0,0,0,0,1,0,0,37
+05,Valparaíso,transferencias_registradas,0,38,38,0,0,0,0,0,0,0,0
+05,Valparaíso,transferencias_instrumentos,0,38,38,0,0,0,0,0,0,0,0
+05,Valparaíso,compras,36,38,2,0,0,0,0,0,0,0,36
+05,Valparaíso,adjudicaciones,1,38,37,0,0,0,0,0,0,0,1
+05,Valparaíso,pago_contrato,0,38,38,0,0,0,0,0,0,0,0
+05,Valparaíso,cuenta_publica,1,38,26,0,11,0,0,0,0,0,1
+05,Valparaíso,actos,0,38,32,0,6,0,0,0,0,0,0
+05,Valparaíso,obras,0,38,27,0,11,0,0,0,0,0,0
+05,Valparaíso,iniciativas,1,38,37,0,0,0,0,0,0,0,1
+05,Valparaíso,dotacion,33,38,0,0,0,0,0,5,0,0,33
+05,Valparaíso,remuneraciones,0,38,38,0,0,0,0,0,0,0,0
+05,Valparaíso,mandato,0,38,38,0,0,0,0,0,0,0,0
+05,Valparaíso,fiscalizacion_ta,38,38,0,0,0,0,0,0,0,0,38
+06,Libertador General Bernardo O'Higgins,sitio,19,33,0,0,12,1,1,0,0,19,0
+06,Libertador General Bernardo O'Higgins,transparencia,0,33,0,0,33,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,presupuesto,33,33,0,0,0,0,0,0,0,0,33
+06,Libertador General Bernardo O'Higgins,ejecucion,33,33,0,0,0,0,0,0,0,0,33
+06,Libertador General Bernardo O'Higgins,transferencias_agregadas,33,33,0,0,0,0,0,0,0,0,33
+06,Libertador General Bernardo O'Higgins,transferencias_registradas,0,33,33,0,0,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,transferencias_instrumentos,1,33,32,0,0,0,0,0,0,0,1
+06,Libertador General Bernardo O'Higgins,compras,32,33,1,0,0,0,0,0,0,0,32
+06,Libertador General Bernardo O'Higgins,adjudicaciones,1,33,32,0,0,0,0,0,0,0,1
+06,Libertador General Bernardo O'Higgins,pago_contrato,0,33,33,0,0,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,cuenta_publica,0,33,21,0,12,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,actos,1,33,28,0,4,0,0,0,0,0,1
+06,Libertador General Bernardo O'Higgins,obras,0,33,21,0,12,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,iniciativas,0,33,33,0,0,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,dotacion,32,33,0,0,0,0,0,1,0,0,32
+06,Libertador General Bernardo O'Higgins,remuneraciones,1,33,32,0,0,0,0,0,0,0,1
+06,Libertador General Bernardo O'Higgins,mandato,0,33,33,0,0,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,fiscalizacion_ta,33,33,0,0,0,0,0,0,0,0,33
+07,Maule,sitio,19,30,0,0,11,0,0,0,0,19,0
+07,Maule,transparencia,0,30,2,0,27,0,0,0,0,1,0
+07,Maule,presupuesto,30,30,0,0,0,0,0,0,0,0,30
+07,Maule,ejecucion,30,30,0,0,0,0,0,0,0,0,30
+07,Maule,transferencias_agregadas,30,30,0,0,0,0,0,0,0,0,30
+07,Maule,transferencias_registradas,0,30,30,0,0,0,0,0,0,0,0
+07,Maule,transferencias_instrumentos,0,30,30,0,0,0,0,0,0,0,0
+07,Maule,compras,30,30,0,0,0,0,0,0,0,0,30
+07,Maule,adjudicaciones,1,30,29,0,0,0,0,0,0,0,1
+07,Maule,pago_contrato,0,30,29,0,0,0,0,0,1,0,0
+07,Maule,cuenta_publica,0,30,23,0,7,0,0,0,0,0,0
+07,Maule,actos,1,30,20,0,9,0,0,0,0,0,1
+07,Maule,obras,0,30,17,0,13,0,0,0,0,0,0
+07,Maule,iniciativas,0,30,30,0,0,0,0,0,0,0,0
+07,Maule,dotacion,30,30,0,0,0,0,0,0,0,0,30
+07,Maule,remuneraciones,0,30,28,0,1,0,1,0,0,0,0
+07,Maule,mandato,1,30,29,0,0,0,0,0,0,0,1
+07,Maule,fiscalizacion_ta,30,30,0,0,0,0,0,0,0,0,30
+08,Biobío,sitio,21,33,0,0,11,1,0,0,0,21,0
+08,Biobío,transparencia,0,33,2,0,31,0,0,0,0,0,0
+08,Biobío,presupuesto,32,33,0,0,0,0,0,1,0,0,32
+08,Biobío,ejecucion,32,33,0,0,0,0,0,1,0,0,32
+08,Biobío,transferencias_agregadas,32,33,0,0,0,0,0,1,0,0,32
+08,Biobío,transferencias_registradas,0,33,33,0,0,0,0,0,0,0,0
+08,Biobío,transferencias_instrumentos,0,33,33,0,0,0,0,0,0,0,0
+08,Biobío,compras,31,33,2,0,0,0,0,0,0,0,31
+08,Biobío,adjudicaciones,1,33,32,0,0,0,0,0,0,0,1
+08,Biobío,pago_contrato,0,33,33,0,0,0,0,0,0,0,0
+08,Biobío,cuenta_publica,1,33,28,0,4,0,0,0,0,0,1
+08,Biobío,actos,0,33,32,0,1,0,0,0,0,0,0
+08,Biobío,obras,0,33,21,0,12,0,0,0,0,0,0
+08,Biobío,iniciativas,1,33,32,0,0,0,0,0,0,0,1
+08,Biobío,dotacion,32,33,0,0,0,0,0,1,0,0,32
+08,Biobío,remuneraciones,1,33,32,0,0,0,0,0,0,0,1
+08,Biobío,mandato,1,33,32,0,0,0,0,0,0,0,1
+08,Biobío,fiscalizacion_ta,33,33,0,0,0,0,0,0,0,0,33
+09,La Araucanía,sitio,13,32,0,0,13,1,5,0,0,13,0
+09,La Araucanía,transparencia,0,32,1,0,31,0,0,0,0,0,0
+09,La Araucanía,presupuesto,31,32,0,0,0,0,0,1,0,0,31
+09,La Araucanía,ejecucion,31,32,0,0,0,0,0,1,0,0,31
+09,La Araucanía,transferencias_agregadas,31,32,0,0,0,0,0,1,0,0,31
+09,La Araucanía,transferencias_registradas,0,32,32,0,0,0,0,0,0,0,0
+09,La Araucanía,transferencias_instrumentos,0,32,32,0,0,0,0,0,0,0,0
+09,La Araucanía,compras,32,32,0,0,0,0,0,0,0,0,32
+09,La Araucanía,adjudicaciones,1,32,31,0,0,0,0,0,0,0,1
+09,La Araucanía,pago_contrato,0,32,32,0,0,0,0,0,0,0,0
+09,La Araucanía,cuenta_publica,0,32,28,0,4,0,0,0,0,0,0
+09,La Araucanía,actos,1,32,29,0,0,0,1,0,0,1,1
+09,La Araucanía,obras,0,32,23,0,9,0,0,0,0,0,0
+09,La Araucanía,iniciativas,1,32,31,0,0,0,0,0,0,0,1
+09,La Araucanía,dotacion,32,32,0,0,0,0,0,0,0,0,32
+09,La Araucanía,remuneraciones,0,32,32,0,0,0,0,0,0,0,0
+09,La Araucanía,mandato,1,32,31,0,0,0,0,0,0,0,1
+09,La Araucanía,fiscalizacion_ta,32,32,0,0,0,0,0,0,0,0,32
+10,Los Lagos,sitio,17,30,0,0,9,1,3,0,0,17,0
+10,Los Lagos,transparencia,0,30,2,0,28,0,0,0,0,0,0
+10,Los Lagos,presupuesto,29,30,0,0,0,0,0,1,0,0,29
+10,Los Lagos,ejecucion,29,30,0,0,0,0,0,1,0,0,29
+10,Los Lagos,transferencias_agregadas,29,30,0,0,0,0,0,1,0,0,29
+10,Los Lagos,transferencias_registradas,0,30,30,0,0,0,0,0,0,0,0
+10,Los Lagos,transferencias_instrumentos,0,30,29,0,0,0,0,0,0,1,0
+10,Los Lagos,compras,30,30,0,0,0,0,0,0,0,0,30
+10,Los Lagos,adjudicaciones,1,30,29,0,0,0,0,0,0,0,1
+10,Los Lagos,pago_contrato,0,30,30,0,0,0,0,0,0,0,0
+10,Los Lagos,cuenta_publica,0,30,18,0,12,0,0,0,0,0,0
+10,Los Lagos,actos,1,30,27,0,2,0,0,0,0,0,1
+10,Los Lagos,obras,0,30,17,0,13,0,0,0,0,0,0
+10,Los Lagos,iniciativas,0,30,30,0,0,0,0,0,0,0,0
+10,Los Lagos,dotacion,29,30,0,0,0,0,0,1,0,0,29
+10,Los Lagos,remuneraciones,0,30,30,0,0,0,0,0,0,0,0
+10,Los Lagos,mandato,0,30,30,0,0,0,0,0,0,0,0
+10,Los Lagos,fiscalizacion_ta,30,30,0,0,0,0,0,0,0,0,30
+11,Aysén del General Carlos Ibáñez del Campo,sitio,5,10,0,0,4,0,1,0,0,5,0
+11,Aysén del General Carlos Ibáñez del Campo,transparencia,0,10,0,0,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,presupuesto,10,10,0,0,0,0,0,0,0,0,10
+11,Aysén del General Carlos Ibáñez del Campo,ejecucion,10,10,0,0,0,0,0,0,0,0,10
+11,Aysén del General Carlos Ibáñez del Campo,transferencias_agregadas,10,10,0,0,0,0,0,0,0,0,10
+11,Aysén del General Carlos Ibáñez del Campo,transferencias_registradas,0,10,10,0,0,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,transferencias_instrumentos,1,10,9,0,0,0,0,0,0,0,1
+11,Aysén del General Carlos Ibáñez del Campo,compras,9,10,1,0,0,0,0,0,0,0,9
+11,Aysén del General Carlos Ibáñez del Campo,adjudicaciones,1,10,9,0,0,0,0,0,0,0,1
+11,Aysén del General Carlos Ibáñez del Campo,pago_contrato,0,10,10,0,0,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,cuenta_publica,0,10,8,0,2,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,actos,1,10,9,0,0,0,0,0,0,0,1
+11,Aysén del General Carlos Ibáñez del Campo,obras,0,10,10,0,0,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,iniciativas,0,10,10,0,0,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,dotacion,10,10,0,0,0,0,0,0,0,0,10
+11,Aysén del General Carlos Ibáñez del Campo,remuneraciones,0,10,10,0,0,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,mandato,1,10,9,0,0,0,0,0,0,0,1
+11,Aysén del General Carlos Ibáñez del Campo,fiscalizacion_ta,10,10,0,0,0,0,0,0,0,0,10
+12,Magallanes y de la Antártica Chilena,sitio,4,10,0,0,6,0,0,0,0,4,0
+12,Magallanes y de la Antártica Chilena,transparencia,0,10,0,0,9,0,0,0,0,1,0
+12,Magallanes y de la Antártica Chilena,presupuesto,10,10,0,0,0,0,0,0,0,0,10
+12,Magallanes y de la Antártica Chilena,ejecucion,10,10,0,0,0,0,0,0,0,0,10
+12,Magallanes y de la Antártica Chilena,transferencias_agregadas,10,10,0,0,0,0,0,0,0,0,10
+12,Magallanes y de la Antártica Chilena,transferencias_registradas,0,10,10,0,0,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,transferencias_instrumentos,0,10,10,0,0,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,compras,9,10,1,0,0,0,0,0,0,0,9
+12,Magallanes y de la Antártica Chilena,adjudicaciones,2,10,8,0,0,0,0,0,0,0,2
+12,Magallanes y de la Antártica Chilena,pago_contrato,0,10,10,0,0,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,cuenta_publica,0,10,8,0,2,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,actos,1,10,9,0,0,0,0,0,0,0,1
+12,Magallanes y de la Antártica Chilena,obras,0,10,7,0,2,0,0,0,0,1,0
+12,Magallanes y de la Antártica Chilena,iniciativas,0,10,10,0,0,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,dotacion,10,10,0,0,0,0,0,0,0,0,10
+12,Magallanes y de la Antártica Chilena,remuneraciones,0,10,9,0,0,0,0,0,0,1,0
+12,Magallanes y de la Antártica Chilena,mandato,0,10,10,0,0,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,fiscalizacion_ta,10,10,0,0,0,0,0,0,0,0,10
+13,Metropolitana de Santiago,sitio,30,52,0,0,19,0,3,0,0,30,0
+13,Metropolitana de Santiago,transparencia,1,52,1,0,49,0,0,0,0,1,1
+13,Metropolitana de Santiago,presupuesto,52,52,0,0,0,0,0,0,0,0,52
+13,Metropolitana de Santiago,ejecucion,52,52,0,0,0,0,0,0,0,0,52
+13,Metropolitana de Santiago,transferencias_agregadas,52,52,0,0,0,0,0,0,0,0,52
+13,Metropolitana de Santiago,transferencias_registradas,1,52,51,0,0,0,0,0,0,0,1
+13,Metropolitana de Santiago,transferencias_instrumentos,1,52,51,0,0,0,0,0,0,0,1
+13,Metropolitana de Santiago,compras,48,52,4,0,0,0,0,0,0,0,48
+13,Metropolitana de Santiago,adjudicaciones,2,52,50,0,0,0,0,0,0,0,2
+13,Metropolitana de Santiago,pago_contrato,0,52,51,0,0,0,0,0,1,0,0
+13,Metropolitana de Santiago,cuenta_publica,0,52,33,0,19,0,0,0,0,0,0
+13,Metropolitana de Santiago,actos,1,52,48,0,3,0,0,0,0,0,1
+13,Metropolitana de Santiago,obras,1,52,29,0,22,0,0,0,0,0,1
+13,Metropolitana de Santiago,iniciativas,0,52,52,0,0,0,0,0,0,0,0
+13,Metropolitana de Santiago,dotacion,49,52,0,0,0,0,0,3,0,0,49
+13,Metropolitana de Santiago,remuneraciones,1,52,51,0,0,0,0,0,0,0,1
+13,Metropolitana de Santiago,mandato,1,52,51,0,0,0,0,0,0,0,1
+13,Metropolitana de Santiago,fiscalizacion_ta,52,52,0,0,0,0,0,0,0,0,52
+14,Los Ríos,sitio,6,12,0,0,3,0,3,0,0,6,0
+14,Los Ríos,transparencia,0,12,0,0,12,0,0,0,0,0,0
+14,Los Ríos,presupuesto,12,12,0,0,0,0,0,0,0,0,12
+14,Los Ríos,ejecucion,12,12,0,0,0,0,0,0,0,0,12
+14,Los Ríos,transferencias_agregadas,12,12,0,0,0,0,0,0,0,0,12
+14,Los Ríos,transferencias_registradas,0,12,12,0,0,0,0,0,0,0,0
+14,Los Ríos,transferencias_instrumentos,0,12,12,0,0,0,0,0,0,0,0
+14,Los Ríos,compras,12,12,0,0,0,0,0,0,0,0,12
+14,Los Ríos,adjudicaciones,1,12,11,0,0,0,0,0,0,0,1
+14,Los Ríos,pago_contrato,0,12,12,0,0,0,0,0,0,0,0
+14,Los Ríos,cuenta_publica,0,12,10,0,2,0,0,0,0,0,0
+14,Los Ríos,actos,0,12,12,0,0,0,0,0,0,0,0
+14,Los Ríos,obras,1,12,9,0,2,0,0,0,0,0,1
+14,Los Ríos,iniciativas,2,12,10,0,0,0,0,0,0,0,2
+14,Los Ríos,dotacion,12,12,0,0,0,0,0,0,0,0,12
+14,Los Ríos,remuneraciones,0,12,12,0,0,0,0,0,0,0,0
+14,Los Ríos,mandato,1,12,11,0,0,0,0,0,0,0,1
+14,Los Ríos,fiscalizacion_ta,12,12,0,0,0,0,0,0,0,0,12
+15,Arica y Parinacota,sitio,4,4,0,0,0,0,0,0,0,4,0
+15,Arica y Parinacota,transparencia,0,4,0,0,3,0,0,0,0,1,0
+15,Arica y Parinacota,presupuesto,4,4,0,0,0,0,0,0,0,0,4
+15,Arica y Parinacota,ejecucion,4,4,0,0,0,0,0,0,0,0,4
+15,Arica y Parinacota,transferencias_agregadas,4,4,0,0,0,0,0,0,0,0,4
+15,Arica y Parinacota,transferencias_registradas,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,transferencias_instrumentos,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,compras,4,4,0,0,0,0,0,0,0,0,4
+15,Arica y Parinacota,adjudicaciones,1,4,3,0,0,0,0,0,0,0,1
+15,Arica y Parinacota,pago_contrato,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,cuenta_publica,0,4,2,0,2,0,0,0,0,0,0
+15,Arica y Parinacota,actos,1,4,2,0,0,0,0,0,0,1,1
+15,Arica y Parinacota,obras,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,iniciativas,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,dotacion,3,4,0,0,0,0,0,1,0,0,3
+15,Arica y Parinacota,remuneraciones,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,mandato,0,4,4,0,0,0,0,0,0,0,0
+15,Arica y Parinacota,fiscalizacion_ta,4,4,0,0,0,0,0,0,0,0,4
+16,Ñuble,sitio,11,21,0,0,7,0,3,0,0,11,0
+16,Ñuble,transparencia,0,21,0,0,21,0,0,0,0,0,0
+16,Ñuble,presupuesto,21,21,0,0,0,0,0,0,0,0,21
+16,Ñuble,ejecucion,21,21,0,0,0,0,0,0,0,0,21
+16,Ñuble,transferencias_agregadas,21,21,0,0,0,0,0,0,0,0,21
+16,Ñuble,transferencias_registradas,0,21,21,0,0,0,0,0,0,0,0
+16,Ñuble,transferencias_instrumentos,0,21,21,0,0,0,0,0,0,0,0
+16,Ñuble,compras,20,21,1,0,0,0,0,0,0,0,20
+16,Ñuble,adjudicaciones,1,21,20,0,0,0,0,0,0,0,1
+16,Ñuble,pago_contrato,0,21,21,0,0,0,0,0,0,0,0
+16,Ñuble,cuenta_publica,0,21,18,0,3,0,0,0,0,0,0
+16,Ñuble,actos,1,21,16,0,3,0,1,0,0,0,1
+16,Ñuble,obras,0,21,15,0,6,0,0,0,0,0,0
+16,Ñuble,iniciativas,0,21,21,0,0,0,0,0,0,0,0
+16,Ñuble,dotacion,19,21,0,0,0,0,0,2,0,0,19
+16,Ñuble,remuneraciones,0,21,21,0,0,0,0,0,0,0,0
+16,Ñuble,mandato,0,21,21,0,0,0,0,0,0,0,0
+16,Ñuble,fiscalizacion_ta,21,21,0,0,0,0,0,0,0,0,21

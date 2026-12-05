@@ -97,5 +97,5 @@ El sondeo repite solo el selector y las cuatro fichas, o los metadatos y tres co
 
 1. Cerrar la equivalencia histórica completa para series anteriores a Ñuble y cotejar nombres jurídicos/IDs de organismos compradores cuando entren a producción.
 2. Cotejar las 341 fichas SINIM restantes si se necesita cobertura nacional de acceso. Comprobar por variable su vigencia, unidades, cambios de edición y disponibilidad real.
-3. Confirmar edición para el mapa, licencia específica, leyenda y validación DIFROL aplicables. Verificar unión por CUT, topología y tamaño en una muestra interregional autorizada.
+3. Confirmar edición para el mapa, licencia específica, leyenda y validación DIFROL aplicables. La [tanda interregional](../cartografia/README.md) cotejó los 345 pares de CUT y cuatro geometrías. Restan la topología nacional y el peso de los derivados.
 4. Para Antártica conservar la fila territorial y el vínculo administrativo con Cabo de Hornos. Definir su estado sin polígono en el mapa y preservar su acceso por lista.

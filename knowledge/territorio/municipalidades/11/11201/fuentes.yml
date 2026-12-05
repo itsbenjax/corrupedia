@@ -1,0 +1,110 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "11201",
+  "region_cut": "11",
+  "region": "Aysén del General Carlos Ibáñez del Campo",
+  "comuna_asiento": "Aysén",
+  "entidad": "Municipalidad de Aysén",
+  "comunas_administradas": [
+    {
+      "cut": "11201",
+      "nombre": "Aysén"
+    }
+  ],
+  "familias": {
+    "sitio": "descubierta",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "sin muestra en este corte",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "muestra reproducida",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11201; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11201; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11201; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/11.csv",
+      "localizador": "CUT 11201; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 233, id 12906, rol F77-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU013 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU013"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 157 · institución 100049 en directorio · 1188 OC"
+    },
+    {
+      "familia": "mandato",
+      "estado": "muestra reproducida",
+      "fuente": "elecciones-municipales-2024-aysen-alcaldia-proclamacion",
+      "evidencia": "knowledge/dominios/elecciones/municipales/mandatos-2024/evidencia.md",
+      "localizador": "Municipalidad de Aysén · Aysén del General Carlos Ibáñez del Campo · alcaldía · elección 2024-10-26/27 · ciclo 2024–2028 · TER de Aysén · Rol 5-2024-C · Acta TER original de 2024-11-25 p. 1 f. 17 TER, cita sentencia ejecutoriada de 2024-11-19, instalación pendiente · vigencia posterior pendiente"
+    },
+    {
+      "familia": "sitio",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-11201",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "11201 | https://www.puertoaysen.cl | redirección robots fuera de dominio HTTPS"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "11201",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}
