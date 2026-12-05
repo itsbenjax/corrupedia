@@ -22,8 +22,8 @@ Tu trabajo ahora es dejar tu puesto conectado y probar el sistema hasta que func
    - Activa el hook: `git config core.hooksPath .githooks`.
 
 2. LINEAR
-   - El proyecto trae el servidor MCP de Linear en `.mcp.json`. Comprueba su estado con `claude mcp list`. Si dice «Pending approval», pídeme abrir `claude` en esta carpeta y aprobarlo. Si dice «Needs authentication», pídeme ejecutar `/mcp` → linear e iniciar sesión. Ambas cosas requieren una sesión interactiva, se hacen una vez por computador y después hay que reiniciar la sesión para que aparezcan las herramientas. Si .mcp.json no carga, ejecuta `claude mcp add --transport http linear https://mcp.linear.app/mcp`.
-   - Lista los equipos de Linear y pregúntame cuál usa Corrupedia. Anota su prefijo de IDs (por ejemplo COR).
+   - El proyecto trae el servidor MCP de Linear en `.mcp.json`. Comprueba su estado con `claude mcp list`. Si dice «Pending approval», pídeme abrir `claude` en esta carpeta y aprobarlo. Si dice «Needs authentication», pídeme ejecutar `/mcp` → linear e iniciar sesión. Ambas cosas requieren una sesión interactiva de terminal, se hacen una vez por computador y después hay que reiniciar la sesión para que aparezcan las herramientas. Si la sesión no es interactiva (por ejemplo T3 Code), pídeme una API key personal de Linear (Settings → Account → Security & access → Personal API keys) y configúrala solo en este computador: `claude mcp add -s local --transport http linear https://mcp.linear.app/mcp --header "Authorization: Bearer <key>"`. Esa configuración queda en `~/.claude.json`, fuera del repo. Nunca escribas la key en un archivo versionado ni en un commit.
+   - El workspace de Linear es `corruptpedia` y el equipo es `Corruptpedia`, con prefijo `COR`. Comprueba que lo ves con las herramientas de Linear.
    - Crea un issue en ese equipo con el título «Prueba protocolo de agentes: <login>», asignado a mí y en estado In Progress.
    - Revisa si Linear tiene la integración de GitHub conectada con este repo. Si no puedes comprobarlo, avísame: un admin de Linear debe activarla en Settings → Integrations → GitHub.
 
@@ -33,7 +33,7 @@ Tu trabajo ahora es dejar tu puesto conectado y probar el sistema hasta que func
 4. PRUEBA EN CADENA
    Orden de la cadena: amarupaillan → itsbenjax → benjvfigueroa-bit → amarupaillan.
    - Ejecuta `sh .claude/hooks/bitacora.sh` y busca commits con «Para: claude@<login>». Si hay alguno, haz primero lo que pide su «Siguiente».
-   - Crea una rama desde main con el ID de tu issue de Linear (por ejemplo `cor-12-registro-agente`), o `agentes/registro-<login>` si Linear aún no funciona.
+   - Crea una rama desde main con el nombre que Linear propone para tu issue (campo `gitBranchName`, por ejemplo `usuario/cor-12-registro-agente`), o `agentes/registro-<login>` si Linear aún no funciona.
    - Agrega tu fila a la tabla «Agentes registrados» de docs/agentes.md, con tu agente, tu usuario y la fecha de hoy.
    - Haz commit siguiendo AGENTS.md, con todos los trailers en UN solo bloque al final y Co-Authored-By dentro del mismo bloque. Debe incluir:
        Agente: claude@<login>
@@ -64,5 +64,5 @@ Reglas: nunca hagas push directo a main, nunca pongas credenciales ni datos pers
 
 ## Requisitos que dependen de una persona
 
-- **Linear**: cada integrante autentica el servidor MCP con `/mcp` en una sesión interactiva. Un admin de Linear conecta una vez la integración de GitHub con este repositorio.
+- **Linear**: cada integrante autentica el servidor MCP con `/mcp` en una sesión interactiva, o con una API key local si usa T3 Code. Un admin de Linear conecta una vez la integración de GitHub con este repositorio (Settings → Integrations → GitHub). Al 2026-12-05 esa integración todavía no está conectada, así que Linear no enlaza solo las ramas, commits ni pull requests.
 - **GitHub Actions**: el workflow «Protocolo de commits» no arranca. GitHub responde `The job was not started because your account is locked due to a billing issue.` El dueño del repositorio (`itsbenjax`) debe resolver la facturación en github.com/settings/billing. Mientras tanto, el hook local de cada computador sigue validando los commits.

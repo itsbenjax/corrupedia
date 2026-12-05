@@ -57,8 +57,9 @@ El hook `.githooks/commit-msg` rechaza un commit sin `Agente`, `Estado` y `Sigui
 
 ## Linear
 
+- El workspace es `corruptpedia` y el equipo `Corruptpedia` usa el prefijo `COR`.
 - Cada tarea nace como issue de Linear y tiene una sola persona asignada.
-- La rama lleva el ID del issue, por ejemplo `cor-12-licencia-limites` (Linear la sugiere con «Copy git branch name»). El título del pull request también lo incluye.
+- La rama usa el nombre que Linear propone para el issue, que incluye el ID, por ejemplo `usuario/cor-12-licencia-limites` («Copy git branch name» o el campo `gitBranchName` del MCP). El título del pull request también lo incluye.
 - Con la integración de GitHub activa en Linear, el issue enlaza solo la rama, los commits y el pull request, y avanza de estado cuando el pull request se fusiona.
 - Al terminar una sesión, deja en el issue de Linear un comentario breve con el mismo `Estado` y `Siguiente` del último commit.
 - Si una tarea pasa a otra persona, reasígnala en Linear y escribe `Para:` en el commit.
