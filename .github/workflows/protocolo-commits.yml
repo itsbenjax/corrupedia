@@ -1,0 +1,29 @@
+name: Protocolo de commits
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Revisar los trailers de cada commit del pull request
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          fallos=0
+          for sha in $(git rev-list --no-merges "$BASE..$HEAD"); do
+            git log -1 --format=%B "$sha" > "$RUNNER_TEMP/mensaje"
+            if ! sh scripts/validar-commit.sh "$RUNNER_TEMP/mensaje"; then
+              echo "::error::El commit $sha no cumple el protocolo de AGENTS.md"
+              fallos=1
+            fi
+          done
+          exit $fallos

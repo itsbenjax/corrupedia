@@ -1,0 +1,3 @@
+# Corrupedia
+
+@AGENTS.md
