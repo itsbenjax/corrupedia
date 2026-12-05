@@ -7,7 +7,7 @@ git fetch --quiet --prune origin 2>/dev/null || echo "(No se pudo hacer git fetc
 
 echo "== Bitácora de agentes: últimos 15 commits de todas las ramas remotas =="
 git log --remotes=origin -15 --date=short \
-  --format='%h %ad %an — %s%n%(trailers:key=Agente,key=Tarea,key=Estado,key=Siguiente,key=Para,key=Bloqueos,key=Refs,separator=%x0a)%n' \
+  --format='%h %ad %an — %s%n%(trailers:key=Agente,key=Tarea,key=Estado,key=Siguiente,key=Para,key=Bloqueos,key=Linear,key=Refs,separator=%x0a)%n' \
   2>/dev/null | sed -e 's/^\([A-Z][a-z]*:\)/    \1/'
 
 if [ "$(git config core.hooksPath)" != ".githooks" ]; then
