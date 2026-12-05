@@ -52,6 +52,28 @@ class Contrato:
     organo_comprador: str
     proceso: str
     documento: str
+    ordenes: tuple = ()
+
+
+def clave_contable(valor):
+    # Los folios se conservan como texto para mantener ceros iniciales.
+    if type(valor) not in (str, int):
+        return ""
+    return str(valor).strip().upper()
+
+
+def vinculo_exacto(contrato, referencia):
+    if not isinstance(referencia, dict):
+        return False
+    if not all(isinstance(referencia.get(k), str) and referencia[k].strip() for k in
+               ("fuente", "selector", "sistema", "organo_comprador", "proceso", "tipo", "valor")):
+        return False
+    if (referencia["sistema"], referencia["organo_comprador"], referencia["proceso"]) != (
+            contrato.sistema, contrato.organo_comprador, contrato.proceso):
+        return False
+    if referencia["tipo"] == "numero_contrato":
+        return referencia["valor"] == contrato.documento
+    return referencia["tipo"] == "codigo_oc" and referencia["valor"] in contrato.ordenes
 
 
 def pagos_documentados(contrato, movimientos, moneda):
@@ -65,12 +87,12 @@ def pagos_documentados(contrato, movimientos, moneda):
         raise ValueError("Falta identificar el contrato o la moneda")
     vistos = {}
     for m in movimientos:
-        if (m.get("contrato") != contrato or m.get("moneda") != moneda
-                or m.get("etapa") != "pago ejecutado" or not m.get("respaldo_vinculo")
+        if (m.get("moneda") != moneda or m.get("etapa") != "pago ejecutado"
+                or not vinculo_exacto(contrato, m.get("respaldo_vinculo"))
                 or not m.get("fuente_pago")):
             continue
-        clave = tuple(m.get(k) for k in ("organo_pagador", "ejercicio", "id_egreso", "linea"))
-        if not all(x is not None and str(x).strip() for x in clave) or m.get("importe") is None:
+        clave = tuple(clave_contable(m.get(k)) for k in ("organo_pagador", "ejercicio", "id_egreso", "linea"))
+        if not all(clave) or m.get("importe") is None:
             continue
         importe = Decimal(str(m["importe"]))
         if not importe.is_finite() or importe < 0:

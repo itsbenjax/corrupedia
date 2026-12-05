@@ -1,0 +1,149 @@
+{
+  "fecha_consulta": "2026-12-05",
+  "cut": "13123",
+  "casos": [
+    {
+      "id": "13123:2490-68-LR26",
+      "adjudicacion": "EX 1669/2026",
+      "contrato": "164/2026",
+      "ordenes": [
+        "2490-217-SE26",
+        "2490-223-SE26"
+      ],
+      "estado_pago": "Pago no verificado",
+      "total_pagado": null,
+      "ejecutado": null
+    },
+    {
+      "id": "13123:2490-100-LP26",
+      "estado_pago": "Pago no verificado",
+      "total_pagado": null,
+      "referencia_historica": {
+        "importe_original": 350000,
+        "unidad_original": "M$",
+        "importe_clp": 350000000,
+        "moneda": "CLP",
+        "iva": "sin indicación",
+        "tipo": "plan de inversión 2023",
+        "enlace_a_compra_2026": null,
+        "evidencia": {
+          "fuente": "gasto-providencia-plan-inversion-2023",
+          "selector": "p. 15, cuadro 32, Mejoramiento Plaza Montecarmelo"
+        }
+      }
+    },
+    {
+      "id": "13123:2490-38-LE20",
+      "estado_pago": "Pago no verificado",
+      "total_pagado": null,
+      "saldo_final": 0,
+      "tipo_monto": "saldo final contractual CLP, no total pagado",
+      "evidencia": {
+        "fuente": "compras-providencia-ex1694-fin150",
+        "selector": "p. 2, cláusula tercera"
+      }
+    },
+    {
+      "id": "13123:2460-7-LE25",
+      "oc": "2460-1792-SE25",
+      "estado_pago": "Pago no verificado",
+      "total_pagado": null,
+      "devengado_del_contrato": null
+    }
+  ],
+  "muestra_agregada": {
+    "ini": "131231200140",
+    "cuenta": "2153102004",
+    "glosa": "Mejoramientos Varios en Áreas Verdes",
+    "mes": "2026-10",
+    "moneda": "CLP",
+    "unidad_original": "peso según moneda nacional del informe",
+    "iva": "sin indicación",
+    "debitos": 46413808,
+    "creditos": 44314015,
+    "casos_atribuibles": [],
+    "evidencia": {
+      "fuente": "gasto-providencia-inversion-oct",
+      "selector": "p. 2, INI 131231200140"
+    }
+  },
+  "muestra_transferencia": {
+    "fecha": "2026-10-30",
+    "moneda": "CLP",
+    "importe": 24030930,
+    "iva": "sin indicación",
+    "imputacion": "Subtítulo 24",
+    "concepto": "Canasta familiar",
+    "gasto_receptor": null,
+    "evidencia": {
+      "fuente": "gasto-providencia-otras-transferencias",
+      "selector": "fila 30-10-2026, CANASTA FAMILIAR, monto 24.030.930"
+    }
+  },
+  "muestra_presupuesto_consolidado": {
+    "cuenta": "215",
+    "periodo": "2026-10",
+    "importe_original_inicial": 225754000000,
+    "importe_original_vigente": 251782637000,
+    "importe_original_ejecutado_informe": 190027156448,
+    "moneda": null,
+    "unidad_original": "sin indicación en la fila",
+    "iva": "sin indicación",
+    "pagado": null,
+    "evidencia": {
+      "fuente": "gasto-providencia-informe-ejecutado-oct",
+      "selector": "Consolidado Ejecución Ing y Gas, C38, E38, S38, T38. Modificaciones, D41, O41, P41."
+    }
+  },
+  "egresos_candidatos": [
+    {
+      "caso_en_revision": "13123:2490-68-LR26",
+      "atribuible": false,
+      "estado": "sin relación acreditada",
+      "moneda": "CLP",
+      "importe": 12875443,
+      "fecha_movimiento": "2026-10-29",
+      "fecha_documento_origen": "2026-10-07",
+      "origen_tipo": "1",
+      "origen_folio": "793",
+      "decreto": "6348",
+      "fecha_decreto": "2026-10-20",
+      "folio_asiento_origen": "0200005249",
+      "folio_egreso": "0800005124",
+      "evidencia": {
+        "fuente": "gasto-providencia-libro-oct",
+        "selector": "p. 402 y pp. 855, 1308 filas 10–11 de datos; pp. 235 y 688, 1141 fila 47 de datos para origen"
+      },
+      "motivo": "Mismo proveedor. Fecha del documento de origen anterior a firma y emisión de ambas OC. Glosa contable genérica, sin clave del expediente."
+    },
+    {
+      "caso_en_revision": "13123:2460-7-LE25",
+      "atribuible": false,
+      "glosa": "Servicio de Producción de Evento Ferias Emporio Montecarmelo",
+      "proveedor_como_figura_en_libro": "Alcalde y Asociados Limitada",
+      "importe": 8837637,
+      "moneda": "CLP",
+      "iva": "sin desglose contable",
+      "estado_atribucion": "candidato sin puente explícito a la OC",
+      "origen_tipo": "1",
+      "origen_folio": "2329",
+      "origen_fecha": "2025-03-27",
+      "folio_asiento_devengo": "0200001812",
+      "fecha_asiento_devengo": "2025-04-08",
+      "decreto": "1944",
+      "fecha_decreto": "2025-04-08",
+      "folio_egreso": "0800001645",
+      "folio_salida_contable": "4000000171",
+      "fecha_egreso": "2025-04-15",
+      "coincidencia": [
+        "glosa exacta",
+        "identificador corporativo cotejado en fuentes"
+      ],
+      "puente_pendiente": "Decreto 1944 o documento de origen 2329 que cite OC 2460-1792-SE25 o licitación 2460-7-LE25",
+      "evidencia": {
+        "fuente": "gasto-providencia-libro-abr2025",
+        "selector": "pp. 409, 611 y 691, buscar folios 0200001812, 0800001645 y 4000000171."
+      }
+    }
+  ]
+}

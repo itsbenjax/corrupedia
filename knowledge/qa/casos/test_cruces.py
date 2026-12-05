@@ -33,18 +33,23 @@ class CasosDeCruce(unittest.TestCase):
             version_al_corte([anterior, dict(nuevo, reemplaza="D0")], date(2025,3,1))
 
     def test_pago_parcial_duplicado_y_etapas(self):
-        contrato = Contrato("sistema X", "órgano X", "P", "C")
-        otro = Contrato("sistema X", "órgano Y", "P", "C")
+        contrato = Contrato("sistema X", "órgano X", "P", "C", ("OC1",))
+        prueba = dict(fuente="documento oficial sintético", selector="línea 2", sistema="sistema X",
+                      organo_comprador="órgano X", proceso="P", tipo="codigo_oc", valor="OC1")
         base = dict(contrato=contrato, moneda="CLP", importe="40", etapa="pago ejecutado",
-                    respaldo_vinculo="referencia C en egreso", fuente_pago="recibo A",
+                    respaldo_vinculo=prueba, fuente_pago="recibo A",
                     organo_pagador="entidad X", ejercicio="2025", id_egreso="E8", linea="1")
-        registros = [base, dict(base, fuente_pago="libro mayor"), dict(base, etapa="factura"),
-                     dict(base, etapa="transferencia recibida"), dict(base, contrato=otro),
+        registros = [base, dict(base, fuente_pago="libro mayor", id_egreso=" e8 ", ejercicio=2025, linea=1), dict(base, etapa="factura"),
+                     dict(base, etapa="transferencia recibida"), dict(base, respaldo_vinculo=dict(prueba, organo_comprador="órgano Y")),
                      dict(base, id_egreso="E9", importe="20"), dict(base, moneda="USD")]
         # Contrato sintético por 100 CLP. Dos pagos documentados suman 60 CLP.
         self.assertEqual(pagos_documentados(contrato, registros, "CLP"), ("Pagos documentados", Decimal("60")))
         self.assertEqual(pagos_documentados(contrato, [dict(base, etapa="recepción conforme")], "CLP"),
                          ("Pago no verificado", None))
+        for referencia in ("mismo proveedor y glosa", dict(prueba, selector=""), dict(prueba, valor="OC2"),
+                           dict(prueba, tipo="codigo_licitacion", valor="P")):
+            self.assertEqual(pagos_documentados(contrato, [dict(base, respaldo_vinculo=referencia)], "CLP"),
+                             ("Pago no verificado", None))
         with self.assertRaises(ValueError):
             pagos_documentados(contrato, [base, dict(base, importe="41")], "CLP")
 

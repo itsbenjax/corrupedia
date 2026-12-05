@@ -65,6 +65,8 @@ def main():
     parser.add_argument("lotes", nargs="+", choices=["piloto", *REGIONES])
     parser.add_argument("--salida", required=True, type=Path, help="Directorio nuevo o caché de proyecciones del mismo corte")
     args = parser.parse_args()
+    if args.salida.resolve().is_relative_to(Path(__file__).resolve().parents[3]):
+        parser.error("Usar una caché externa. El corte versionado se compara con cmp.")
     args.salida.mkdir(parents=True, exist_ok=True)
     for lote in args.lotes:
         destino = args.salida / (lote + ".csv")
@@ -72,7 +74,7 @@ def main():
         if meta.exists() and destino.exists():
             anterior = json.loads(meta.read_text())
             if anterior["endpoint"] == url(lote) and hashlib.sha256(destino.read_bytes()).hexdigest() == anterior["sha256_proyeccion"]:
-                print(lote, "caché")
+                print(lote, "caché local comprobada; sin nueva consulta remota")
                 continue
             raise ValueError("Discrepancia en la caché; usar un directorio nuevo")
         peticion = urllib.request.Request(url(lote), headers={"User-Agent": "Corrupedia-Muestra/1.0"})

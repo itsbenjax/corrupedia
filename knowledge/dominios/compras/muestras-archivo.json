@@ -1,0 +1,40 @@
+[
+  {
+    "fuente": "compras-csv-licitaciones",
+    "url": "https://chc-lic-files.mercadopublico.cl/entcode/2026/Sem2/88102.7z",
+    "nombre_cache": "prov-licitaciones.7z",
+    "sha256": "97c334783110539b8a0fb121acc4206a78c2c521225d22e26d83b8430c2b27db",
+    "miembros": [
+      "288102LicitacionesJul.csv",
+      "288102LicitacionesAgo.csv",
+      "288102LicitacionesSep.csv",
+      "288102LicitacionesOct.csv"
+    ]
+  },
+  {
+    "fuente": "compras-csv-ordenes",
+    "url": "https://chc-oc-files.mercadopublico.cl/entcode/2026/Sem2/88102.7z",
+    "nombre_cache": "prov-ordenes.7z",
+    "sha256": "dea0b8ccea22b8f4b46f903d8de684a7fafce808140efee2988bce0f65e57d54",
+    "miembros": [
+      "288102OCLicitacion.csv"
+    ],
+    "fechas_envio": [
+      "2026-07-01",
+      "2026-10-30"
+    ]
+  },
+  {
+    "fuente": "compras-csv-ordenes",
+    "url": "https://chc-oc-files.mercadopublico.cl/entcode/2025/Sem1/88102.7z",
+    "nombre_cache": "prov-ordenes-2025.7z",
+    "sha256": "450fe82e864b1a927096c5c2a62ff22387ae9c8e9cce0a42877a825ec5896b63",
+    "miembros": [
+      "188102OCLicitacion.csv"
+    ],
+    "fechas_envio": [
+      "2025-01-02",
+      "2025-06-30"
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 # Cómo contribuir a Corrupedia
 
-Durante la preparación para InfraFuturo Chile 2026, el equipo trabaja en este repositorio privado. La apertura del proyecto y la elección de la licencia están pendientes de acuerdo del equipo.
+El repositorio de InfraFuturo Chile 2026 es público. El equipo debe acordar la licencia del material propio. Antes de subir una rama, comprueba que el cambio contiene únicamente los campos institucionales necesarios y que su uso respeta los términos del recurso. Las proyecciones de SINIM requieren uso no comercial y atribución.
 
 ## Proponer una fuente por issue
 
