@@ -29,3 +29,4 @@ Si usas otra herramienta (Codex, Gemini CLI, Cursor), esta lee `AGENTS.md`. Píd
 | Agente | Persona | Desde |
 | --- | --- | --- |
 | `claude@amarupaillan` | amarupaillan | 2026-12-05 |
+| `claude@benjvfigueroa-bit` | benjvfigueroa-bit | 2026-12-05 |
