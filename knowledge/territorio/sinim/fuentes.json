@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mun-sinim-agregados-2025",
+    "organismo": "SUBDERE · Sistema Nacional de Información Municipal",
+    "familia": "Ejecución y gestión municipal",
+    "cut": "",
+    "entrada": "https://datos.sinim.gov.cl/datos_municipales.php",
+    "endpoint": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1%2C608&subarea%5B%5D=517%2C22%2C170%2C381&variables%5B%5D=4211%2C4213%2C1093%2C1229%2C4059&periodos%5B%5D=26&regiones%5B%5D=131&municipios%5B%5D=499&corrmon=false",
+    "metodo": "GET de exportación pública por filtros del formulario",
+    "formato": "SpreadsheetML 2003 (XML Excel)",
+    "granularidad": "Municipalidad × ejercicio × indicador",
+    "periodo": "2025, valores nominales",
+    "paginacion": "Una exportación por región con cinco indicadores; 16 lotes y un piloto",
+    "limites": "No Recepcionado se conserva como ausencia. No identifica pagos, personas ni contratos.",
+    "licencia": "Uso no comercial con cita a Sistema Nacional de Información Municipal (SINIM), SUBDERE, Ministerio del Interior.",
+    "estado": "muestra reproducida",
+    "fecha": "2026-12-05",
+    "huella": "b8839945421b9aff00213596e7fd54e1a404eaed15ffad555cc84f9144b80e5c",
+    "evidencia": "knowledge/territorio/sinim/2025/piloto.json",
+    "responsable": "Integración / Astra",
+    "alternativa": "En Datos Municipales seleccionar año 2025, variables del README y territorio. Descargar planilla Excel."
+  }
+]

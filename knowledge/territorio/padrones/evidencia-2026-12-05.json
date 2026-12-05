@@ -1,0 +1,300 @@
+{
+  "fecha_consulta": "2026-12-05",
+  "padron": {
+    "edicion_cut": "2018 v04",
+    "ficha_subdere_edicion": "2020-07-22",
+    "url": "https://www.subdere.gov.cl/sites/default/files/documentos/CUT_2018_v04.xls",
+    "last_modified_http": "Tue, 12 Apr 2022 16:02:14 GMT",
+    "etag_http": "\"10e00-5dc772f2f3e83\"",
+    "bytes_http": 69120,
+    "sha256_http": "d1b7fc3abb93cea3d115861579297d8bbdc9a7c762c958e646cd01b804df1ea0",
+    "selector": "'Sheet 1', A1:G347; código y nombre de región en A/B, validación de provincia en D, CUT y nombre comunales en F/G",
+    "archivo_proyeccion": "padron.csv",
+    "bytes_proyeccion": 22792,
+    "sha256_proyeccion": "df316fe8b1d117d3e3e202d64751d3bc9ab5edfe504dabe72c5b0d476e9b5058",
+    "regiones": 16,
+    "comunas": 346,
+    "claves_municipales": 345,
+    "excepcion_territorial": {
+      "cut": "12202",
+      "municipio_cut": "12201",
+      "base": "Ley 19726, artículo 2 y transitorio"
+    }
+  },
+  "sinim": {
+    "selector": {
+      "url": "https://datos.sinim.gov.cl/ficha_comunal.php",
+      "bytes_http": 40954,
+      "sha256_http": "77caef9da4afb749ca443f9c3e6b5c35937dadbd0ac647f9b74c664994476b67",
+      "sha256_proyeccion": "5258748cf08f934c038536b1940bfed951c1afa48a69220e3a2443b7bc710e7c",
+      "proyeccion": {
+        "selector": "select#municipio > option[value] con cinco dígitos",
+        "total_cut": 345,
+        "sha256_cut_ordenados_lf": "4c9c4bc025b8405cdb1fac40561ca63cfbe91162fa1193f43a8963b89fce1c0b",
+        "faltantes_en_selector": [],
+        "extras_en_selector": [],
+        "etiquetas_discrepantes": [
+          {
+            "cut": "11302",
+            "padron": "O'Higgins",
+            "sinim": "O´HIGGINS"
+          },
+          {
+            "cut": "16207",
+            "padron": "Treguaco",
+            "sinim": "TREHUACO"
+          }
+        ],
+        "aviso_primera_edicion_2025": true,
+        "condiciones_observadas": true
+      }
+    },
+    "fichas": {
+      "13123": {
+        "url": "https://datos.sinim.gov.cl/impresion_ficha_comunal.php?municipio=13123&provincia=T&region=T",
+        "bytes_http": 65097,
+        "sha256_http": "376e2ced8e108f2134917cc0f91c7a772d2b6e0ace137aa2543b7f411e6b8485",
+        "sha256_proyeccion": "e6f69600f32168006025524b6b49003843a2932ab00a954b3462bd17cf4ab2ed",
+        "proyeccion": {
+          "cut_consultado": "13123",
+          "titulo_h1": "PROVIDENCIA",
+          "rubros_h3": [
+            "Geografía y Censo",
+            "Población Comunal",
+            "Ingresos Municipales (M$) 2025 (Fuente BEP)",
+            "Gastos Municipales (M$) 2025 (Fuente BEP)",
+            "Educación Municipal 2025",
+            "Salud Municipal 2025",
+            "CASEN (última)",
+            "Desarrollo y Gestión Territorial 2025",
+            "RRHH Sector Municipal 2025 (Fuente Municipal)",
+            "Transferencias y Compensaciones SUBDERE 2025 (M$)",
+            "Fondo Común Municipal (M$)"
+          ],
+          "filas_seleccionadas_desde_td": {
+            "Población Comunal, Estimada por el INE": [
+              "N°",
+              "165.134",
+              "19.458.173"
+            ],
+            "Ingresos Municipales (Ingreso Total Percibido)": [
+              "M$",
+              "202.885.363",
+              "8.918.633.258"
+            ]
+          },
+          "nota_actualizacion": "Información última actualización al 04 de mayo 2026. Los Montos Monetarios están expresados en MILES DE PESOS."
+        }
+      },
+      "01101": {
+        "url": "https://datos.sinim.gov.cl/impresion_ficha_comunal.php?municipio=01101&provincia=T&region=T",
+        "bytes_http": 63626,
+        "sha256_http": "2839362dd7b7ec4fec7e8d71a32076a08dbb72ec64d3741a1997966e9f96e7ee",
+        "sha256_proyeccion": "86cf11f7f45360b626b771e74b893ae6de85b71d33068ebb4c919ffc1e68bef9",
+        "proyeccion": {
+          "cut_consultado": "01101",
+          "titulo_h1": "IQUIQUE",
+          "rubros_h3": [
+            "Geografía y Censo",
+            "Población Comunal",
+            "Ingresos Municipales (M$) 2025 (Fuente BEP)",
+            "Gastos Municipales (M$) 2025 (Fuente BEP)",
+            "Educación Municipal 2025",
+            "Salud Municipal 2025",
+            "CASEN (última)",
+            "Desarrollo y Gestión Territorial 2025",
+            "RRHH Sector Municipal 2025 (Fuente Municipal)",
+            "Transferencias y Compensaciones SUBDERE 2025 (M$)",
+            "Fondo Común Municipal (M$)"
+          ],
+          "filas_seleccionadas_desde_td": {
+            "Población Comunal, Estimada por el INE": [
+              "N°",
+              "233.228",
+              "19.458.173"
+            ],
+            "Ingresos Municipales (Ingreso Total Percibido)": [
+              "M$",
+              "108.892.278",
+              "8.918.633.258"
+            ]
+          },
+          "nota_actualizacion": "Información última actualización al 04 de mayo 2026. Los Montos Monetarios están expresados en MILES DE PESOS."
+        }
+      },
+      "12201": {
+        "url": "https://datos.sinim.gov.cl/impresion_ficha_comunal.php?municipio=12201&provincia=T&region=T",
+        "bytes_http": 63152,
+        "sha256_http": "6ccf14c01dcf1e46d5a0d593d93c2f5f8ade117c70ccabefb186deab7b3f34fb",
+        "sha256_proyeccion": "6f6f1babbd4aca407aa0fd2a89709e0a97f40a2ee0843eca104c282deb5a8895",
+        "proyeccion": {
+          "cut_consultado": "12201",
+          "titulo_h1": "CABO DE HORNOS",
+          "rubros_h3": [
+            "Geografía y Censo",
+            "Población Comunal",
+            "Ingresos Municipales (M$) 2025 (Fuente BEP)",
+            "Gastos Municipales (M$) 2025 (Fuente BEP)",
+            "Educación Municipal 2025",
+            "Salud Municipal 2025",
+            "CASEN (última)",
+            "Desarrollo y Gestión Territorial 2025",
+            "RRHH Sector Municipal 2025 (Fuente Municipal)",
+            "Transferencias y Compensaciones SUBDERE 2025 (M$)",
+            "Fondo Común Municipal (M$)"
+          ],
+          "filas_seleccionadas_desde_td": {
+            "Población Comunal, Estimada por el INE": [
+              "N°",
+              "1.963",
+              "19.458.173"
+            ],
+            "Ingresos Municipales (Ingreso Total Percibido)": [
+              "M$",
+              "5.625.416",
+              "8.918.633.258"
+            ]
+          },
+          "nota_actualizacion": "Información última actualización al 04 de mayo 2026. Los Montos Monetarios están expresados en MILES DE PESOS."
+        }
+      },
+      "16101": {
+        "url": "https://datos.sinim.gov.cl/impresion_ficha_comunal.php?municipio=16101&provincia=T&region=T",
+        "bytes_http": 63536,
+        "sha256_http": "b3327570312aea86e597bd4266ff9dbf5d8d5ac7f4394c347527ca28ed7f7ba5",
+        "sha256_proyeccion": "01c99e5633959072627ccf8e854894bc6817723170b173f981ad2a48c828eca3",
+        "proyeccion": {
+          "cut_consultado": "16101",
+          "titulo_h1": "CHILLÁN",
+          "rubros_h3": [
+            "Geografía y Censo",
+            "Población Comunal",
+            "Ingresos Municipales (M$) 2025 (Fuente BEP)",
+            "Gastos Municipales (M$) 2025 (Fuente BEP)",
+            "Educación Municipal 2025",
+            "Salud Municipal 2025",
+            "CASEN (última)",
+            "Desarrollo y Gestión Territorial 2025",
+            "RRHH Sector Municipal 2025 (Fuente Municipal)",
+            "Transferencias y Compensaciones SUBDERE 2025 (M$)",
+            "Fondo Común Municipal (M$)"
+          ],
+          "filas_seleccionadas_desde_td": {
+            "Población Comunal, Estimada por el INE": [
+              "N°",
+              "205.318",
+              "19.458.173"
+            ],
+            "Ingresos Municipales (Ingreso Total Percibido)": [
+              "M$",
+              "60.609.713",
+              "8.918.633.258"
+            ]
+          },
+          "nota_actualizacion": "Información última actualización al 04 de mayo 2026. Los Montos Monetarios están expresados en MILES DE PESOS."
+        }
+      }
+    }
+  },
+  "mop_dpa": {
+    "metadatos": {
+      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer/1?f=pjson",
+      "bytes_http": 6399,
+      "sha256_http": "09e8093933fe1bd13874f606d0e0ab5127f56d8718c8816e7e122d6b7ccb6dbf",
+      "sha256_proyeccion": "a6e73bf381b289c40f34cede0115b3759d21dc539b42df6b5f7d072bb6220965",
+      "proyeccion": {
+        "id": 1,
+        "name": "Comunas",
+        "type": "Feature Layer",
+        "currentVersion": 10.21,
+        "copyrightText": "Subsecretaria de Desarrollo Regional y Administrativo - SUBDERE. 2018\nInstituto Geográfico Militar - IGM. 2018\nInstituto Nacional de Estadísticas - INE. 2018",
+        "geometryType": "esriGeometryPolygon",
+        "maxRecordCount": 1000,
+        "extent": {
+          "xmin": -109.45491615599997,
+          "ymin": -56.53776581899996,
+          "xmax": -66.41616182299998,
+          "ymax": -17.498399336999967,
+          "spatialReference": {
+            "wkid": 5360,
+            "latestWkid": 5360
+          }
+        },
+        "supportedQueryFormats": "JSON, AMF",
+        "capabilities": "Map,Query,Data",
+        "supportsAdvancedQueries": true,
+        "supportsStatistics": true,
+        "fields": {
+          "OBJECTID": "esriFieldTypeOID",
+          "Shape": "esriFieldTypeGeometry",
+          "CUT_REG": "esriFieldTypeString",
+          "CUT_PROV": "esriFieldTypeString",
+          "CUT_COM": "esriFieldTypeString",
+          "PROVINCIA": "esriFieldTypeString",
+          "COMUNA": "esriFieldTypeString",
+          "REGION": "esriFieldTypeString",
+          "Shape_Length": "esriFieldTypeDouble",
+          "Shape_Area": "esriFieldTypeDouble"
+        },
+        "declaraciones_en_description": [
+          "2018-11-29",
+          "1:50.000",
+          "345comunas",
+          "no incluye el Territorio Antártico Chileno",
+          "resolución exenta 183 de DIFROL",
+          "deben ser revisados y validados"
+        ]
+      }
+    },
+    "providencia": {
+      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer/1/query?where=CUT_COM+%3D+%2713123%27&outFields=CUT_REG%2CCUT_PROV%2CCUT_COM%2CCOMUNA%2COBJECTID&returnGeometry=true&outSR=4326&maxAllowableOffset=0.001&geometryPrecision=5&f=json",
+      "bytes_http": 1078,
+      "sha256_http": "3a17dd2bca6db257929d7fc8bfd75bb0a18b2779887e2060dc4198a22482ae72",
+      "sha256_proyeccion": "86503f5949b98ba692ae24ba50e81dfb38851514fd897011db8cf88e4aa850e6",
+      "proyeccion": {
+        "atributos": {
+          "CUT_REG": "13",
+          "CUT_PROV": "131",
+          "CUT_COM": "13123",
+          "COMUNA": "Providencia",
+          "OBJECTID": 279
+        },
+        "geometryType": "esriGeometryPolygon",
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        },
+        "puntos_por_anillo": [
+          12
+        ],
+        "anillos_cerrados": [
+          true
+        ]
+      }
+    },
+    "conteo_capa": {
+      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer/1/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+      "bytes_http": 13,
+      "sha256_http": "cd36d1486f9f7d637cc0f4b176e4cf784e6b01ed9edaf5c3f9c5062d85a91967",
+      "sha256_proyeccion": "cd36d1486f9f7d637cc0f4b176e4cf784e6b01ed9edaf5c3f9c5062d85a91967",
+      "proyeccion": {
+        "count": 345
+      }
+    },
+    "pares_australes": {
+      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer/1/query?where=CUT_COM+IN+%28%2712201%27%2C%2712202%27%29&outFields=CUT_COM%2CCOMUNA%2COBJECTID&returnGeometry=false&f=json",
+      "bytes_http": 440,
+      "sha256_http": "0e8ce4843ce8add0f31d37b49c01cb55662b0b337f586392a381f6fbf67abeff",
+      "sha256_proyeccion": "8f81ece102b824385c7230f9c29de0c24cec3eebd6a6bb4227c2e9f94eaefe46",
+      "proyeccion": {
+        "atributos": [
+          {
+            "CUT_COM": "12201",
+            "COMUNA": "Cabo de Hornos",
+            "OBJECTID": 251
+          }
+        ]
+      }
+    }
+  }
+}

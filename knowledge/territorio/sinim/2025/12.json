@@ -1,0 +1,9 @@
+{
+  "lote": "12",
+  "fecha_utc": "2026-12-05T21:16:35Z",
+  "endpoint": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1%2C608&subarea%5B%5D=517%2C22%2C170%2C381&variables%5B%5D=4211%2C4213%2C1093%2C1229%2C4059&periodos%5B%5D=26&regiones%5B%5D=130&municipios%5B%5D=T&corrmon=false",
+  "sha256_respuesta": "f10cddc6db580f531f5da4a92e15b6d3f2a1bcb31d6cd4f22ee3d03d9d398105",
+  "sha256_proyeccion": "72860092a630395018ad896ac157e9162177260f41e26cf3c729f5ef1958431b",
+  "bytes_respuesta": 9674,
+  "filas": 10
+}

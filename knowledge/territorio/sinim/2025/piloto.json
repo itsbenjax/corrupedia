@@ -1,0 +1,9 @@
+{
+  "lote": "piloto",
+  "fecha_utc": "2026-12-05T21:16:32Z",
+  "endpoint": "https://datos.sinim.gov.cl/datos_municipales/obtener_datos_municipales.php?area%5B%5D=1%2C608&subarea%5B%5D=517%2C22%2C170%2C381&variables%5B%5D=4211%2C4213%2C1093%2C1229%2C4059&periodos%5B%5D=26&regiones%5B%5D=131&municipios%5B%5D=499&corrmon=false",
+  "sha256_respuesta": "ceeb58542d0778ccd121236718cf2e575925e38d1e0550c82ef95803aca30b1f",
+  "sha256_proyeccion": "b8839945421b9aff00213596e7fd54e1a404eaed15ffad555cc84f9144b80e5c",
+  "bytes_respuesta": 6318,
+  "filas": 1
+}
