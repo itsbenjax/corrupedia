@@ -1,0 +1,177 @@
+cut_region,region,familia,entidades,sitios_verificados,enlaces_detectados,indices_verificados,fichas_verificadas,publicaciones_verificadas,documentos_reproducidos
+01,Tarapacá,sitio,7,5,0,0,0,0,0
+01,Tarapacá,transparencia,7,0,3,0,0,0,0
+01,Tarapacá,cuenta_publica,7,0,2,0,0,0,0
+01,Tarapacá,actos,7,0,1,1,0,0,0
+01,Tarapacá,obras,7,0,2,0,0,0,0
+01,Tarapacá,remuneraciones,7,0,0,0,0,0,0
+01,Tarapacá,compras,7,0,0,0,0,0,0
+01,Tarapacá,presupuesto,7,0,0,0,0,0,0
+01,Tarapacá,ejecucion,7,0,0,0,0,0,0
+01,Tarapacá,transferencias,7,0,0,0,0,0,0
+01,Tarapacá,dotacion,7,0,0,0,0,0,0
+02,Antofagasta,sitio,9,5,0,0,0,0,0
+02,Antofagasta,transparencia,9,0,4,0,0,0,0
+02,Antofagasta,cuenta_publica,9,0,4,1,0,0,0
+02,Antofagasta,actos,9,0,1,0,0,0,0
+02,Antofagasta,obras,9,0,4,0,0,0,0
+02,Antofagasta,remuneraciones,9,0,0,0,0,0,0
+02,Antofagasta,compras,9,0,0,0,0,0,0
+02,Antofagasta,presupuesto,9,0,0,0,0,0,0
+02,Antofagasta,ejecucion,9,0,0,0,0,0,0
+02,Antofagasta,transferencias,9,0,1,0,0,0,0
+02,Antofagasta,dotacion,9,0,0,0,0,0,0
+03,Atacama,sitio,9,5,0,0,0,0,0
+03,Atacama,transparencia,9,0,5,0,0,0,0
+03,Atacama,cuenta_publica,9,0,1,0,0,0,0
+03,Atacama,actos,9,0,0,0,0,0,0
+03,Atacama,obras,9,0,3,0,0,0,0
+03,Atacama,remuneraciones,9,0,0,0,0,0,0
+03,Atacama,compras,9,0,0,0,0,0,0
+03,Atacama,presupuesto,9,0,0,0,0,0,0
+03,Atacama,ejecucion,9,0,0,0,0,0,0
+03,Atacama,transferencias,9,0,0,0,0,0,0
+03,Atacama,dotacion,9,0,0,0,0,0,0
+04,Coquimbo,sitio,15,9,0,0,0,0,0
+04,Coquimbo,transparencia,15,0,6,0,0,0,0
+04,Coquimbo,cuenta_publica,15,0,2,0,0,0,0
+04,Coquimbo,actos,15,0,0,0,0,0,0
+04,Coquimbo,obras,15,0,8,0,0,0,0
+04,Coquimbo,remuneraciones,15,0,1,0,0,0,0
+04,Coquimbo,compras,15,0,1,0,0,0,0
+04,Coquimbo,presupuesto,15,0,0,0,0,0,0
+04,Coquimbo,ejecucion,15,0,0,0,0,0,0
+04,Coquimbo,transferencias,15,0,0,0,0,0,0
+04,Coquimbo,dotacion,15,0,0,0,0,0,0
+05,Valparaíso,sitio,38,18,0,0,0,0,0
+05,Valparaíso,transparencia,38,0,13,0,0,0,0
+05,Valparaíso,cuenta_publica,38,0,11,1,0,0,1
+05,Valparaíso,actos,38,0,6,0,0,0,0
+05,Valparaíso,obras,38,0,11,0,0,0,0
+05,Valparaíso,remuneraciones,38,0,0,0,0,0,0
+05,Valparaíso,compras,38,0,4,0,0,0,0
+05,Valparaíso,presupuesto,38,0,1,0,0,0,0
+05,Valparaíso,ejecucion,38,0,0,0,0,0,0
+05,Valparaíso,transferencias,38,0,0,0,0,0,0
+05,Valparaíso,dotacion,38,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,sitio,33,19,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,transparencia,33,0,17,0,0,0,0
+06,Libertador General Bernardo O'Higgins,cuenta_publica,33,0,12,0,0,0,0
+06,Libertador General Bernardo O'Higgins,actos,33,0,5,0,0,0,0
+06,Libertador General Bernardo O'Higgins,obras,33,0,12,0,0,0,0
+06,Libertador General Bernardo O'Higgins,remuneraciones,33,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,compras,33,0,4,0,0,0,0
+06,Libertador General Bernardo O'Higgins,presupuesto,33,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,ejecucion,33,0,0,0,0,0,0
+06,Libertador General Bernardo O'Higgins,transferencias,33,0,1,0,0,0,0
+06,Libertador General Bernardo O'Higgins,dotacion,33,0,0,0,0,0,0
+07,Maule,sitio,30,19,0,0,0,0,0
+07,Maule,transparencia,30,0,11,1,0,0,0
+07,Maule,cuenta_publica,30,0,7,0,0,0,0
+07,Maule,actos,30,0,10,0,0,0,0
+07,Maule,obras,30,0,13,0,0,0,0
+07,Maule,remuneraciones,30,0,1,0,0,0,0
+07,Maule,compras,30,0,4,0,0,0,0
+07,Maule,presupuesto,30,0,1,0,0,0,0
+07,Maule,ejecucion,30,0,0,0,0,0,0
+07,Maule,transferencias,30,0,0,0,0,0,0
+07,Maule,dotacion,30,0,0,0,0,0,0
+08,Biobío,sitio,33,21,0,0,0,0,0
+08,Biobío,transparencia,33,0,13,0,0,0,0
+08,Biobío,cuenta_publica,33,0,5,0,0,0,0
+08,Biobío,actos,33,0,1,0,0,0,0
+08,Biobío,obras,33,0,12,0,0,0,0
+08,Biobío,remuneraciones,33,0,0,0,0,0,0
+08,Biobío,compras,33,0,5,0,0,0,0
+08,Biobío,presupuesto,33,0,1,0,0,0,0
+08,Biobío,ejecucion,33,0,0,0,0,0,0
+08,Biobío,transferencias,33,0,3,0,0,0,0
+08,Biobío,dotacion,33,0,0,0,0,0,0
+09,La Araucanía,sitio,32,13,0,0,0,0,0
+09,La Araucanía,transparencia,32,0,9,0,0,0,0
+09,La Araucanía,cuenta_publica,32,0,4,0,0,0,0
+09,La Araucanía,actos,32,0,2,1,0,0,0
+09,La Araucanía,obras,32,0,9,0,0,0,0
+09,La Araucanía,remuneraciones,32,0,0,0,0,0,0
+09,La Araucanía,compras,32,0,4,0,0,0,0
+09,La Araucanía,presupuesto,32,0,0,0,0,0,0
+09,La Araucanía,ejecucion,32,0,0,0,0,0,0
+09,La Araucanía,transferencias,32,0,0,0,0,0,0
+09,La Araucanía,dotacion,32,0,0,0,0,0,0
+10,Los Lagos,sitio,30,17,0,0,0,0,0
+10,Los Lagos,transparencia,30,0,14,0,0,0,0
+10,Los Lagos,cuenta_publica,30,0,12,0,0,0,0
+10,Los Lagos,actos,30,0,3,0,0,0,0
+10,Los Lagos,obras,30,0,12,0,0,0,0
+10,Los Lagos,remuneraciones,30,0,0,0,0,0,0
+10,Los Lagos,compras,30,0,3,0,0,0,0
+10,Los Lagos,presupuesto,30,0,0,0,0,0,0
+10,Los Lagos,ejecucion,30,0,0,0,0,0,0
+10,Los Lagos,transferencias,30,0,0,0,0,0,0
+10,Los Lagos,dotacion,30,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,sitio,10,5,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,transparencia,10,0,4,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,cuenta_publica,10,0,2,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,actos,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,obras,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,remuneraciones,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,compras,10,0,1,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,presupuesto,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,ejecucion,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,transferencias,10,0,0,0,0,0,0
+11,Aysén del General Carlos Ibáñez del Campo,dotacion,10,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,sitio,10,4,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,transparencia,10,0,4,1,0,0,0
+12,Magallanes y de la Antártica Chilena,cuenta_publica,10,0,2,0,0,0,0
+12,Magallanes y de la Antártica Chilena,actos,10,0,0,0,0,0,1
+12,Magallanes y de la Antártica Chilena,obras,10,0,3,0,1,1,0
+12,Magallanes y de la Antártica Chilena,remuneraciones,10,0,0,1,0,0,0
+12,Magallanes y de la Antártica Chilena,compras,10,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,presupuesto,10,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,ejecucion,10,0,0,0,0,0,0
+12,Magallanes y de la Antártica Chilena,transferencias,10,0,1,0,0,0,0
+12,Magallanes y de la Antártica Chilena,dotacion,10,0,0,0,0,0,0
+13,Metropolitana de Santiago,sitio,52,30,0,0,0,0,0
+13,Metropolitana de Santiago,transparencia,52,0,22,2,0,0,0
+13,Metropolitana de Santiago,cuenta_publica,52,0,19,0,0,0,0
+13,Metropolitana de Santiago,actos,52,0,3,0,0,0,0
+13,Metropolitana de Santiago,obras,52,0,23,0,0,0,0
+13,Metropolitana de Santiago,remuneraciones,52,0,0,1,0,0,1
+13,Metropolitana de Santiago,compras,52,0,9,0,0,0,0
+13,Metropolitana de Santiago,presupuesto,52,0,4,0,0,0,0
+13,Metropolitana de Santiago,ejecucion,52,0,0,0,0,0,0
+13,Metropolitana de Santiago,transferencias,52,0,1,0,0,0,0
+13,Metropolitana de Santiago,dotacion,52,0,0,0,0,0,0
+14,Los Ríos,sitio,12,6,0,0,0,0,0
+14,Los Ríos,transparencia,12,0,5,0,0,0,0
+14,Los Ríos,cuenta_publica,12,0,2,0,0,0,0
+14,Los Ríos,actos,12,0,0,0,0,0,0
+14,Los Ríos,obras,12,0,3,0,1,0,1
+14,Los Ríos,remuneraciones,12,0,0,0,0,0,0
+14,Los Ríos,compras,12,0,1,0,0,0,0
+14,Los Ríos,presupuesto,12,0,0,0,0,0,0
+14,Los Ríos,ejecucion,12,0,0,0,0,0,0
+14,Los Ríos,transferencias,12,0,0,0,0,0,0
+14,Los Ríos,dotacion,12,0,0,0,0,0,0
+15,Arica y Parinacota,sitio,4,4,0,0,0,0,0
+15,Arica y Parinacota,transparencia,4,0,2,1,0,0,0
+15,Arica y Parinacota,cuenta_publica,4,0,2,0,0,0,0
+15,Arica y Parinacota,actos,4,0,0,1,0,0,0
+15,Arica y Parinacota,obras,4,0,0,0,0,0,0
+15,Arica y Parinacota,remuneraciones,4,0,0,0,0,0,0
+15,Arica y Parinacota,compras,4,0,0,0,0,0,0
+15,Arica y Parinacota,presupuesto,4,0,0,0,0,0,0
+15,Arica y Parinacota,ejecucion,4,0,0,0,0,0,0
+15,Arica y Parinacota,transferencias,4,0,1,0,0,0,0
+15,Arica y Parinacota,dotacion,4,0,0,0,0,0,0
+16,Ñuble,sitio,21,11,0,0,0,0,0
+16,Ñuble,transparencia,21,0,10,0,0,0,0
+16,Ñuble,cuenta_publica,21,0,3,0,0,0,0
+16,Ñuble,actos,21,0,2,0,0,0,0
+16,Ñuble,obras,21,0,6,0,0,0,0
+16,Ñuble,remuneraciones,21,0,0,0,0,0,0
+16,Ñuble,compras,21,0,3,0,0,0,0
+16,Ñuble,presupuesto,21,0,0,0,0,0,0
+16,Ñuble,ejecucion,21,0,0,0,0,0,0
+16,Ñuble,transferencias,21,0,0,0,0,0,0
+16,Ñuble,dotacion,21,0,0,0,0,0,0

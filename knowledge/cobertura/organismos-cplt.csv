@@ -1,0 +1,1305 @@
+codigo_cplt,nombre_cplt,banner_sai_en_portal,banner_ta_en_portal
+AA001,Presidencia de la República,true,true
+AB001,Subsecretaría del Interior,true,true
+AB002,Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE),true,true
+AB003,Agencia Nacional de Inteligencia (ANI),true,false
+AB004,Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED),true,true
+AB005,Servicio de Gobierno Interior,false,true
+AB006,Servicio Electoral (SERVEL),false,true
+AB007,Delegación Presidencial Regional de Arica y Parinacota,true,true
+AB008,Delegación Presidencial Regional de Antofagasta,true,true
+AB009,Delegación Presidencial Regional de Atacama,true,true
+AB010,Delegación Presidencial Regional de Aysén del General Carlos Ibáñez del Campo,true,true
+AB011,Delegación Presidencial Regional de Coquimbo,true,true
+AB012,Delegación Presidencial Regional de La Araucanía,true,true
+AB013,Delegación Presidencial Regional de Los Lagos,true,true
+AB014,Delegación Presidencial Regional de Los Ríos,true,true
+AB015,Delegación Presidencial Regional de Magallanes y la Antártica Chilena,true,true
+AB016,Delegación Presidencial Regional del Libertador General Bernardo OHiggins,true,true
+AB017,Delegación Presidencial Regional de Tarapacá,true,true
+AB018,Delegación Presidencial Regional de Valparaíso,true,true
+AB019,Delegación Presidencial Regional del Biobío,true,true
+AB020,Delegación Presidencial Regional del Maule,true,true
+AB021,Delegación Presidencial Regional Metropolitana,true,true
+AB023,Delegación Presidencial Provincial de Parinacota,true,true
+AB025,Delegación Presidencial Provincial de Tamarugal,true,true
+AB027,Delegación Presidencial Provincial de El Loa,true,true
+AB028,Delegación Presidencial Provincial de Tocopilla,true,true
+AB029,Delegación Presidencial Provincial de Chañaral,true,true
+AB031,Delegación Presidencial Provincial de Huasco,true,true
+AB033,Delegación Presidencial Provincial de Limarí,true,true
+AB034,Delegación Presidencial Provincial de Choapa,true,true
+AB035,Delegación Presidencial Provincial de Petorca,true,true
+AB037,Delegación Presidencial Provincial de San Felipe,true,true
+AB038,Delegación Presidencial Provincial de Los Andes,true,true
+AB039,Delegación Presidencial Provincial de Quillota,true,true
+AB040,Delegación Presidencial Provincial de San Antonio,true,true
+AB041,Delegación Presidencial Provincial de Isla de Pascua,true,true
+AB043,Delegación Presidencial Provincial de Colchagua,true,true
+AB044,Delegación Presidencial Provincial de Cardenal Caro,true,true
+AB045,Delegación Presidencial Provincial de Curicó,true,true
+AB047,Delegación Presidencial Provincial de Linares,true,true
+AB048,Delegación Presidencial Provincial de Cauquenes,true,true
+AB050,Delegación Presidencial Provincial del Bíobío,true,true
+AB052,Delegación Presidencial Provincial de Arauco,true,true
+AB053,Delegación Presidencial Provincial de Malleco,true,true
+AB056,Delegación Presidencial Provincial del Ranco,true,true
+AB057,Delegación Presidencial Provincial de Osorno,true,true
+AB059,Delegación Presidencial Provincial de Chiloé,true,true
+AB060,Delegación Presidencial Provincial de Palena,true,true
+AB062,Delegación Presidencial Provincial de Aysén,true,true
+AB063,Delegación Presidencial Provincial de General Carrera,true,true
+AB064,Delegación Presidencial Provincial de Capitán Prat,true,true
+AB065,Delegación Presidencial Provincial de última Esperanza,true,true
+AB067,Delegación Presidencial Provincial de Tierra del Fuego,true,true
+AB068,Delegación Presidencial Provincial de La Antártica Chilena,true,true
+AB069,Delegación Presidencial Provincial de Chacabuco,true,true
+AB070,Delegación Presidencial Provincial de Cordillera,true,true
+AB071,Delegación Presidencial Provincial de Maipo,true,true
+AB072,Delegación Presidencial Provincial de Talagante,true,true
+AB073,Delegación Presidencial Provincial de Melipilla,true,true
+AB075,Gobierno Regional de Arica y Parinacota (GORE),true,true
+AB076,Gobierno Regional de Tarapacá (GORE),true,true
+AB077,Gobierno Regional de Antofagasta (GORE),true,true
+AB078,Gobierno Regional de Atacama (GORE),true,true
+AB079,Gobierno Regional de Coquimbo GORECOQUIMBO,true,true
+AB080,Gobierno Regional de Valparaíso (GORE),true,true
+AB081,Gobierno Regional Metropolitano de Santiago (GORE Metropolitano),true,true
+AB082,Gobierno Regional de OHiggins (Gore OHiggins),true,true
+AB083,Gobierno Regional del Maule (Gore Maule),true,true
+AB084,Gobierno Regional del Bío Bío (Gore Bío Bío),true,true
+AB085,Gobierno Regional de La Araucanía (Gore Araucanía),true,true
+AB086,Gobierno Regional de Los Ríos (GORE de Los Ríos),true,true
+AB087,Gobierno Regional de Los Lagos (Gore Los Lagos),true,true
+AB088,Gobierno Regional de Aysén (GORE Aysén),true,true
+AB089,Gobierno Regional de Magallanes y de la Antártica Chilena (GORE Magallanes),true,true
+AB090,Delegación Presidencial Provincial de Marga Marga,true,true
+AB091,Subsecretaría de Prevención del Delito,true,true
+AB092,Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol (SENDA),true,true
+AB094,Delegación Presidencial Regional de Ñuble,true,true
+AB096,Delegación Presidencial Provincial de Punilla,true,true
+AB097,Delegación Presidencial Provincial de Itata,true,true
+AB098,Gobierno Regional de Ñuble (GORE),true,true
+AB099,Servicio Nacional de Migraciones,true,true
+AB100,Agencia Nacional de Ciberseguridad (ANCI),true,true
+AB101,Servicio de Auditoría Interna de Gobierno (SAIG),false,false
+AC001,Subsecretaría de Relaciones Exteriores,true,true
+AC002,Dirección General de Relaciones Económicas Internacionales (DIRECON),false,true
+AC003,Dirección Nacional de Fronteras y Límites del Estado (DIFROL),true,true
+AC004,Agencia Chilena de Cooperación Internacional para el Desarrollo (AGCID),true,true
+AC005,Instituto Antártico Chileno (INACH),true,true
+AC006,Dirección General de Promoción de Exportaciones,true,true
+AC007,Subsecretaría de Relaciones Económicas Internacionales,true,true
+AD006,Ejército de Chile,true,true
+AD007,Armada de Chile,true,true
+AD008,Fuerza Aérea de Chile (Incluye al Servicio Aerofotogramétrico),true,true
+AD009,Carabineros de Chile,false,false
+AD010,Policía de Investigaciones (PDI),true,true
+AD012,Defensa Civil de Chile,true,false
+AD013,Dirección General de Movilización Nacional (DGMN),true,true
+AD014,Dirección General del Territorio Marítimo y Marina Mercante (DIRECTEMAR),false,false
+AD015,Caja de Previsión de la Defensa Nacional (CAPREDENA),true,true
+AD016,Dirección de Previsión de Carabineros de Chile (DIPRECA),true,true
+AD018,Servicio Aerofotogramétrico FACH (SAF),false,false
+AD019,Servicio Hidrográfico y Oceanográfico de La Armada (SHOA),false,false
+AD020,Dirección General de Aeronáutica Civil (DGAC),true,true
+AD021,Subsecretaría de Defensa,true,true
+AD022,Subsecretaría para las Fuerzas Armadas (SSFFAA),true,true
+AD023,Estado Mayor Conjunto (EMCO),true,true
+AE001,Subsecretaría de Hacienda,true,true
+AE002,Dirección de Presupuestos (DIPRES),true,true
+AE003,Tesorería General de la República (TGR),true,true
+AE004,Dirección Nacional del Servicio Civil,true,true
+AE005,Unidad de Análisis Financiero (UAF),true,true
+AE006,Servicio de Impuestos Internos (SII),false,false
+AE007,Servicio Nacional de Aduanas,true,true
+AE008,Superintendencia de Bancos e Instituciones Financieras (SBIF) derogada por la CMF,false,true
+AE009,Comisión para el Mercado Financiero CMF ex SVS,true,true
+AE011,Dirección de Compras y Contratación Pública (CHILECOMPRA),true,true
+AE012,Superintendencia de Casinos de Juego (SCJ),true,true
+AE013,Administradora de los Tribunales Tributarios y Aduaneros y del Tribunal de Contratación Pública,true,true
+AE032,Comité para la Fijación de Límites a las Tasas de Intercambio (CTDI),true,true
+AE033,Defensoría del Contribuyente,true,true
+AE034,Comisión para la Fijación de Remuneraciones,false,false
+AF001,Subsecretaría General de La Presidencia (SEGPRES),true,true
+AG001,Subsecretaría General de Gobierno (SEGEGOB),true,true
+AG003,Consejo Nacional de Televisión (CNTV),true,true
+AH001,Subsecretaría de Economía (MINECON),true,true
+AH002,Subsecretaría de Pesca y Acuicultura,true,true
+AH003,Agencia de Promoción de la Inversión Extranjera,true,true
+AH004,Corporación de Fomento de la Producción (CORFO),true,true
+AH005,Fiscalía Nacional Económica (FNE),true,true
+AH007,Instituto Nacional de Estadisticas (INE),true,true
+AH008,Servicio Nacional de Turismo (SERNATUR),true,true
+AH009,Servicio Nacional del Consumidor (SERNAC),true,true
+AH010,Servicio Nacional de Pesca y Acuicultura (SERNAPESCA),true,true
+AH011,Subsecretaría de Turismo,true,true
+AH012,Servicio de Cooperación Técnica (SERCOTEC),true,true
+AH013,Superintendencia de Insolvencia y Reemprendimiento (SUPERIR),true,true
+AH014,Tribunal de Propiedad Industrial (TDPI),false,false
+AH015,Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala (INDESPA),true,true
+AH016,Instituto de fomento pesquero,false,false
+AH017,Instituto Nacional de Normalización,false,false
+AI001,Subsecretaría de Evaluación Social,true,true
+AI002,Corporación Nacional de Desarrollo Indígena (CONADI),true,true
+AI003,Servicio Nacional de la Discapacidad (SENADIS),true,true
+AI004,Fondo de Solidaridad e Inversión Social (FOSIS),true,true
+AI005,Instituto Nacional de la Juventud (INJUV),true,true
+AI006,Servicio Nacional del Adulto Mayor (SENAMA),true,true
+AI008,Subsecretaría de Servicios Sociales,true,true
+AI009,Subsecretaría de la Niñez,true,true
+AI010,Servicio Nacional de Protección Especializada a la Niñez y Adolescencia,true,true
+AJ001,Subsecretaría de Educación (MINEDUC),true,true
+AJ002,Consejo de Rectores de las Universidades Chilenas (CRUCH),true,true
+AJ003,Consejo Nacional de Educación (CNED),true,true
+AJ004,Comisión Administradora del Sistema de Créditos para Estudios Superiores (INGRESA),true,true
+AJ005,Dirección de Bibliotecas Archivos y Museos (DIBAM),false,false
+AJ007,Consejo de Calificación Cinematográfica,false,false
+AJ008,Agencia Nacional de Investigación y Desarrollo (ANID),true,true
+AJ009,Junta Nacional de Auxilio Escolar y Becas (JUNAEB),true,true
+AJ010,Junta Nacional de Jardines Infantiles (JUNJI),true,true
+AJ011,Superintendencia de Educación Dirección Nacional,true,true
+AJ012,Agencia de Calidad de la Educación,true,true
+AJ014,Subsecretaría de Educación Parvularia,true,true
+AJ016,Servicio Local de Educación Pública de Barrancas (SLEP Barrancas),true,true
+AJ017,Servicio Local de Educación Pública Puerto Cordillera,true,true
+AJ018,Dirección de Educación Pública,true,true
+AJ019,Servicio Local de Educación Pública Huasco (SLEP Huasco),true,true
+AJ020,Servicio Local de Educación Pública Costa Araucanía (SLEP Costa Araucanía),true,true
+AJ021,Superintendencia de Educación Superior,true,true
+AJ022,Servicio Local de Educación Pública Gabriela Mistral (SLEP Gabriela Mistral),true,true
+AJ023,Servicio Local de Educación Pública Chinchorro (SLEP Chinchorro),true,true
+AJ024,Servicio Local de Educación Pública Andalién Sur (SLEP Andalién Sur),true,true
+AJ025,Subsecretaría de Educación Superior,true,true
+AJ026,Servicio Local de Educación Pública Colchagua (SLEP Colchagua),true,true
+AJ027,Servicio Local de Educación Pública Atacama (SLEP Atacama),true,true
+AJ028,Servicio Local de Educación Pública Llanquihue (SLEP Llanquihue),true,true
+AJ029,Servicio Local de Educación Pública Valparaíso (SLEP Valparaíso),true,true
+AJ030,Servicio Local de Educación Pública de Magallanes (SLEP Magallanes),true,true
+AJ031,Servicio Local de Educación Pública de Aysén (SLEP Aysén),true,true
+AJ032,Servicio Local de Educación Pública de Iquique (SLEP Iquique),true,true
+AJ033,Servicio Local de educación Pública Punilla Cordillera,true,true
+AJ034,Servicio Local de Educación Pública Maule Costa,true,true
+AJ035,Servicio Local de Educación Pública Licancabur,true,true
+AJ036,Servicio Localde Educación Pública Santa Corina,true,true
+AJ037,Servicio Local de Educación Pública Santa Rosa,true,true
+AJ038,Servicio Local de Educación Pública de Andalién Costa (SLEP Andalién Costa),true,true
+AJ039,Servicio Local de Educación Pública Costa Central (SLEP Costa Central),true,true
+AJ040,Servicio Local de Educación Pública de Los Parques,true,true
+AJ041,Servicio Local de Educación Pública del Pino,true,true
+AJ042,Servicio Local de Educación Pública Elqui (SLEP Elqui),true,true
+AJ043,Servicio Local de Educación Pública los Libertadores,true,true
+AJ044,Servicio Local de Educación Pública Marga Marga (SLEP Marga Marga),true,true
+AJ045,Servicio Local de Educación Pública del Tamarugal,true,true
+AJ046,Servicio Local de Educación Pública Valdivia (SLEP Valdivia),true,true
+AJ047,Servicio Local de Educación Pública de Antofagasta (SLEP Antofagasta),true,true
+AJ048,Servicio Local de Educación Pública del Aconcagua,true,true
+AJ049,Servicio Local de Educación Pública Chiloé (SLEP Chiloé),true,true
+AJ050,Servicio Local de Educación Pública Los Álamos (SLEP Los Álamos),true,true
+AJ051,Servicio Local de Educación Pública Los Andes (SLEP Los Andes),true,true
+AJ052,Servicio Local de Educación Pública Petorca (SLEP Petorca),true,true
+AJ053,Servicio Local de Educación Pública Puelche (SLEP Puelche),true,true
+AJ054,Servicio Local de Educación Pública Santiago Centro (SLEP Santiago Centro),true,true
+AJ055,Servicio Local de Educación Pública Valle Cachapoal,true,true
+AJ056,Servicio Local de Educación Pública Valle Diguillín (SLEP Valle Diguillín),true,true
+AJ058,Servicio Local de Educación Pública Hanga Roa (SLEP Hanga Roa),true,true
+AJ059,Servicio Local de Educación Pública La Quebrada,true,true
+AJ060,Servicio Local de Educación Pública Litoral,true,true
+AJ061,Servicio Local de Educación Pública Los Cerezos,false,true
+AJ062,Servicio Local de Educación Pública Los Copihues,true,true
+AJ063,Servicio Local de Educación Pública Manquehue (SLEP Manquehue),false,false
+AJ064,Servicio Local de Educación Pública Maule Valle,false,false
+AJ065,Servicio Local de Educación Pública Reloncaví (SLEP Reloncaví),true,true
+AJ066,Servicio Local de Educación Pública Talagante (SLEP Talagante),true,true
+AJ067,Servicio Local de Educación Pública Los Viñedos (SLEP Los Viñedos)),false,true
+AJ068,Servicio Local de Educación Pública Chacabuco (SLEP Chacabuco),false,true
+AK001,Subsecretaría de Justicia,true,true
+AK002,Servicio de Registro Civil e Identificación,true,true
+AK003,Servicio Médico Legal (SML),true,true
+AK004,Servicio Nacional de Menores (SENAME),false,true
+AK005,Defensoría Penal Pública (DPP),true,true
+AK006,Gendarmería de Chile,true,true
+AK008,Corporación de Asistencia Judicial de la Región Metropolitana (CAJMETRO),true,true
+AK009,Corporación de Asistencia Judicial Región Valparaíso (CAJVAL),true,true
+AK010,Corporación de Asistencia Judicial Regiones Tarapacá y Antofagasta (CAJTA),true,true
+AK011,Corporación de Asistencia Judicial Región Bío Bío (CAJBIOBIO),true,true
+AK012,Subsecretaría de Derechos Humanos,true,true
+AK013,Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas,false,false
+AL001,Subsecretaría del Trabajo (MINTRAB),true,true
+AL002,Subsecretaría de Previsión Social (SPS),true,true
+AL003,Dirección del Trabajo (DT),true,true
+AL004,Dirección General de Crédito Prendario (DICREP),true,true
+AL005,Instituto de Previsión Social (IPS),true,true
+AL006,Instituto de Seguridad Laboral (ISL),true,true
+AL007,Servicio Nacional de Capacitación y Empleo (SENCE),true,true
+AL008,Superintendencia de Pensiones (SP),true,true
+AL009,Superintendencia de Seguridad Social (SUSESO),true,true
+AL010,Comisión del Sistema Nacional de Certificación de Competencias Laborales,true,true
+AL011,Comisión Médica central,false,false
+AL012,Comisión Médica Regional Arica y Parinacota,false,false
+AL013,Comisión Médica Regional Concepción,false,false
+AL014,Comisión Médica Regional de Antofagasta,false,false
+AL015,Comisión Médica Regional de Castro,false,false
+AL016,Comisión Médica Regional de Chillán,false,false
+AL017,Comisión Médica Regional de Copiapó,false,false
+AL018,Comisión Médica Regional de Coquimbo,false,false
+AL019,Comisión Médica Regional de Coyhaique,false,false
+AL020,Comisión Médica Regional de Iquique,false,false
+AL021,Comisión Médica Regional de los Andes,false,false
+AL022,Comisión Médica Regional de los Ángeles,false,false
+AL023,Comisión Médica Regional de Osorno,false,false
+AL024,Comisión Médica Regional de Puerto Montt,false,false
+AL025,Comisión Médica Regional de Rancagua,false,false
+AL026,Comisión Médica Regional de Talca,false,false
+AL027,Comisión Médica Regional de Temuco,false,false
+AL028,Comisión Médica Regional de Valdivia,false,false
+AL029,Comisión Médica Regional de Viña del Mar,false,false
+AL030,Comisión Médica Regional Metropolitana Centro,false,false
+AL031,Comisión Médica Regional Metropolitana Sur,false,false
+AL032,Comisión Médica Regional Punta Arenas,false,false
+AM001,Subsecretaría de Obras Públicas (MOP),true,true
+AM002,Dirección General de Obras Públicas (DGOP),true,true
+AM003,Dirección de Contabilidad y Finanzas (MOP),true,true
+AM004,Dirección de Aeropuertos (DAP),true,true
+AM005,Dirección de Arquitectura (DARQ),true,true
+AM006,Dirección General de Aguas (DGA),true,true
+AM007,Dirección de Obras Hidráulicas (DOH),true,true
+AM008,Dirección de Obras Portuarias (DOP),true,true
+AM009,Dirección de Planeamiento (DIRPLAN),true,true
+AM010,Dirección de Vialidad (VIALIDAD),true,true
+AM011,Superintendencia de Servicios Sanitarios (SISS),true,true
+AM012,Instituto Nacional de Hidráulica (INH),true,true
+AM013,Fiscalía de Obras Públicas,true,true
+AM014,Dirección General de Concesiones (DGC),true,true
+AN001,Subsecretaría de Transportes (MTT),true,true
+AN002,Subsecretaría de Telecomunicaciones (SUBTEL),true,true
+AN003,Junta de Aeronáutica Civil (JAC),true,true
+AO001,Subsecretaría de Salud Pública (MINSAL),true,true
+AO002,Subsecretaría de Redes Asistenciales,true,true
+AO003,Central de Abastecimiento del Sistema Nacional de Servicios de Salud (CENABAST),true,true
+AO004,Fondo Nacional de Salud (FONASA),true,true
+AO005,Instituto de Salud Pública (ISP),true,true
+AO006,Superintendencia de Salud (SdS),true,true
+AO007,Servicio de Salud Metropolitano Central,true,true
+AO008,Servicio de Salud Metropolitano Norte,true,true
+AO009,Servicio de Salud Metropolitano Occidente,true,true
+AO010,Servicio de Salud Metropolitano Oriente,true,true
+AO011,Servicio de Salud Metropolitano Sur,true,true
+AO012,Servicio de Salud Metropolitano Sur Oriente,true,true
+AO013,Hospital Padre Hurtado,true,true
+AO014,Centro de Referencia de Salud de Peñalolén Cordillera Oriente (CRSORIENTE),true,true
+AO015,Centro de Referencia de Salud de Maipú (CRSM),true,true
+AO016,Servicio de Salud Arica y Parinacota,true,true
+AO017,Servicio de Salud Tarapacá,true,true
+AO018,Servicio de Salud Antofagasta,true,true
+AO019,Servicio de Salud Atacama,true,true
+AO020,Servicio de Salud Coquimbo,true,true
+AO021,Servicio de Salud Aconcagua,true,true
+AO022,Servicio de Salud Valparaíso San Antonio,true,true
+AO023,Servicio de Salud Viña del Mar Quillota,true,true
+AO024,Servicio de Salud OHiggins,true,true
+AO025,Servicio de Salud Maule,true,true
+AO026,Servicio de Salud Ñuble,true,true
+AO027,Servicio de Salud Concepción,true,true
+AO028,Servicio de Salud Talcahuano,true,true
+AO029,Servicio de Salud Bíobío,true,true
+AO030,Servicio de Salud Arauco,true,true
+AO031,SERVICIO DE SALUD ARAUCANIA NORTE,true,true
+AO032,Servicio de Salud Araucanía Sur,true,true
+AO033,Servicio de Salud Valdivia,true,true
+AO034,Servicio de Salud Osorno,true,true
+AO035,Servicio de Salud de Chiloé,true,true
+AO036,Servicio de Salud Aysén,true,true
+AO037,Servicio de Salud del Reloncaví,true,true
+AO038,Servicio de Salud Magallanes,true,true
+AO039,SEREMI de Salud de Arica y Parinacota,true,true
+AO040,SEREMI de Salud de Tarapacá,true,true
+AO041,SEREMI de Salud de Antofagasta,true,true
+AO042,SEREMI de Salud de Atacama,true,true
+AO043,SEREMI de Salud de Coquimbo,true,true
+AO044,SEREMI de Salud de Valparaíso,true,true
+AO045,SEREMI de Salud Metropolitano de Santiago,true,true
+AO046,SEREMI de Salud de OHiggins,true,true
+AO047,SEREMI de Salud del Maule,true,true
+AO048,SEREMI de Salud del Bío Bío,true,true
+AO049,SEREMI de Salud de La Araucanía,true,true
+AO050,SEREMI de Salud de Los Ríos,true,true
+AO051,SEREMI de Salud región de Los Lagos,true,true
+AO052,SEREMI de Salud de Aysén,true,true
+AO053,SEREMI de Salud de Magallanes y Antártica Chilena,true,true
+AO054,Hospital de San Camilo,true,true
+AO055,Hospital Leonardo Guzmán de Antofagasta,true,true
+AO056,Hospital de Victoria,true,true
+AO057,Hospital Dr. Mauricio Heyermann Torres de Angol,true,true
+AO058,Hospital Juan Noé de Arica,true,true
+AO059,Hospital Regional Coyhaique,true,true
+AO060,Hospital Víctor Ríos Ruiz de Los Angeles,true,true
+AO061,Hospital Dr. Augusto Riffart de Castro,true,true
+AO062,Hospital San José de Coronel,true,true
+AO063,Hospital de Lota,true,true
+AO064,Hospital Guillermo Grant Benavente de Concepción,true,true
+AO065,Hospital de Ovalle,true,true
+AO066,Hospital La Serena,true,true
+AO067,Hospital San Pablo de Coquimbo,true,true
+AO068,Hospital Ernesto Torres de Iquique,true,true
+AO069,Hospital de Urgencia Asistencia Pública (HUAP),true,true
+AO070,Hospital San Borja Arriarán,true,true
+AO071,Hospital San José,true,true
+AO072,Hospital Roberto del Río,true,true
+AO073,Hospital Félix Bulnes,true,true
+AO074,Hospital de Melipilla,true,true
+AO075,Hospital San Juan de Dios,true,true
+AO076,Instituto Nacional de Rehabilitación Pedro Aguirre Cerda,true,true
+AO077,Instituto de Neurocirugía,true,true
+AO078,Instituto Nacional de Geriatría (INGER),true,true
+AO079,Hospital del Salvador,true,true
+AO080,Hospital Barros Luco,true,true
+AO081,Hospital Sótero del Río,true,true
+AO082,Hospital Clínico Magallanes Dr Lautaro Navarro Aravia,true,true
+AO083,Hospital de Curicó,true,true
+AO084,Hospital de Linares,true,true
+AO085,Hospital Regional de Talca,true,true
+AO086,Hospital de San Carlos,true,true
+AO087,Hospital San Juan de Dios de San Fernando,true,true
+AO088,Hospital Franco Ravera Zunino,true,true
+AO089,Hospital de Osorno,true,true
+AO090,Hospital de Puerto Montt,true,true
+AO091,Hospital de Tomé,true,true
+AO092,Hospital de las Higueras,true,true
+AO093,Hospital Base de Valdivia,true,true
+AO094,Hospital Claudio Vicuña de San Antonio,true,true
+AO095,Hospital Carlos Van Buren,true,true
+AO096,Hospital Eduardo Pereira de Valparaíso,true,true
+AO097,Hospital de Quilpué,true,true
+AO098,Hospital Gustavo Fricke,true,true
+AO099,Hospital San Martín de Quillota,true,true
+AO100,Instituto Psiquiátrico,true,true
+AO101,Hospital San Juan de Dios de Los Andes,true,true
+AO102,Hospital Dr. Exequiel González Cortes,true,true
+AO103,Hospital El Pino,true,true
+AO104,Hospital Herminda Martin,true,true
+AO105,Instituto Nacional del Tórax,true,true
+AO106,Hospital Luis Tisné,true,true
+AO107,Instituto Traumatológico,true,true
+AO108,Instituto Nacional del Cáncer,true,true
+AO109,Hospital Luis Calvo Mackenna,true,true
+AO110,Hospital Dr. Hernán Henríquez Aravena de Temuco,true,true
+AO111,Hospital El Carmen Dr. Luis Valentín Ferrada,true,true
+AO112,Hospital Clínico Dra. Eloísa Díaz I. La Florida,true,true
+AO113,Hospital Regional Copiapó San José del Carmen,true,true
+AO114,Hospital Dr. Carlos Cisternas De Calama,true,true
+AO115,Complejo Hospitalario San José de Maipo (CHSJM),false,false
+AO117,SEREMI de Salud del Ñuble,true,true
+AO118,Consejo Consultivo sobre Seguros Previsionales de Salud,false,false
+AO119,Centro de Referencia de Salud Hospital Provincia Cordillera (hpcordillera),true,true
+AO120,Hospital de Puerto Aysén (HPA),false,false
+AO121,Hospital Adriana Cousiño de Quintero,false,false
+AO122,Hospital de Santa Cruz,false,false
+AO123,Hospital Provincial del Huasco Monseñor Fernando Ariztía,false,false
+AO124,Hospital Psiquiátrico Dr. Philippe Pinel de Putaendo,false,false
+AO125,Hospital Ricardo Valenzuela Sáez de Rengo,false,false
+AP001,Subsecretaría de Vivienda y Urbanismo (MINVU),true,true
+AP002,SERVIU Región de Tarapacá,true,true
+AP003,SERVIU Región de Antofagasta,true,true
+AP004,SERVIU Región de Atacama,true,true
+AP005,SERVIU Región de Coquimbo,true,true
+AP006,SERVIU Región de Valparaíso,true,true
+AP007,SERVIU Metropolitano,true,true
+AP008,SERVIU Región del Libertador Bernardo OHiggins,true,true
+AP009,SERVIU Región del Maule,true,true
+AP010,SERVIU Región del Bío Bío,true,true
+AP011,SERVIU Región de la Araucanía,true,true
+AP012,SERVIU Región de Los Lagos,true,true
+AP013,SERVIU Región de Aysén del General Carlos Ibáñez del Campo,true,true
+AP014,SERVIU Región de Magallanes y la Antártica Chilena,true,true
+AP015,SERVIU Región de Los Ríos,true,true
+AP016,SERVIU Región de Arica y Parinacota,true,true
+AP017,Parque Metropolitano de Santiago (PARQUEMET),true,true
+AP018,SERVIU Región del Ñuble,true,true
+AP019,SEREMI de Vivienda y Urbanismo Región de Arica y Parinacota,true,true
+AP020,SEREMI de Vivienda y Urbanismo Región de Tarapacá,true,true
+AP021,SEREMI de Vivienda y Urbanismo Región de Antofagasta,true,true
+AP022,SEREMI de Vivienda y Urbanismo Región de Atacama,true,true
+AP023,SEREMI de Vivienda y Urbanismo Región de Coquimbo,true,true
+AP024,SEREMI de Vivienda y Urbanismo Región de Valparaíso,true,true
+AP025,SEREMI de Vivienda y Urbanismo Región Metropolitana,true,true
+AP026,SEREMI de Vivienda y Urbanismo Región del Libertador Bernardo OHiggins,true,true
+AP027,SEREMI de Vivienda y Urbanismo Región de Maule,true,true
+AP028,SEREMI de Vivienda y Urbanismo Región de Ñuble,true,true
+AP029,SEREMI de Vivienda y Urbanismo Región de Bíobio,true,true
+AP030,SEREMI de Vivienda y Urbanismo Región de La Araucanía,true,true
+AP031,SEREMI de Vivienda y Urbanismo Región de Los Ríos,true,true
+AP032,SEREMI de Vivienda y Urbanismo Región de Los Lagos,true,true
+AP033,SEREMI de Vivienda y Urbanismo Región de Aysén,true,true
+AP034,SEREMI de Vivienda y Urbanismo Región de Magallanes y Antártica Chilena,true,true
+AQ001,Subsecretaría de Bienes Nacionales,true,true
+AR001,Subsecretaría de Agricultura,true,true
+AR002,Comisión Nacional de Riego (CNR),true,true
+AR003,Corporación Nacional Forestal (CONAF),true,true
+AR004,Instituto de Desarrollo Agropecuario (INDAP),true,true
+AR005,Oficinas de Estudios y Políticas Agrarias (ODEPA),true,true
+AR006,Servicio Agrícola y Ganadero (SAG),true,true
+AR007,Fundación para la Innovación Agraria (FIA),false,true
+AR008,Instituto de Investigaciones Agropecuarias (INIA),true,true
+AR009,Fundación de Comunicación Capacitación y Cultura del Agro (FUCOA),false,false
+AR010,Centro de Información de Recursos Naturales (CIREN),false,true
+AR011,Instituto Forestal (INFOR),true,true
+AS001,Subsecretaría de Minería,true,true
+AS002,Comisión Chilena del Cobre (COCHILCO),true,true
+AS004,Servicio Nacional de Geología y Minería (SERNAGEOMIN),true,true
+AT001,Servicio Nacional de la Mujer y la Equidad de Género (SERNAMEG),true,true
+AU001,Comisión Nacional de Energía (CNE),true,true
+AU002,Subsecretaría de Energía,true,true
+AU003,Comisión Chilena de Energía Nuclear (CCHEN),true,true
+AU004,Superintendencia de Electricidad y Combustibles (SEC),true,true
+AU005,Coordinador independiente del sistema eléctrico nacional,false,false
+AV001,Ex Consejo Nacional de la Cultura y las Artes (CNCA),false,true
+AW002,Subsecretaría del Medio Ambiente (MMA),true,true
+AW003,Superintendencia del Medio Ambiente (SMA),true,true
+AW004,Servicio de Evaluación Ambiental (SEA),true,true
+AW005,Servicio de Biodiversidad y Áreas Protegidas,true,true
+AX001,Consejo de Defensa del Estado (CDE),true,true
+AY001,Instituto Nacional de Propiedad Industrial (INAPI),true,true
+AZ001,Comisión Nacional de Acreditación (CNA),true,true
+BA001,Subsecretaría del Deporte,true,true
+BA002,Instituto Nacional del Deporte (IND),true,true
+BB001,Subsecretaría de la Mujer y la Equidad de Género,true,true
+BC001,Subsecretaría de las Culturas y las Artes,true,true
+BC002,Subsecretaría del Patrimonio Cultural,true,true
+BC003,Servicio Nacional del Patrimonio Cultural,true,true
+BD001,Subsecretaría de Ciencia Tecnología Conocimiento e Innovación,true,true
+BE001,Subsecretaría de Seguridad Pública,true,true
+CF001,CFT de la Región de la Araucanía,true,true
+CF002,Centro de Formación Técnica de la Región del Maule,true,true
+CF003,CFT de la Región del Tarapacá,true,true
+CF004,CFT de la Región de Los Ríos,true,true
+CF005,CFT de la Región de los Lagos,true,true
+CF006,Centro de Formación Técnica Estatal Región de Coquimbo,false,true
+CF007,CFT de la Región de Valparaíso,true,true
+CF008,CFT de la Región Metropolitana (CFTRM),true,true
+CF009,CFT de la Región de Antofagasta,true,true
+CF010,CFT Magallanes,true,true
+CF011,CFT de la Región de Atacama,true,true
+CF012,CFT de la Región de Arica y Parinacota,true,true
+CF013,CFT Estatal de la Región de Aysén,false,true
+CF014,CFT Estatal de la Región del Biobío,true,true
+CF015,CFT de la Región de OHiggins,true,true
+CM001,Corporación Municipal de Desarrollo Social de Ñuñoa,true,true
+CM002,Corporación Municipal de Desarrollo Social de Antofagasta (CMDS),true,true
+CM003,Corporación Municipal Isla de Maipo,true,true
+CM004,Corporación Municipal de Queilen,true,true
+CM005,Corporación Municipal de Peñalolén (CORMUP),true,true
+CM006,Corporación Municipal de Puqueldón,true,true
+CM007,Corporación Municipal de Servicios y Desarrollo de Maipú (CODEDUC),true,false
+CM008,Corporación Municipal de Rancagua (CORMUN),true,true
+CM009,Corporación Municipal para el Desarrollo Social de Villa Alemana,true,true
+CM010,Corporación Municipal de San Fernando (CORMUSAF),true,true
+CM011,Corporación Municipal de Castro,true,true
+CM012,Corporación Municipal de Educación y Servicios Ramón Freire Dalcahue,true,true
+CM013,Corporación Municipal de Quellón,true,true
+CM014,Corporación Municipal de Pirque,true,true
+CM015,Corporación Municipal de Valparaíso,true,true
+CM016,Corporación Municipal de Desarrollo Social de Tiltil,true,true
+CM017,Corporación Municipal de La Reina,true,true
+CM018,Corporación Municipal de Desarrollo Social de Calama (COMDES),true,true
+CM019,Corporación Municipal de Quilpué,true,true
+CM020,Corporación de Educación Salud y Atención de Menores Chonchi Chiloé,true,true
+CM021,Corporación de Educación y Salud de Las Condes,true,true
+CM022,Corporación de Desarrollo Social de Cerro Navia (CORMUCENA),false,true
+CM023,Corporación Municipal del Desarrollo Social de Lampa,false,false
+CM024,Corporación Municipal de Ancud,true,true
+CM025,Corporación de Desarrollo Social de Buin,true,true
+CM026,Corporación Municipal de Colina,true,true
+CM027,Corporación Municipal de La Florida,true,false
+CM028,Corporación Municipal de Maria Pinto,true,true
+CM029,Corporación Municipal de Quinta Normal,true,true
+CM030,Corporación Municipal de Desarrollo Social de San Joaquín,true,true
+CM031,Corporación Municipal de Providencia,true,true
+CM032,Corporación Municipal de Pudahuel,true,true
+CM033,Corporación Municipal de Salud de San Bernardo,true,true
+CM034,Corporación Municipal de Pozo Almonte,true,true
+CM035,Corporación Municipal de Calera De Tango,true,true
+CM036,Corporación Municipal de Conchalí (CORESAM),true,false
+CM037,Corporación Municipal de Curaco De Velez,true,true
+CM038,Corporación Municipal de Desarrollo Social de Iquique (CORMUDESI),true,true
+CM039,Corporación Municipal de La Serena,false,false
+CM040,Corporación Municipal de Lo Prado,true,true
+CM041,Corporación Municipal de Macul,true,true
+CM042,Corporación Municipal de Melipilla,true,true
+CM043,Corporación Municipal de Salud de Panguipulli,true,true
+CM044,Corporación Municipal de Puente Alto,true,true
+CM045,Corporación de Educación Salud y Menores de Puerto Natales,false,true
+CM046,Corporación Municipal de Punta Arenas para la Educación Salud y Atención al Menor (CORMUPA),true,true
+CM047,Corporación Municipal de Quinchao,true,true
+CM048,Corporación Municipal de Renca,true,true
+CM049,Corporación Municipal de San Jose De Maipo,false,false
+CM050,Corporación Municipal de San Miguel,true,false
+CM051,Corporación Municipal de San Vicente,true,true
+CM052,Corporación Municipal de Talagante,true,true
+CM053,Corporación Municipal Viña del Mar para el Desarrollo Social,true,true
+CM054,Corporación Municipal de Fomento y Desarrollo Comunal de Sierra Gorda,false,true
+CM055,Corporación Municipal Cultural y Patrimonial de San Bernardo,true,true
+CM056,Corporación Municipal de deportes y recreación de Calama (CORMUDEP),false,false
+CM058,Corporación de la Cultura y las Artes de la Ilustre Municipalidad de Rancagua,true,true
+CM059,Corporación Municipal de Deportes de Rancagua,true,true
+CM060,Corporación de Desarrollo e Innovación de Rancagua,true,true
+CM061,Corporación Municipal de Desarrollo Económico Cultura y Deporte de Renca,true,true
+CM062,Corporación Municipal de Deportes de Iquique (CORMUDEPI),true,true
+CM063,Corporación Municipal de Deportes de Ñuñoa,true,true
+CM064,Corporación Cultural Agustín Ross Municipalidad de Pichilemu,false,false
+CM065,Corporación Cultural Aldea del Encuentro La Reina,true,true
+CM066,Corporación Cultural Balmaceda Arte Joven,false,false
+CM067,Corporación Cultural de Antofagasta,true,true
+CM068,Corporación Cultural de Canela,false,false
+CM069,Corporación Cultural de Estación Central,true,true
+CM070,Corporación Cultural de la Comuna de La Granja,true,true
+CM071,Corporación Cultural de La Ilustre Municipalidad de Romeral,true,true
+CM072,Corporación Cultural de La Ilustre Municipalidad de Valdivia,true,true
+CM073,Corporación Cultural de La Reina,true,true
+CM074,Corporación Cultural de Lampa,true,true
+CM075,Corporación Cultural de Las Condes,true,true
+CM076,Corporación Cultural de Lo Barnechea,false,true
+CM077,Corporación Cultural Municipalidad de Maule,true,true
+CM078,Corporación Cultural de Mejillones,false,false
+CM079,Corporación Cultural de Mostazal,true,true
+CM080,Corporación Cultural Municipal de Nacimiento,true,true
+CM081,Corporación Cultural de Ñuñoa,true,true
+CM082,Corporación Cultural de Osorno,true,true
+CM083,Corporación Cultural de Peñalolén,true,true
+CM084,Corporación Cultural de Puerto Montt,false,false
+CM085,Corporación Cultural de Punta Arenas,false,false
+CM086,Corporación Municipal de Cultura y Deportes de Recoleta,false,true
+CM087,Corporación Cultural de San Pedro de La Paz,true,true
+CM088,Corporación Cultural de Santiago,true,true
+CM089,Corporación Municipal del Arte y la Cultura de Talagante,true,true
+CM090,Corporación Cultural de Teno,true,true
+CM091,Corporación Cultural Municipal de Vicuña,true,true
+CM092,Corporación Cultural de Vitacura,true,true
+CM093,Corporación Cultural Estación Mapocho,false,false
+CM094,Corporación Cultural Isla de Maipo,true,true
+CM095,Corporación Cultural Municipal de Arauco,false,false
+CM096,Corporación Cultural Municipal de La Comuna de Chillán,true,true
+CM097,Corporación Cultural Municipal de La Comuna de Codegua,false,false
+CM098,Corporación Cultural Municipal de La Comuna de Villarrica,true,true
+CM099,Corporación Cultural Municipal de Los Ángeles,true,true
+CM100,Corporación Cultural Municipal de Ovalle,true,true
+CM101,Corporación Cultural Municipal de Padre Las Casas,true,true
+CM102,Corporación Cultural Municipal de Paillaco,false,true
+CM103,Corporación Cultural Municipal de Puente Alto,true,true
+CM104,Corporación Cultural Municipal de San Javier de Loncomilla,true,true
+CM105,Corporación Cultural Municipal Gonzalo Rojas Pizarro de Chillán,true,true
+CM106,Corporación Cultural Municipalidad de Coyhaique,false,true
+CM107,Corporación Cultural Orquesta Sinfónica de Viña del Mar,false,false
+CM108,Corporación Cultural y de Extensión de La Ilustre Municipalidad de Constitución,true,true
+CM109,Corporación Cultural y de Turismo Municipal Pelarco,true,true
+CM110,Corporación Cultural Social y Deportiva Municipal de Quilicura,true,true
+CM111,Corporación de Cultura de Pichidegua,false,true
+CM112,Corporación Municipal de Cultura de Talca,true,true
+CM113,Corporación de Cultura La Florida,true,true
+CM114,Corporación de Artes y Cultura de Colina,true,true
+CM115,Corporación de Cultura y Patrimonio de Independencia,true,true
+CM116,Corporación de Cultura y Turismo de Calama,true,true
+CM117,Corporación de Cultura y Turismo de Calbuco,false,false
+CM118,Corporación de Cultura Identidad y Patrimonio de Tortel,false,false
+CM119,Corporación de Deporte de Estación Central Cormudep,true,true
+CM120,Corporación de Deporte de Los Andes,true,true
+CM121,Corporación de Deporte y Recreación de La Comuna de Codegua,false,false
+CM122,Corporación Municipal de Deportes de Colina,true,true
+CM123,Corporación de Deportes Comuna de Ovalle,false,false
+CM124,Corporación de Deportes Constitución,true,true
+CM125,Corporación de Deportes de la Municipalidad de Independencia,true,true
+CM126,Corporación de Deportes de La Ilustre Municipalidad de Teno,true,true
+CM127,Corporación de Deportes de Parral,true,true
+CM128,Corporación Municipal de Deportes de Talca,true,true
+CM129,Corporación de Deportes La Florida,true,true
+CM130,Corporación de Deportes Municipal de Nueva Imperial,false,false
+CM131,Corporación de Deportes Rauco,false,true
+CM132,Corporación Municipal de Deportes y Recreación de Mejillones,true,true
+CM133,Corporación de Deportes y Recreación de Peñalolén,true,true
+CM134,Corporación de Deportes y Recreación La Reina,true,true
+CM135,Corporación de Desarrollo de Talca,true,true
+CM137,Corporación de Desarrollo Económico y Productivo de Panquehue,false,false
+CM138,Corporación Municipal de Fomento al Desarrollo Económico y Productivo de Curicó,true,true
+CM139,Corporación Municipal de Administración Sitio Patrimonio Mundial Área Histórica de la Cuidad Puerto de Valparaíso,true,true
+CM140,Corporación de Gestión Cultural Centro de Extensión Instituto Nacional José Miguel Carrera,false,false
+CM141,Corporación de Innovación y Desarrollo Económico y Social Innova Recoleta,false,true
+CM143,Corporación Municipal de Turismo de Paihuano,true,true
+CM144,Corporación de Deportes y Recreación de La Municipalidad de Aysén,true,true
+CM145,Corporación del Deporte de Lampa,true,true
+CM146,Corporación del Deporte de Pichidegua,false,true
+CM147,Corporación Deportiva Municipal de San Pedro de La Paz,false,true
+CM148,Corporación Educacional de Isla de Pascua,false,false
+CM149,Corporación Espacio Para El Arte Artequín,false,false
+CM150,Corporación Municipal para el Desarrollo de Chañaral,false,true
+CM151,Corporación Municipal Chinchorro de La Cultura y Artes de Camarones,false,false
+CM152,Corporación Municipal Costa Chinchorro de Arica,true,true
+CM153,Corporación Municipal Cultural de Santa Juana,false,false
+CM154,Corporación Municipal Cultural Museo de Bellas Artes Valparaíso,true,true
+CM155,Corporación Cultural de la Municipalidad de Curicó,true,true
+CM156,Corporación Municipal de desarrollo Comunal y Productivo de Licantén,true,true
+CM157,Corporación Regional de Desarrollo Territorial y Turismo RM,false,false
+CM158,Corporación Cultural Ilustre Municipalidad de Rauco,false,true
+CM159,Corporación Regional de Desarrollo Productivo de la Región de los Ríos,false,false
+CM160,Corporación de Inclusión Social de Cerro Navia,true,true
+CM163,Corporación Municipal de Concepción,false,false
+CM165,Corporación Municipal de Cultura de Paine,true,true
+CM166,Corporación Municipal de Cultura de San Carlos,false,false
+CM167,Corporación Municipal de Cultura de San Joaquín,true,true
+CM168,Corporación Municipal de Cultura La Pintana,true,true
+CM169,Corporación Municipal de Cultura y Artes de Molina,true,true
+CM170,Corporación Municipal de Cultura y Deporte de Copiapó,false,false
+CM171,Corporación Municipal de Cultura y Turismo de La Comuna de Quintero,true,true
+CM172,Corporación Municipal de Cultura Turismo y Geopaleontología,false,false
+CM173,Corporación Municipal de Cultura Turismo y Patrimonio de La Comuna de Natales,true,true
+CM175,Corporación Municipal del Deporte de Vitacura,true,true
+CM176,Corporación Municipal de Deporte de Padre Hurtado,false,true
+CM177,Corporación Municipal de Deporte de Romeral,true,true
+CM179,Corporación Municipal Deportiva Cultural y de Fomento Productivo Alto Hospicio,true,true
+CM180,Corporación Municipal de Deporte y Recreación de Recoleta,false,true
+CM181,Corporación Municipal de Deportes de Caldera,true,true
+CM182,Corporación Municipal de Deportes de Diego de Almagro,false,false
+CM184,Corporación Municipal de Deportes de La Comuna de Arauco,true,true
+CM185,Corporación Municipal de Deportes de Lo Prado,true,true
+CM186,Corporación Municipal de Deportes de Natales,false,true
+CM187,Corporación Municipal de Deportes de Padre Las Casas,false,true
+CM189,Corporación Municipal de Deportes de Puente Alto,true,true
+CM190,Corporación Municipal de Deportes de Salamanca,false,false
+CM191,Corporación Municipal de Cultura San Clemente,true,true
+CM192,Corporación Municipal de Deportes de Talagante,false,false
+CM193,Corporación Municipal de Deportes de Temuco,true,false
+CM194,Corporación Municipal de Deportes La Pintana,true,true
+CM195,Corporación Cultural Municipal de Loncoche,false,false
+CM196,Corporación Municipal de Deportes y Desarrollo Social de Quintero,true,true
+CM197,Corporación Municipal de Deportes y Recreación de Antofagasta,true,true
+CM198,Corporación Municipal de Deportes y Recreación de Coyhaique,true,true
+CM199,Corporación Municipal de Deportes y Recreación de Curanilahue,false,true
+CM200,Corporación de Deportes y Recreación Rapa Nui,false,true
+CM201,Corporación Municipal de Deportes y Recreación de Machalí,false,false
+CM202,Corporación Municipal de Deportes y Recreación de Molina,true,true
+CM203,Corporación Municipal de Deportes y Recreación de San Pedro de Atacama,false,false
+CM204,Corporación Municipal de Deportes y Recreación de Talcahuano,true,true
+CM205,Corporación Municipal de Deportes y Recreación Tomé,false,true
+CM207,Corporación de Desarrollo Social de la Municipalidad de Independencia,true,true
+CM208,Corporación Municipal de Desarrollo Cultural de Guaitecas,false,false
+CM209,Corporación Municipal de Desarrollo Económico y Social de Pucón,false,false
+CM210,Corporación Municipal de innovación y desarrollo económico y social de SAN JOAQUÍN,true,true
+CM211,Corporación Municipal de Desarrollo Productivo y Turismo de Molina,true,true
+CM214,Corporación Municipal de Desarrollo Social de Los Muermos,true,true
+CM217,Corporación Municipal de Fomento Al Desarrollo Comunal y Productivo de La Florida (Cofodep),true,true
+CM218,Corporación Municipal de Fomento Al Desarrollo Comunal Cultural y Productivo de Tierra Amarilla (Cordeta),false,false
+CM219,Corporación Municipal de Fomento Al Desarrollo Económico y Productivo de Estación Central,true,true
+CM220,Corporación Municipal de Fomento al Desarrollo Comunal y Productivo de Parral,true,true
+CM223,Corporación Municipal de La Cultura y Las Artes de Illapel,false,false
+CM224,Corporación Municipal de La Cultura y Las Artes de San Antonio,false,true
+CM230,Corporación de Deportes y Recreación de San Javier Loncomilla,true,true
+CM233,Corporación Municipal de Deportes y Recreación de Panguipulli,true,true
+CM234,Corporación Municipal de Desarrollo Económico de Peñalolén (YUNUS),true,true
+CM235,Corporación Municipal de cultura de Isla de Pascua,true,true
+CM247,Corporación Municipal de Deporte Quinta Normal,false,true
+CM250,Corporación de Deportes de la Ilustre Municipalidad de Curicó,true,true
+CM253,Corporación Municipal de Deportes de San Joaquín,true,true
+CM258,Corporación Municipal de Cultura de TilTil,true,true
+CM259,Corporación Municipal de Deportes y Recreación de Tocopilla,true,true
+CM261,Corporación Municipal de Turismo de Vicuña,true,true
+CM262,Corporación Cultural de Calera de Tango,false,false
+CM266,Corporación Municipal del Deporte de Valparaíso,false,false
+CM267,Corporación Municipal del Deporte y Recreación de Illapel,false,false
+CM268,Corporación Municipal Para El Desarrollo Cultural de Temuco,true,true
+CM269,Corporación Municipal Pueblito de Las Vizcachas,true,true
+CM270,Corporación Para El Desarrollo de La Provincia de Osorno (Corposorno),true,true
+CM271,Corporación Para El Desarrollo Productivo del Turismo de Alto del Carmen,false,true
+CM272,Corporación Para El Desarrollo Turístico de La Zona del Lago Colbún,false,false
+CM273,Corporación Para El Desarrollo Turístico Provincial de San Antonio,false,false
+CM274,Corporación Parque y Centro Cultural Botánico Chagual,false,false
+CM275,Corporación Red de Oportunidades Para El Desarrollo Solidario de San Pedro de La Paz,false,false
+CM276,Corporación Santiago Innova,false,false
+CM278,Corporación Social y Cultural de Concepción (SEMCO),true,true
+CM279,Corporación Un Espacio Para El Arte y El Mar Artequin Viña del Mar,false,false
+CM280,Corporación Valdivia Ciudad Universitaria y del Conocimiento,false,false
+CM281,CLUB DE LA REINA SOCIAL DEPORTIVO Y RECREACIONAL,true,true
+CM282,Corporación Municipal de Desarrollo de Coronel,false,false
+CM283,Corporación de Deportes de San Clemente,true,true
+CM284,Corporación de Fomento de Desarrollo comunal y Productivo de la Granja,false,true
+CM285,Corporación cultural de Ancud,true,true
+CM286,Corporación cultural de Talcahuano,false,false
+CM287,Corporación cultural Municipal de Lautaro,false,false
+CM288,Corporación de Deportes de Maule,true,true
+CM289,Corporación de desarrollo de Huechuraba,false,false
+CM291,Corporación de Deporte y Recreación de Zapallar,true,true
+CM292,Corporación Municipal del deporte de Guaitecas,false,false
+CM293,Corporación Municipal de turísmo cultura y geopaleontología de Caldera,false,true
+CM294,Corporación Municipal de Deportes y Recreación de San Miguel,false,true
+CM295,Corporación de Deportes de Peñaflor,true,true
+CM296,Corporación Cultural San Francisco de El Monte,true,true
+CM297,Corporación Municipal de Huechuraba,true,true
+CM298,Lo Barnechea Servicios,false,false
+CM299,Corporación Municipal de Cultura Deporte y Fomento de Desarrollo Comunal y Productivo de Conchalí,true,true
+CM300,Corporación Municipal de Deportes de la Comuna de Vicuña,false,false
+CO001,Instituto Nacional de Derechos Humanos (INDH),true,true
+CO002,Panel de experto Ley General de Servicio Eléctricos Ley N 19.940,false,false
+CO005,Defensoría de los Derechos de la Niñez,true,true
+CO006,Consejo Fiscal Autónomo,true,true
+CO007,Servicio Nacional de Reinserción Social Juvenil,true,true
+CO008,Administrador del Fondo Autónomo de Protección Previsional (FAPP),true,true
+CT001,Consejo para la Transparencia (CPLT),true,true
+CU001,Consorcio de Universidades del Estado de Chile (CUECh),false,false
+EP001,Astilleros y Maestranzas de la Armada (ASMAR),false,false
+EP002,Banco del Estado de Chile (BANCO ESTADO),false,false
+EP003,Corporación Nacional del Cobre de Chile (CODELCO),false,false
+EP004,Empresa Concesionaria de Servicios Sanitarios (ECONSSA),false,false
+EP005,Empresa de Abastecimiento de Zonas Aisladas (EMAZA),false,false
+EP006,Empresa de Correos de Chile (CORREOS),false,false
+EP007,Empresa de Ferrocarriles del Estado (EFE),false,false
+EP008,Empresa Nacional de Aeronáutica de Chile,false,false
+EP009,Empresa Nacional de Minería (ENAMI),false,false
+EP010,Empresa Nacional del Carbón S.A. (ENACAR),false,false
+EP011,Empresa Nacional del Petróleo (ENAP),false,false
+EP012,Empresa Portuaria Antofagasta,false,false
+EP013,Empresa Portuaria Arica,false,false
+EP014,Empresa Portuaria Austral,false,false
+EP015,Empresa Portuaria Chacabuco,false,false
+EP016,Empresa Portuaria Coquimbo,false,false
+EP017,Empresa Portuaria Iquique,false,false
+EP018,Empresa Portuaria Puerto Montt,false,false
+EP019,Empresa Portuaria San Antonio,false,false
+EP020,Empresa Portuaria Talcahuano San Vicente,false,false
+EP021,Empresa Portuaria Valparaíso,false,false
+EP022,Fábricas y Maestranzas del Ejército (FAMAE),false,false
+EP023,METRO S.A.,false,false
+EP024,Polla Chilena de Beneficencia S.A.,false,false
+EP025,Sistema de Empresas SEP,true,true
+EP026,Televisión Nacional de Chile (TVN),false,false
+EP027,ZOFRI S.A. (ZOFRI),false,false
+EP028,Casa de Moneda de Chile,false,false
+EP029,Organismo de Capacitación (Prueba),true,true
+EP030,Empresa de Servicios Sanitarios Lago Peñuelas,false,false
+EP031,Sociedad Agrícola y Servicios Isla de Pascua (SASIPA),false,false
+EP032,Centro de Investigación Minera y Metalúrgica,false,false
+EP033,Empresa Ferrocarril de Arica a La Paz S.A.,false,false
+EP034,Empresa Eléctrica Municipal Melinka,false,false
+EP035,Empresa de desarrollo de tecnologías y sistemas spa,false,false
+EP036,Comercializadora de Trigo COTRISA,false,false
+EP037,Empresa Eléctrica Municipal de Tiltil,false,false
+EP038,Sociedad Agrícola SACOR,false,false
+EP039,Puerto Madero Impresores S.A.,false,false
+EP040,Fondo de Infraestructura Desarrollo País S.A.,false,false
+EP041,Organismo de Capacitación Empresas (Prueba),false,true
+FM001,Fundación Cultural de la Municipalidad de Ollage,false,false
+FM002,Fundación de Cultura y Turismo de la Municipalidad de Mejillones,true,true
+FM003,Junta de Alcaldes de la Reina Providencia y las Condes,false,false
+FM004,Fundación Cultural de la municipalidad de Tocopilla,true,true
+FM005,Fundación de Cultura de San Pedro de Atacama,false,false
+FM006,Parque Museo Pedro del Río Zañartu,true,true
+FM007,Fundación Municipal de Cultura de Zapallar,false,false
+FU001,Fundación Integra,true,true
+FU002,Fundación Tiempos Nuevos (MIM),true,true
+FU003,Fundación para la Promoción y Desarrollo de la Mujer (PRODEMU),true,true
+FU004,Fundación de Orquestas Juveniles e Infantiles de Chile (FOJI),true,true
+FU005,Fundación Artesanías de Chile,true,true
+FU006,Fundación de las Familias,true,true
+FU007,Fundación Chilenter,true,false
+FU008,Fundación Cultural Providencia,true,true
+FU009,Corporación Regional de Desarrollo Productivo de la Región de Tarapacá,true,true
+FU010,Fundación Centro Cultural de Lo Prado,true,true
+FU011,Corporación Regional de Desarrollo de la Región del Biobío (Desarrolla Biobío),true,true
+FU012,Fundación Cultural de Sierra Gorda,false,true
+FU013,Corporación de Desarrollo Territorial y Turismo de la Región Metropolitana,true,true
+FU014,Agencia Chilena de Eficiencia Energética,true,true
+FU015,Fundación Teatro Municipal de Las Condes,false,true
+FU016,Fundación del deporte de Punta Arenas,true,true
+FU017,Fundación Imagen Chile (Marca Chile),false,false
+FU018,Fundación Centro Cultural Palacio de La Moneda,true,true
+FU019,Fundación Club Providencia,false,false
+FU020,Corporación de investigación y avance de la Paleontología e historia natural de Atacama,false,true
+FU021,Corporación Regional de Investigación y Desarrollo Centro de Investigación en Ecosistemas de la Patagonia,true,true
+FU022,Fundación para el Desarrollo de la Cultura y las Artes de la comuna de Punta Arenas,true,true
+FU023,Corporación de desarrollo territorial de la región de Arica y Parinacota,false,true
+FU024,Fundación de desarrollo social de Quillota (BANAMOR),true,true
+FU025,Asociación de Gobernadores y Gobernadoras Regionales de Chile AGORECHI,true,true
+FU026,Corporación de Desarrollo de Magallanes y de la Antártica chilena.,true,true
+FU027,Corporación Teatro Regional Del Biobío,true,true
+FU028,Agencia Regional de Desarrollo Productivo de la Araucanía,true,true
+FU029,Comité Olímpico de Chile (COCH),false,false
+FU030,Corporación Nacional del Deporte de Alto Rendimiento (ADO Chile),false,false
+FU031,Corporación Regional de Turismo de la Región de Valparaíso,false,true
+FU032,Corporación Regional del Desarrollo Productivo del Maule,true,true
+FU033,Asociación Special Olympics World Games Santiago Two Thousand TwentySeven Local Organizing Committee,true,true
+FU034,Corporación Regional de Desarrollo Productivo de Coquimbo (CRDP),true,true
+FU035,Instituto Nacional de Litio y Salares,false,false
+FU036,Corporación para el desarrollo de santiago (CORDESAN),true,true
+FU037,Centro de Estudios Avanzados en Fruticultura (CEAF),false,false
+FU038,Corporación cultural Gabriela Mistral (GAM),true,true
+FU039,Corporación de Desarrollo del Gobierno Regional de Aysén,false,false
+FU040,Corporación de desarrollo Antofagasta,false,false
+MA001,Asociación de Municipalidades Rurales (AMUR),false,true
+MA002,Asociación de Municipalidades de la Región de Antofagasta,true,true
+MA003,Asociación de Municipalidades Nahuelbuta (AMN),true,true
+MA004,Asociación de Municipalidades de La Región de Los Ríos,false,true
+MA005,Asociación de Municipalidades de la Región de Los Ríos para el Manejo sustentable de Residuos y la Gestión Ambiental,false,true
+MA006,Asociación de Municipalidades Parque Cordillera,true,true
+MA007,Asociación Chilena de Municipalidades,true,true
+MA008,Asociación de Municipalidades Malleco Norte AMMN,true,true
+MA010,Asociación de Municipalidades para el Desarrollo Económico Local,true,true
+MA011,Asociación de Municipalidades Territorio de Riego Canal LajaDiguillín,true,true
+MA012,Asociación de Municipios para la Conservación de la Biodiversidad de la Región de Los Ríos,true,true
+MA013,Asociación de Municipios Rurales Regiones de Tarapacá y AricaParinacota,true,true
+MA014,Asociación Regional de Municipios de Atacama,false,true
+MA015,Asociación de Municipalidades de la Provincia de Arauco,true,true
+MA016,Asociación de Municipalidades de la Región de Aconcagua,false,true
+MA017,Asociación de Municipalidades Desarrollo Apicultura Turismo y Medio Ambiente Zona de Amortiguación de la Región de Los Lagos,false,false
+MA018,Asociación de Municipalidades de Chile AMUCH,true,true
+MA019,Asociación Regional de Municipalidades de Magallanes y Antártica Chilena (AMUMAG),true,true
+MA020,Asociación de Municipalidades del Norte de Chile,true,true
+MA021,Asociación de Municipalidades de la Región de OHiggins,true,true
+MA022,Asociación de Municipalidades del Punilla,true,true
+MA023,Asociación de Municipalidades de la Región de Valparaíso,true,true
+MA024,Asociación de Municipalidades de la Provincia de Osorno,true,true
+MA025,Asociación Municipalidades Provincia de Llanquihue Para Manejo Sustentable de Residuos y Gestión Ambiental,true,true
+MA028,Asociación de Municipalidades de la Región del Maule,false,true
+MA029,Asociación de Municipalidades de Ciudades Puerto y Borde Costero,true,true
+MA030,Asociación de municipalidades con casinos de juegos,false,false
+MA031,Asociación de Municipios Ciudad Sur,true,true
+MA032,Asociación de Municipios de Desarrollo Intercomunal de Chiloé (AMUDICH),true,true
+MA033,Asociación de Municipios Costa Araucanía,true,true
+MA034,Asociación de Municipalidades Rurales del Norte Chico,true,true
+MA035,Asociación de Municipalidades de la Región de Coquimbo,true,true
+MA036,Asociación de Municipalidades de la Región del Biobío,true,true
+MA037,Asociación de Municipios Cordilleranos AMCORDI,true,true
+MA038,Asociación de Municipalidades Bio Bio Centro,true,true
+MA039,Asociación de Municipalidades Región de Aysén,false,true
+MA040,Asociación de Municipalidades del Valle del Itata,true,true
+MA041,Asociación de Municipios Mapocho La Chimba,false,false
+MA042,Asociación de Municipalidades de la Zona Central y Costa (AMUCC),true,true
+MA043,Asociación de Municipalidades para la Preservación de la Biodiversidad en el Territorio de Nonguén y otros Ecosistemas,true,true
+MA044,Asociación Nacional de Municipalidades de Ciudades Puerto Concesionados,true,true
+MA045,Asociación de Municipalidades Turísticas lacustres AMTL,true,true
+MA046,Asociación de Municipalidades de la Provincia del Huasco,true,true
+MA047,Asociación de Municipalidades con Centros de Montaña,false,true
+MA048,Asociación de Municipalidades de Arauco y Curanilahue,true,true
+MA049,Asociación de Municipalidades del Valle del Maipo,true,true
+MA050,Asociación Metropolitana de Municipalidades de Santiago Sur para la Gestión Ambiental y de Residuos (Msur),true,true
+MA051,Asociación de Municipalidades para la Seguridad Ciudadana en la Zona Oriente,true,true
+MA052,Asociación de Municipalidades de la cuenca del Lago Llanquihue,true,true
+MA054,Asociación de Municipios Cordillera de la Costa CorralLa Unión,true,true
+MA055,Asociación de Municipios para el Desarrollo Turístico de las Comunas de Cabrero Los Ángeles y Yumbel,true,true
+MA056,Asociación de Municipios Metropolitanos para la Seguridad Ciudadana (AMMSeguridad),true,true
+MA057,Asociación de Municipalidades de la Provincia de Iquique Para La Gestión Ambiental y de Residuos,false,true
+MA058,Asociación de Municipalidades Cordilleranas de la Araucanía,false,true
+MA059,Asociación de Municipalidades Red Nacional de Comunas Mágicas de Chile,false,true
+MA060,Asociación de Municipalidades Comunas Costeras de PuchuncavíQuintero,true,true
+MA061,Asociación de Municipalidades de la Provincia de San Antonio (AMPSA),true,true
+MA062,Asociación de Municipios del Sur de Chiloé (AMSUR CHILOÉ),false,false
+MA063,Asociación de Municipalidades para la Seguridad Ciudadana Concón Limache,false,true
+MA064,Asociación de Municipalidades Turísticas de Chile (AMTC),true,true
+MA065,Asociación de Municipalidades Libres (AML),true,true
+MA066,Asociación de Municipios Rurales de la Región de Ñuble (AMURÑUBLE),false,false
+MA067,Asociación de Municipalidades de la Zona Metropolitana de la Araucanía (AMZOMA),false,true
+MA068,Asociación Cultural Municipal de Cerrillos,false,true
+MA069,Asociación de Municipalidades de Chiloé,true,true
+MA070,Asociación de Municipalidades de la provincia de palena región de los lagos,false,false
+MA071,Asociación de Municipalidades de la región de la araucanía o amra araucanía,true,true
+MA072,Asociación de Municipalidades maule costa,false,false
+MA073,Asociación de Municipalidades valle central araucanía. Amvac,false,false
+MA074,Asociación de Municipios para la seguridad comunitaria (AMSC),true,true
+MA075,Asociación de municipios verdes araucanía sur amvas,false,true
+MA076,Asociación Patrimonial Cultural Región de los Ríos,false,false
+MA077,Asociación de Municipalidades Urbanas y Rurales del Maule (AMURMAULE),false,false
+MA078,Asociación de Municipalidades para la Seguridad Pública y Ciudadana del Área Metropolitana Alto Hospicio Iquique,false,false
+MU001,Municipalidad de Algarrobo,true,true
+MU002,Municipalidad de Alhué,true,true
+MU003,Municipalidad de Alto Biobío,true,true
+MU004,Municipalidad de Alto del Carmen,true,true
+MU005,Municipalidad de Alto Hospicio,true,false
+MU006,Municipalidad de Ancud,true,false
+MU007,Municipalidad de Andacollo,true,true
+MU008,Municipalidad de Angol,true,true
+MU009,Municipalidad de Antofagasta,true,true
+MU010,Municipalidad de Antuco,true,true
+MU011,Municipalidad de Arauco,true,true
+MU012,Municipalidad de Arica,true,true
+MU013,Municipalidad de Aysén,true,true
+MU014,Municipalidad de Buin,true,true
+MU015,Municipalidad de Bulnes,true,true
+MU016,Municipalidad de Cabildo,true,true
+MU017,Municipalidad de Cabo de Hornos y Antártica,true,true
+MU018,Municipalidad de Cabrero,true,false
+MU019,Municipalidad de Calama,true,false
+MU020,Municipalidad de Calbuco,true,true
+MU021,Municipalidad de Caldera,true,true
+MU022,Municipalidad de Calera de Tango,true,true
+MU023,Municipalidad de Calle Larga,true,true
+MU024,Municipalidad de Camarones,true,true
+MU025,Municipalidad de Camiña,true,true
+MU026,Municipalidad de Canela,true,true
+MU027,Municipalidad de Cañete,true,true
+MU028,Municipalidad de Carahue,true,true
+MU029,Municipalidad de Cartagena,true,true
+MU030,Municipalidad de Casablanca,true,true
+MU031,Municipalidad de Castro,true,false
+MU032,Municipalidad de Catemu,true,true
+MU033,Municipalidad de Cauquenes,true,true
+MU034,Municipalidad de Cerrillos,true,true
+MU035,Municipalidad de Cerro Navia,true,true
+MU036,Municipalidad de Chaitén,true,true
+MU037,Municipalidad de Chanco,true,true
+MU038,Municipalidad de Chañaral,true,true
+MU039,Municipalidad de Chépica,true,true
+MU040,Municipalidad de Chiguayante,true,true
+MU041,Municipalidad de Chile Chico,true,true
+MU042,Municipalidad de Chillán,true,true
+MU043,Municipalidad de Chillán Viejo,true,true
+MU044,Municipalidad de Chimbarongo,true,true
+MU045,Municipalidad de Cholchol,true,true
+MU046,Municipalidad de Chonchi,true,true
+MU047,Municipalidad de Cisnes,true,true
+MU048,Municipalidad de Cobquecura,true,true
+MU049,Municipalidad de Cochamó,true,true
+MU050,Municipalidad de Cochrane,true,true
+MU051,Municipalidad de Codegua,true,true
+MU052,Municipalidad de Coelemu,true,true
+MU053,Municipalidad de Coihueco,true,true
+MU054,Municipalidad de Coinco,true,true
+MU055,Municipalidad de Colbún,true,true
+MU056,Municipalidad de Colchane,true,true
+MU057,Municipalidad de Colina,true,true
+MU058,Municipalidad de Collipulli,true,true
+MU059,Municipalidad de Coltauco,true,true
+MU060,Municipalidad de Combarbalá,true,true
+MU061,Municipalidad de Concepción,true,true
+MU062,Municipalidad de Conchalí,true,true
+MU063,Municipalidad de Concón,false,false
+MU064,Ilustre Municipalidad de Constitución,true,true
+MU065,Municipalidad de Contulmo,true,false
+MU066,Municipalidad de Copiapó,true,true
+MU067,Municipalidad de Coquimbo,true,true
+MU068,Municipalidad de Coronel,true,true
+MU069,Municipalidad de Corral,true,true
+MU070,Municipalidad de Coyhaique,true,true
+MU071,Municipalidad de Cunco,true,true
+MU072,Municipalidad de Curacautín,true,true
+MU073,Municipalidad de Curacaví,false,false
+MU074,Municipalidad de Curaco de Vélez,true,true
+MU075,Municipalidad de Curanilahue,true,true
+MU076,Municipalidad de Curarrehue,true,true
+MU077,Municipalidad de Curepto,true,false
+MU078,Municipalidad de Curicó,true,true
+MU079,Municipalidad de Dalcahue,true,true
+MU080,Municipalidad de Diego de Almagro,true,true
+MU081,Municipalidad de Doñihue,true,true
+MU082,Municipalidad de El Bosque,true,true
+MU083,Municipalidad de El Carmen,true,true
+MU084,Municipalidad de El Monte,true,true
+MU085,Municipalidad de El Quisco,true,true
+MU086,Municipalidad de El Tabo,true,true
+MU087,Municipalidad de Empedrado,true,true
+MU088,Municipalidad de Ercilla,true,true
+MU089,Municipalidad de Estación Central,true,true
+MU090,Municipalidad de Florida,true,true
+MU091,Municipalidad de Freire,true,true
+MU092,Municipalidad de Freirina,true,true
+MU093,Municipalidad de Fresia,true,true
+MU094,Municipalidad de Frutillar,true,true
+MU095,Municipalidad de Futaleufú,true,true
+MU096,Municipalidad de Futrono,true,true
+MU097,Municipalidad de Galvarino,true,true
+MU098,Municipalidad de General Lagos,true,true
+MU099,Municipalidad de Gorbea,true,true
+MU100,Municipalidad de Graneros,true,true
+MU101,Municipalidad de Guaitecas,true,true
+MU102,Municipalidad de Hijuelas,true,true
+MU103,Municipalidad de Hualaihué,true,true
+MU104,Municipalidad de Hualañé,true,false
+MU105,Municipalidad de Hualpén,true,true
+MU106,Municipalidad de Hualqui,true,true
+MU107,Municipalidad de Huara,true,true
+MU108,Municipalidad de Huasco,true,true
+MU109,Municipalidad de Huechuraba,true,true
+MU110,Municipalidad de Illapel,true,true
+MU111,Municipalidad de Independencia,true,true
+MU112,Municipalidad de Iquique,true,true
+MU113,Municipalidad de Isla de Maipo,true,true
+MU114,Municipalidad de Isla de Pascua (Rapa Nui),true,true
+MU115,Municipalidad de Juan Fernández,true,true
+MU116,Municipalidad de La Calera,true,true
+MU117,Municipalidad de La Cisterna,true,true
+MU118,Municipalidad de La Cruz,true,true
+MU119,Municipalidad de La Estrella,true,true
+MU120,Municipalidad de La Florida,true,true
+MU121,Municipalidad de La Granja,true,true
+MU122,Municipalidad de La Higuera,true,true
+MU123,Municipalidad de La Ligua,true,true
+MU124,Municipalidad de La Pintana,true,true
+MU125,Municipalidad de La Reina,true,true
+MU126,Municipalidad de La Serena,true,true
+MU127,Municipalidad de La Unión,true,true
+MU128,Municipalidad de Lago Ranco,true,true
+MU129,Municipalidad de Lago Verde,true,true
+MU130,Municipalidad de Laguna Blanca,true,true
+MU131,Municipalidad de Laja,true,true
+MU132,Municipalidad de Lampa,true,true
+MU133,Municipalidad de Lanco,true,true
+MU134,Municipalidad de Las Cabras,true,true
+MU135,Municipalidad de Las Condes,true,true
+MU136,Municipalidad de Lautaro,true,true
+MU137,Municipalidad de Lebu,true,true
+MU138,Municipalidad de Licantén,true,true
+MU139,Municipalidad de Limache,true,true
+MU140,Municipalidad de Linares,true,true
+MU141,Municipalidad de Litueche,true,true
+MU142,Municipalidad de Llanquihue,true,true
+MU143,Municipalidad de Llay Llay,true,true
+MU144,Municipalidad de Lo Barnechea,true,true
+MU145,Municipalidad de Lo Espejo,true,true
+MU146,Municipalidad de Lo Prado,true,true
+MU147,Municipalidad de Lolol,true,true
+MU148,Municipalidad de Loncoche,true,true
+MU149,Municipalidad de Longaví,true,true
+MU150,Municipalidad de Lonquimay,true,true
+MU151,Municipalidad de Los Alamos,true,true
+MU152,Municipalidad de Los Andes,true,true
+MU153,Municipalidad de Los Ángeles,true,true
+MU154,Municipalidad de Los Lagos,true,true
+MU155,Municipalidad de Los Muermos,true,true
+MU156,Municipalidad de Los Sauces,true,true
+MU157,Municipalidad de Los Vilos,true,true
+MU158,Municipalidad de Lota,true,false
+MU159,Municipalidad de Lumaco,true,true
+MU160,Municipalidad de Machalí,true,true
+MU161,I. Municipalidad de Macul,true,true
+MU162,Municipalidad de Máfil,true,true
+MU163,Municipalidad de Maipú,true,true
+MU164,Municipalidad de Malloa,true,true
+MU165,Municipalidad de Marchige,true,true
+MU166,Municipalidad de María Elena,true,true
+MU167,Municipalidad de María Pinto,true,true
+MU168,Municipalidad de Mariquina,true,true
+MU169,Municipalidad de Maule,true,true
+MU170,Municipalidad de Maullín,true,true
+MU171,Municipalidad de Mejillones,true,true
+MU172,Municipalidad de Melipeuco,true,true
+MU173,Municipalidad de Melipilla,true,true
+MU174,Municipalidad de Molina,true,true
+MU175,Municipalidad de Monte Patria,true,true
+MU176,Municipalidad de Mostazal,true,true
+MU177,Municipalidad de Mulchén,true,true
+MU178,Municipalidad de Nacimiento,true,true
+MU179,Municipalidad de Nancagua,true,true
+MU180,Municipalidad de Navidad,true,true
+MU181,I. Municipalidad de Negrete,true,true
+MU182,Municipalidad de Ninhue,true,true
+MU183,Municipalidad de Nogales,true,true
+MU184,Municipalidad de Nueva Imperial,true,true
+MU185,Municipalidad de Ñiquén,true,true
+MU186,Municipalidad de Ñuñoa,true,true
+MU187,Municipalidad de OHiggins,true,true
+MU188,Ilustre Municipalidad de Olivar,true,true
+MU189,Municipalidad de Ollague,true,true
+MU190,Municipalidad de Olmué,true,true
+MU191,Municipalidad de Osorno,true,true
+MU192,Municipalidad de Ovalle,true,true
+MU193,Municipalidad de Padre Hurtado,true,true
+MU194,Municipalidad de Padre Las Casas,true,true
+MU195,Municipalidad de Paihuano,true,true
+MU196,Municipalidad de Paillaco,true,true
+MU197,Municipalidad de Paine,true,true
+MU198,Municipalidad de Palena,true,true
+MU199,Municipalidad de Palmilla,true,true
+MU200,Municipalidad de Panguipulli,true,true
+MU201,Municipalidad de Panquehue,true,true
+MU202,Municipalidad de Papudo,true,true
+MU203,Municipalidad de Paredones,true,true
+MU204,Municipalidad de Parral,true,true
+MU205,Municipalidad de Pedro Aguirre Cerda,true,true
+MU206,Municipalidad de Pelarco,true,true
+MU207,Municipalidad de Pelluhue,true,true
+MU208,Municipalidad de Pemuco,true,true
+MU209,Municipalidad de Pencahue,true,true
+MU210,I. Municipalidad de Penco,true,true
+MU211,Municipalidad de Peñaflor,true,true
+MU212,Municipalidad de Peñalolén,true,true
+MU213,Municipalidad de Peralillo,true,true
+MU214,Municipalidad de Perquenco,true,true
+MU215,Municipalidad de Petorca,true,true
+MU216,Municipalidad de Peumo,true,true
+MU217,Municipalidad de Pica,true,true
+MU218,Municipalidad de Pichidegua,true,true
+MU219,Municipalidad de Pichilemu,true,true
+MU220,Municipalidad de Pinto,true,true
+MU221,Municipalidad de Pirque,true,true
+MU222,Municipalidad de Pitrufquén,true,true
+MU223,Municipalidad de Placilla,true,true
+MU224,Municipalidad de Portezuelo,true,true
+MU225,Municipalidad de Porvenir,true,true
+MU226,Municipalidad de Pozo Almonte,true,true
+MU227,Municipalidad de Primavera,true,true
+MU228,Municipalidad de Providencia,true,false
+MU229,Municipalidad de Puchuncaví,true,true
+MU230,Municipalidad de Pucón,true,true
+MU231,Municipalidad de Pudahuel,true,true
+MU232,Municipalidad de Puente Alto,false,false
+MU233,Municipalidad de Puerto Montt,true,true
+MU234,Municipalidad de Puerto Natales,true,true
+MU235,Municipalidad de Puerto Octay,true,true
+MU236,Municipalidad de Puerto Varas,true,true
+MU237,Municipalidad de Pumanque,true,true
+MU238,Municipalidad de Punitaqui,true,true
+MU239,Municipalidad de Punta Arenas,true,true
+MU240,Municipalidad de Puqueldón,true,true
+MU241,Municipalidad de Purén,true,false
+MU242,Municipalidad de Purranque,true,true
+MU243,Municipalidad de Putaendo,true,true
+MU244,Municipalidad de Putre,true,true
+MU245,Municipalidad de Puyehue,true,true
+MU246,Municipalidad de Queilén,true,true
+MU247,Municipalidad de Quellón,true,true
+MU248,Municipalidad de Quemchi,true,true
+MU249,Municipalidad de Quilaco,true,true
+MU250,Municipalidad de Quilicura,true,true
+MU251,Municipalidad de Quilleco,true,true
+MU252,Municipalidad de Quillón,true,true
+MU253,Municipalidad de Quillota,true,true
+MU254,Municipalidad de Quilpué,true,true
+MU255,Municipalidad de Quinchao,true,true
+MU256,Municipalidad de Quinta de Tilcoco,true,true
+MU257,Municipalidad de Quinta Normal,true,true
+MU258,Municipalidad de Quintero,true,true
+MU259,Municipalidad de Quirihue,true,true
+MU260,Municipalidad de Rancagua,true,true
+MU261,Municipalidad de Ránquil,true,true
+MU262,Municipalidad de Rauco,true,true
+MU263,Municipalidad de Recoleta,true,false
+MU264,Municipalidad de Renaico,true,true
+MU265,Municipalidad de Renca,true,true
+MU266,Municipalidad de Rengo,true,true
+MU267,Municipalidad de Requínoa,true,true
+MU268,Municipalidad de Retiro,true,true
+MU269,Municipalidad de Rinconada,true,true
+MU270,Municipalidad de Rio Bueno,true,true
+MU271,Municipalidad de Río Claro,true,true
+MU272,Municipalidad de Río Hurtado,true,true
+MU273,Municipalidad de Río Ibáñez,true,true
+MU274,Municipalidad de Río Negro,true,true
+MU275,Municipalidad de Río Verde,true,true
+MU276,Municipalidad de Romeral,true,true
+MU277,Municipalidad de Saavedra,true,true
+MU278,Municipalidad de Sagrada Familia,true,true
+MU279,Municipalidad de Salamanca,true,true
+MU280,Municipalidad de San Antonio,true,true
+MU281,Municipalidad de San Bernardo,true,true
+MU282,Municipalidad de San Carlos,true,true
+MU283,Municipalidad de San Clemente,true,true
+MU284,Municipalidad de San Esteban,true,true
+MU285,Municipalidad de San Fabián,true,true
+MU286,Municipalidad de San Felipe,true,true
+MU287,Municipalidad de San Fernando,true,true
+MU288,Municipalidad de San Gregorio,true,true
+MU289,Municipalidad de San Ignacio,true,true
+MU290,Municipalidad de San Javier,true,true
+MU291,Municipalidad de San Joaquín,true,true
+MU292,Municipalidad de San José de Maipo,true,true
+MU293,Municipalidad de San Juan de la Costa,true,true
+MU294,Municipalidad de San Miguel,true,true
+MU295,Municipalidad de San Nicolás,true,true
+MU296,Municipalidad de San Pablo,true,true
+MU297,Municipalidad de San Pedro,true,true
+MU298,Municipalidad de San Pedro de Atacama,true,false
+MU299,Municipalidad de San Pedro De La Paz,true,true
+MU300,Municipalidad de San Rafael,true,false
+MU301,Municipalidad de San Ramón,true,true
+MU302,Municipalidad de San Rosendo,true,true
+MU303,Municipalidad de San Vicente de Tagua Tagua,true,true
+MU304,Municipalidad de Santa Bárbara,true,true
+MU305,Municipalidad de Santa Cruz,true,true
+MU306,Municipalidad de Santa Juana,true,true
+MU307,Municipalidad de Santa María,true,true
+MU308,Municipalidad de Santiago,true,true
+MU309,Municipalidad de Santo Domingo,true,true
+MU310,Municipalidad de Sierra Gorda,true,true
+MU311,Municipalidad de Talagante,true,true
+MU312,Municipalidad de Talca,true,true
+MU313,Municipalidad de Talcahuano,true,true
+MU314,Municipalidad de Taltal,true,true
+MU315,Municipalidad de Temuco,true,false
+MU316,Municipalidad de Teno,true,true
+MU317,Municipalidad de Teodoro Schmidt,false,true
+MU318,Municipalidad de Tierra Amarilla,true,true
+MU319,Municipalidad de Tiltil,true,true
+MU320,Municipalidad de Timaukel,true,true
+MU321,Municipalidad de Tirúa,true,true
+MU322,Municipalidad de Tocopilla,true,true
+MU323,Municipalidad de Toltén,true,true
+MU324,Municipalidad de Tome,true,true
+MU325,Municipalidad de Torres del Paine,true,true
+MU326,Municipalidad de Tortel,true,true
+MU327,Municipalidad de Traiguén,true,true
+MU328,Municipalidad de Trehuaco,true,true
+MU329,Municipalidad de Tucapel,true,true
+MU330,Municipalidad de Valdivia,true,true
+MU331,Municipalidad de Vallenar,true,true
+MU332,Municipalidad de Valparaíso,true,true
+MU333,Municipalidad de Vichuquén,true,true
+MU334,Municipalidad de Victoria,true,true
+MU335,Municipalidad de Vicuña,true,true
+MU336,Municipalidad de Vilcún,true,true
+MU337,Municipalidad de Villa Alegre,true,true
+MU338,Municipalidad de Villa Alemana,true,true
+MU339,Municipalidad de Villarrica,true,true
+MU340,Municipalidad de Viña del Mar,true,true
+MU341,Municipalidad de Vitacura,true,true
+MU342,Municipalidad de Yerbas Buenas,true,true
+MU343,Municipalidad de Yumbel,true,true
+MU344,Municipalidad de Yungay,true,true
+MU345,Municipalidad de Zapallar,true,true
+NR001,Poder Judicial,true,false
+NR002,Contraloría General de la República (CGR),false,false
+NR004,Biblioteca del Congreso Nacional (BCN),false,false
+NR005,Senado,false,false
+NR006,Cámara de Diputados,false,false
+NR007,Tribunal Constitucional (TC),true,false
+NR008,Fiscalía de Chile (Ministerio Público),false,false
+NR009,Convención Constitucional,false,true
+NR010,Proceso Constitucional,false,true
+PP007,Partido Comunista de Chile (PCCH),false,true
+PP009,Partido Demócrata Cristiano (PDC),false,true
+PP011,Partido Evolución Política (Evópoli),false,true
+PP019,Partido Por la Democracia (PPD),false,true
+PP022,Partido Radical de Chile,false,true
+PP025,Partido Socialista de Chile PS,false,true
+PP026,Partido Unión Demócrata Independiente UDI,false,true
+PP028,Partido Renovación Nacional (RN),false,true
+PP032,Partido Liberal de Chile(PL),false,true
+PP034,Partido Federación Regionalista Verde Social (FREVS),false,true
+PP056,Partido Republicano de Chile,false,true
+PP062,Partido Acción Humanista,false,true
+PP063,Partido Social Cristiano,false,true
+PP064,Partido Movimiento Amarillos por Chile,false,true
+PP065,Partido de la Gente,false,true
+PP066,Partido Demócratas Chile,false,true
+PP067,Partido Alianza Verde Popular,false,true
+PP069,Partido Igualdad,false,true
+PP070,Partido Humanista,false,false
+PP072,Partido Popular,false,true
+PP073,Partido Frente Amplio,false,true
+PP074,Partido de Trabajadores Revolucionario,false,true
+PP075,Organismo de Capacitación Partidos Políticos (Prueba),false,true
+PP076,Partido Ecologista Verde,false,true
+PP077,Partido Nacional Libertario,false,true
+PP078,Partido Cristiano de Chile,false,false
+UN001,Universidad de Tarapacá,false,false
+UN002,Universidad Arturo Prat (UNAP),false,false
+UN003,Universidad de Antofagasta,true,false
+UN004,Universidad de Atacama,false,true
+UN005,Universidad de La Serena,false,false
+UN006,Universidad de Playa Ancha (UPLA),false,false
+UN007,Universidad de Valparaíso,true,true
+UN008,Universidad de Santiago de Chile (USACH),true,true
+UN009,Universidad Tecnológica Metropolitana (UTEM),true,false
+UN010,Universidad de Chile (UCHILE),false,false
+UN011,Universidad Metropolitana de Ciencias de la Educación (UMCE),true,false
+UN012,Universidad de Talca (UTALCA),true,false
+UN013,Universidad del Bío Bío (UBB),false,false
+UN014,Universidad de La Frontera (UFRO),false,false
+UN015,Universidad de Los Lagos,false,true
+UN016,Universidad de Magallanes,true,true
+UN017,Universidad de Aysén,true,true
+UN018,Universidad de OHiggins (UOH),true,true
