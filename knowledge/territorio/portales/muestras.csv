@@ -1,0 +1,815 @@
+cut,familia,estado,fuente,evidencia,localizador
+01101,sitio,descubierta,portales-sitio-01101,knowledge/territorio/portales/evidencia-portadas.json,01101 | https://municipioiquique.cl/ | SSLError
+01107,actos,descubierta,portales-sitio-01107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://maho.cl/web/municipalidad/decretos-municipales/
+01107,actos,verificada,portales-alto-hospicio-decretos-indice,knowledge/territorio/portales/evidencia-muestras.json,"indice | Índice de decretos municipales, enlaces de publicación | https://maho.cl/web/municipalidad/decretos-municipales/"
+01107,cuenta_publica,descubierta,portales-sitio-01107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://maho.cl/web/cuenta-publica/OrganigramaMAHO.pptx
+01107,obras,descubierta,portales-sitio-01107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://maho.cl/web/municipalidad/direccion-obras-municipales/
+01107,sitio,verificada,portales-sitio-01107,knowledge/territorio/portales/evidencia-portadas.json,01107 | https://maho.cl/web/ | verificada
+01401,sitio,verificada,portales-sitio-01401,knowledge/territorio/portales/evidencia-portadas.json,01401 | https://www.impa.gob.cl | verificada
+01401,transparencia,descubierta,portales-sitio-01401,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU226
+01402,sitio,caída,portales-sitio-01402,knowledge/territorio/portales/evidencia-portadas.json,01402 | https://www.municipalidaddecamina.cl/ | gaierror
+01403,sitio,verificada,portales-sitio-01403,knowledge/territorio/portales/evidencia-portadas.json,01403 | https://imcolchane.cl/web/ | verificada
+01403,transparencia,descubierta,portales-sitio-01403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU056
+01404,sitio,verificada,portales-sitio-01404,knowledge/territorio/portales/evidencia-portadas.json,01404 | https://imhuara.cl/ | verificada
+01405,cuenta_publica,descubierta,portales-sitio-01405,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadpica.cl/municipio/cuentas-publicas
+01405,obras,descubierta,portales-sitio-01405,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadpica.cl/unidades/direccion-de-obras-municipales
+01405,sitio,verificada,portales-sitio-01405,knowledge/territorio/portales/evidencia-portadas.json,01405 | https://www.municipalidadpica.cl | verificada
+01405,transparencia,descubierta,portales-sitio-01405,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadpica.cl/municipio/transparencia-algoritmica
+02101,actos,descubierta,portales-sitio-02101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/home/municipalidad/cosoc/actas-cosoc
+02101,cuenta_publica,descubierta,portales-sitio-02101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica
+02101,cuenta_publica,verificada,portales-antofagasta-cuentas-indice,knowledge/territorio/portales/evidencia-muestras.json,"indice | Entrada de Cuenta Pública, sección y edición 2024 | https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica"
+02101,obras,descubierta,portales-sitio-02101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/home/municipalidad/direcciones-municipales/direccion-de-obras-municipales
+02101,sitio,verificada,portales-sitio-02101,knowledge/territorio/portales/evidencia-portadas.json,02101 | https://www.municipalidaddeantofagasta.cl | verificada
+02101,transparencia,descubierta,portales-sitio-02101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/transparencia-cmdr
+02102,sitio,descubierta,portales-sitio-02102,knowledge/territorio/portales/evidencia-portadas.json,02102 | https://www.mejillones.cl | SSLError
+02103,cuenta_publica,descubierta,portales-sitio-02103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsierragorda.cl/cuentas-publicas/
+02103,obras,descubierta,portales-sitio-02103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsierragorda.cl/direccion-de-obras-municipales/
+02103,sitio,verificada,portales-sitio-02103,knowledge/territorio/portales/evidencia-portadas.json,02103 | https://municipalidadsierragorda.cl/ | verificada
+02104,sitio,caída,portales-sitio-02104,knowledge/territorio/portales/evidencia-portadas.json,02104 | https://www.municipalidadtaltal.cl | robots HTTP 500
+02201,obras,descubierta,portales-sitio-02201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://portalweb.insico.cl/Calama/Obras/
+02201,sitio,verificada,portales-sitio-02201,knowledge/territorio/portales/evidencia-portadas.json,02201 | https://www.municipalidadcalama.cl | verificada
+02201,transparencia,descubierta,portales-sitio-02201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://calamatransparencia.insico.cl/CalamaTransparenciaIndex/
+02202,sitio,descubierta,portales-sitio-02202,knowledge/territorio/portales/evidencia-portadas.json,02202 | https://www.municipalidadollague.cl | SSLCertVerificationError
+02203,cuenta_publica,descubierta,portales-sitio-02203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munispa.cl/cuenta-publica/
+02203,sitio,verificada,portales-sitio-02203,knowledge/territorio/portales/evidencia-portadas.json,02203 | https://munispa.cl/ | verificada
+02203,transparencia,descubierta,portales-sitio-02203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | http://www.sanpedrodeatacamatransparente.cl
+02301,cuenta_publica,descubierta,portales-sitio-02301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://imtocopilla.cl/cuentas-publicas/
+02301,obras,descubierta,portales-sitio-02301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://imtocopilla.cl/direccion-de-obras-municipales/
+02301,sitio,verificada,portales-sitio-02301,knowledge/territorio/portales/evidencia-portadas.json,02301 | https://imtocopilla.cl/ | verificada
+02301,transferencias,descubierta,portales-sitio-02301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://imtocopilla.cl/subvenciones-2025-aprobadas-en-concejo/
+02301,transparencia,descubierta,portales-sitio-02301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU322
+02302,sitio,restringida,portales-sitio-02302,knowledge/territorio/portales/evidencia-portadas.json,02302 | https://www.imme.cl | desafío de acceso
+03101,obras,descubierta,portales-sitio-03101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://copiapo.cl/index.php/direccion-de-obras/
+03101,sitio,verificada,portales-sitio-03101,knowledge/territorio/portales/evidencia-portadas.json,03101 | https://copiapo.cl/ | verificada
+03101,transparencia,descubierta,portales-sitio-03101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU066
+03102,sitio,descubierta,portales-sitio-03102,knowledge/territorio/portales/evidencia-portadas.json,03102 | https://www.caldera.cl | SSLCertVerificationError
+03103,sitio,verificada,portales-sitio-03103,knowledge/territorio/portales/evidencia-portadas.json,03103 | https://tierramarilla.com/ | verificada
+03103,transparencia,descubierta,portales-sitio-03103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU318
+03201,cuenta_publica,descubierta,portales-sitio-03201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munichanaral.cl/cuentas_publicas.html
+03201,obras,descubierta,portales-sitio-03201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munichanaral.cl/cartera_proyectos.html
+03201,sitio,verificada,portales-sitio-03201,knowledge/territorio/portales/evidencia-portadas.json,03201 | https://www.munichanaral.cl | verificada
+03201,transparencia,descubierta,portales-sitio-03201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munichanaral.cl/transparencia/index.html
+03202,sitio,descubierta,portales-sitio-03202,knowledge/territorio/portales/evidencia-portadas.json,03202 | https://www.imda.cl | redirección robots fuera de dominio HTTPS
+03301,sitio,descubierta,portales-sitio-03301,knowledge/territorio/portales/evidencia-portadas.json,03301 | https://www.vallenar.cl | redirección robots fuera de dominio HTTPS
+03302,sitio,descubierta,portales-sitio-03302,knowledge/territorio/portales/evidencia-portadas.json,03302 | https://www.munialtodelcarmen.cl | SSLError
+03303,sitio,verificada,portales-sitio-03303,knowledge/territorio/portales/evidencia-portadas.json,03303 | https://imfreirina.cl/ | verificada
+03303,transparencia,descubierta,portales-sitio-03303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU092
+03304,obras,descubierta,portales-sitio-03304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://imhuasco.cl/direcciones-y-departamentos/departamento-de-obras-municipales-dom/
+03304,sitio,verificada,portales-sitio-03304,knowledge/territorio/portales/evidencia-portadas.json,03304 | https://imhuasco.cl/ | verificada
+03304,transparencia,descubierta,portales-sitio-03304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU108
+04101,sitio,descubierta,portales-sitio-04101,knowledge/territorio/portales/evidencia-portadas.json,04101 | https://www.laserena.cl | robots respondió HTML
+04102,sitio,verificada,portales-sitio-04102,knowledge/territorio/portales/evidencia-portadas.json,04102 | https://www.municoquimbo.cl | verificada
+04103,obras,descubierta,portales-sitio-04103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.andacollochile.cl/obras
+04103,sitio,verificada,portales-sitio-04103,knowledge/territorio/portales/evidencia-portadas.json,04103 | https://www.andacollochile.cl | verificada
+04103,transparencia,descubierta,portales-sitio-04103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU007
+04104,sitio,descubierta,portales-sitio-04104,knowledge/territorio/portales/evidencia-portadas.json,04104 | https://www.munilahiguera.cl | SSLError
+04105,obras,descubierta,portales-sitio-04105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipaihuano.cl/direccion-de-obras-municipales-articulo-direcciones-1688702577.html
+04105,sitio,verificada,portales-sitio-04105,knowledge/territorio/portales/evidencia-portadas.json,04105 | https://www.munipaihuano.cl | verificada
+04105,transparencia,descubierta,portales-sitio-04105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU195
+04106,sitio,descubierta,portales-sitio-04106,knowledge/territorio/portales/evidencia-portadas.json,04106 | https://www.municipalidadvicuna.cl | redirección fuera de dominio HTTPS
+04201,sitio,restringida,portales-sitio-04201,knowledge/territorio/portales/evidencia-portadas.json,04201 | https://www.municipalidadillapel.cl | desafío de acceso
+04202,cuenta_publica,descubierta,portales-sitio-04202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://canela.cl/municipalidad/cuenta-publica/
+04202,obras,descubierta,portales-sitio-04202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://canela.cl/tramites/certificados-dom/
+04202,sitio,verificada,portales-sitio-04202,knowledge/territorio/portales/evidencia-portadas.json,04202 | https://canela.cl/ | verificada
+04202,transparencia,descubierta,portales-sitio-04202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU026
+04203,obras,descubierta,portales-sitio-04203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munilosvilos.cl/?page_id=45413
+04203,remuneraciones,descubierta,portales-los-vilos-escala-indice,knowledge/territorio/portales/evidencia-muestras.json,"indice | Enlace de portada «Remuneraciones», vista por escala | https://www.munilosvilos.cl/?page_id=45434"
+04203,remuneraciones,descubierta,portales-sitio-04203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munilosvilos.cl/?page_id=45434
+04203,sitio,verificada,portales-sitio-04203,knowledge/territorio/portales/evidencia-portadas.json,04203 | https://www.munilosvilos.cl | verificada
+04204,obras,descubierta,portales-sitio-04204,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://salamanca.cl/direccion-obras
+04204,sitio,verificada,portales-sitio-04204,knowledge/territorio/portales/evidencia-portadas.json,04204 | https://salamanca.cl/ | verificada
+04204,transparencia,descubierta,portales-sitio-04204,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU279
+04301,sitio,descubierta,portales-sitio-04301,knowledge/territorio/portales/evidencia-portadas.json,04301 | https://www.municipalidadovalle.cl | identidad no comprobada
+04302,obras,descubierta,portales-sitio-04302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municombarbala.cl/direccion-de-obras-municipales-dom/
+04302,sitio,verificada,portales-sitio-04302,knowledge/territorio/portales/evidencia-portadas.json,04302 | https://www.municombarbala.cl | verificada
+04302,transparencia,descubierta,portales-sitio-04302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU060
+04303,obras,descubierta,portales-sitio-04303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munimontepatria.cl/web/index.php/direcciones-municipales/direccion-de-obras
+04303,sitio,verificada,portales-sitio-04303,knowledge/territorio/portales/evidencia-portadas.json,04303 | https://munimontepatria.cl/web/ | verificada
+04303,transparencia,descubierta,portales-sitio-04303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munimontepatria.cl/web/index.php/direcciones-municipales/direccion-de-transparencia
+04304,compras,descubierta,portales-sitio-04304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipunitaqui.cl/departamento-de-adquisiciones/
+04304,cuenta_publica,descubierta,portales-sitio-04304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipunitaqui.cl/cuenta-publica-2024
+04304,obras,descubierta,portales-sitio-04304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipunitaqui.cl/direccion-de-obras-municipales/
+04304,sitio,verificada,portales-sitio-04304,knowledge/territorio/portales/evidencia-portadas.json,04304 | https://www.munipunitaqui.cl | verificada
+04305,sitio,descubierta,portales-sitio-04305,knowledge/territorio/portales/evidencia-portadas.json,04305 | https://www.riohurtado.cl | SSLError
+05101,sitio,verificada,portales-sitio-05101,knowledge/territorio/portales/evidencia-portadas.json,05101 | https://municipalidaddevalparaiso.cl/ | verificada
+05101,transparencia,descubierta,portales-sitio-05101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU332
+05102,sitio,descubierta,portales-sitio-05102,knowledge/territorio/portales/evidencia-portadas.json,05102 | https://www.municipalidadcasablanca.cl | SSLError
+05103,obras,descubierta,portales-sitio-05103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.concon.cl/obras
+05103,sitio,verificada,portales-sitio-05103,knowledge/territorio/portales/evidencia-portadas.json,05103 | https://www.concon.cl | verificada
+05103,transparencia,descubierta,portales-sitio-05103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.concon.cl/transparencia
+05104,sitio,descubierta,portales-sitio-05104,knowledge/territorio/portales/evidencia-portadas.json,05104 | https://www.munijf.cl | identidad no comprobada
+05105,obras,descubierta,portales-sitio-05105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipuchuncavi.cl/obras.php
+05105,sitio,verificada,portales-sitio-05105,knowledge/territorio/portales/evidencia-portadas.json,05105 | https://www.munipuchuncavi.cl | verificada
+05107,actos,descubierta,portales-sitio-05107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniquintero.cl/index.php/decretos-alcaldicios/
+05107,obras,descubierta,portales-sitio-05107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniquintero.cl/index.php/direccion-de-obras-municipales/
+05107,sitio,verificada,portales-sitio-05107,knowledge/territorio/portales/evidencia-portadas.json,05107 | https://www.muniquintero.cl | verificada
+05107,transparencia,descubierta,portales-sitio-05107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniquintero.cl/index.php/transparencia-y-atencion-de-usuarios-2022/
+05109,actos,descubierta,portales-sitio-05109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivina.cl/publicacion-de-decretos-alcaldicios/
+05109,compras,descubierta,portales-sitio-05109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivina.cl/licitaciones/
+05109,cuenta_publica,descubierta,portales-sitio-05109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivina.cl/cuenta-publica/
+05109,obras,descubierta,portales-sitio-05109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivina.cl/direccion-de-obras/
+05109,sitio,verificada,portales-sitio-05109,knowledge/territorio/portales/evidencia-portadas.json,05109 | https://www.munivina.cl | verificada
+05109,transparencia,descubierta,portales-sitio-05109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU340
+05201,sitio,descubierta,portales-sitio-05201,knowledge/territorio/portales/evidencia-portadas.json,05201 | https://www.rapanui.net | identidad no comprobada
+05301,cuenta_publica,descubierta,portales-andes-cuenta-2011,knowledge/territorio/portales/evidencia-muestras.json,"documento | Cuenta pública 2011, portada y primeras 5 páginas | https://www.losandes.cl/download/cuenta-publica-2011/"
+05301,cuenta_publica,descubierta,portales-sitio-05301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.losandes.cl/cuentas-publicas-municipales/
+05301,cuenta_publica,muestra reproducida,portales-andes-cuenta-2024,knowledge/territorio/portales/evidencia-muestras.json,"documento | P. 47, línea de informes trimestrales de ejecución y acciones de control de la gestión. PDF de tamaño declarado ~18 MB | https://www.losandes.cl/cuenta/cuenta_publica_2024.pdf"
+05301,cuenta_publica,verificada,portales-andes-cuentas-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Índice de Cuentas Públicas Municipales y enlaces con año | https://www.losandes.cl/cuentas-publicas-municipales/
+05301,obras,descubierta,portales-sitio-05301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.losandes.cl/direccion-obras-municipal/
+05301,sitio,verificada,portales-sitio-05301,knowledge/territorio/portales/evidencia-portadas.json,05301 | https://www.losandes.cl | verificada
+05301,transparencia,descubierta,portales-sitio-05301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU152
+05302,sitio,restringida,portales-sitio-05302,knowledge/territorio/portales/evidencia-portadas.json,05302 | https://www.municallelarga.cl | desafío de acceso
+05303,cuenta_publica,descubierta,portales-sitio-05303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munirinconada.cl/cuenta-publica-2025/
+05303,sitio,verificada,portales-sitio-05303,knowledge/territorio/portales/evidencia-portadas.json,05303 | https://munirinconada.cl/ | verificada
+05304,sitio,descubierta,portales-sitio-05304,knowledge/territorio/portales/evidencia-portadas.json,05304 | https://www.munisanesteban.cl | identidad no comprobada
+05401,sitio,descubierta,portales-sitio-05401,knowledge/territorio/portales/evidencia-portadas.json,05401 | https://www.comunadelaligua.cl | redirección robots fuera de dominio HTTPS
+05402,actos,descubierta,portales-sitio-05402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipiocabildo.cl/actas-de-concejo/
+05402,cuenta_publica,descubierta,portales-sitio-05402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipiocabildo.cl/municipalidad/cuenta-publica/
+05402,sitio,verificada,portales-sitio-05402,knowledge/territorio/portales/evidencia-portadas.json,05402 | https://municipiocabildo.cl/ | verificada
+05403,actos,descubierta,portales-sitio-05403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipapudo.cl/municipalidad/accesos-directos/actas-de-concejo
+05403,cuenta_publica,descubierta,portales-sitio-05403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipapudo.cl/municipalidad/accesos-directos/cuentas-publicas
+05403,sitio,verificada,portales-sitio-05403,knowledge/territorio/portales/evidencia-portadas.json,05403 | https://www.munipapudo.cl | verificada
+05403,transparencia,descubierta,portales-sitio-05403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU202
+05404,compras,descubierta,portales-sitio-05404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipetorca.cl/docs/licitaciones-publicas/
+05404,cuenta_publica,descubierta,portales-sitio-05404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipetorca.cl/cuentas-publicas/
+05404,sitio,verificada,portales-sitio-05404,knowledge/territorio/portales/evidencia-portadas.json,05404 | https://munipetorca.cl/ | verificada
+05404,transparencia,descubierta,portales-sitio-05404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU215
+05405,cuenta_publica,descubierta,portales-zapallar-cuentas-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Tarjetas de descarga por año | https://www.munizapallar.cl/cuenta-publica
+05405,sitio,descubierta,portales-sitio-05405,knowledge/territorio/portales/evidencia-portadas.json,05405 | https://www.munizapallar.cl | límite de tamaño
+05501,compras,descubierta,portales-sitio-05501,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.quillota.cl/pages/p/compras-publicas
+05501,cuenta_publica,descubierta,portales-sitio-05501,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://quillota.cl/public/cuenta2025/
+05501,sitio,verificada,portales-sitio-05501,knowledge/territorio/portales/evidencia-portadas.json,05501 | https://www.quillota.cl | verificada
+05501,transparencia,descubierta,portales-sitio-05501,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU253
+05502,sitio,descubierta,portales-sitio-05502,knowledge/territorio/portales/evidencia-portadas.json,05502 | https://www.lacalera.cl | SSLError
+05503,obras,descubierta,portales-sitio-05503,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://hijuelas.cl/pagina-en-construccion/
+05503,sitio,verificada,portales-sitio-05503,knowledge/territorio/portales/evidencia-portadas.json,05503 | https://hijuelas.cl/ | verificada
+05503,transparencia,descubierta,portales-sitio-05503,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU102
+05504,sitio,descubierta,portales-sitio-05504,knowledge/territorio/portales/evidencia-portadas.json,05504 | https://www.lacruz.cl | SSLCertVerificationError
+05506,sitio,descubierta,portales-sitio-05506,knowledge/territorio/portales/evidencia-portadas.json,05506 | https://www.muninogales.cl | identidad no comprobada
+05601,actos,descubierta,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/municipalidad/concejo-civil/guia-de-uso-actas-cosoc.html
+05601,compras,descubierta,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/Home
+05601,cuenta_publica,descubierta,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/municipalidad/cuenta-publica.html
+05601,obras,descubierta,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/unidades-municipales/obras/departamento-de-permisos-de-edificacion.html
+05601,presupuesto,descubierta,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/unidades-municipales/secpla/planificacion-del-presupuesto-municipal.html
+05601,sitio,verificada,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,05601 | https://www.sanantonio.cl | verificada
+05601,transparencia,descubierta,portales-sitio-05601,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/unidades-municipales/secretaria/oficina-de-transparencia.html
+05602,sitio,restringida,portales-sitio-05602,knowledge/territorio/portales/evidencia-portadas.json,05602 | https://www.munialgarrobo.cl | desafío de acceso
+05603,sitio,descubierta,portales-sitio-05603,knowledge/territorio/portales/evidencia-portadas.json,05603 | https://www.municipalidadcartagena.cl | SSLCertVerificationError
+05604,cuenta_publica,descubierta,portales-sitio-05604,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.elquisco.cl/cuentas-publicas
+05604,obras,descubierta,portales-sitio-05604,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.elquisco.cl/direccion-de-obras-municipales
+05604,sitio,verificada,portales-sitio-05604,knowledge/territorio/portales/evidencia-portadas.json,05604 | https://www.elquisco.cl | verificada
+05605,cuenta_publica,descubierta,portales-sitio-05605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://eltabo.cl/cuentas-publicas
+05605,obras,descubierta,portales-sitio-05605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://eltabo.cl/direccion-de-obras-municipales/
+05605,sitio,verificada,portales-sitio-05605,knowledge/territorio/portales/evidencia-portadas.json,05605 | https://eltabo.cl/ | verificada
+05605,transparencia,descubierta,portales-sitio-05605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://eltabo.cl/oficina-de-transparencia/
+05606,obras,descubierta,portales-sitio-05606,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://santodomingo.cl/direccion-de-obras/
+05606,sitio,verificada,portales-sitio-05606,knowledge/territorio/portales/evidencia-portadas.json,05606 | https://santodomingo.cl/ | verificada
+05606,transparencia,descubierta,portales-sitio-05606,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU309
+05701,sitio,descubierta,portales-sitio-05701,knowledge/territorio/portales/evidencia-portadas.json,05701 | https://www.munisanfelipe.cl | límite de tamaño
+05702,sitio,descubierta,portales-sitio-05702,knowledge/territorio/portales/evidencia-portadas.json,05702 | https://www.municatemu.cl | identidad no comprobada
+05703,sitio,descubierta,portales-sitio-05703,knowledge/territorio/portales/evidencia-portadas.json,05703 | https://www.munllayllay.cl | identidad no comprobada
+05704,sitio,restringida,portales-sitio-05704,knowledge/territorio/portales/evidencia-portadas.json,05704 | https://www.impanquehue.cl | pausa robots superior al límite operativo
+05705,sitio,descubierta,portales-sitio-05705,knowledge/territorio/portales/evidencia-portadas.json,05705 | https://www.putaendo.cl | identidad no comprobada
+05706,sitio,verificada,portales-sitio-05706,knowledge/territorio/portales/evidencia-portadas.json,05706 | https://www.imsantamaria.cl | verificada
+05801,sitio,descubierta,portales-sitio-05801,knowledge/territorio/portales/evidencia-portadas.json,05801 | https://www.quilpue.cl | redirección robots fuera de dominio HTTPS
+05802,sitio,descubierta,portales-sitio-05802,knowledge/territorio/portales/evidencia-portadas.json,05802 | https://www.limache.cl | SSLError
+05803,sitio,descubierta,portales-sitio-05803,knowledge/territorio/portales/evidencia-portadas.json,05803 | https://www.muniolmue.cl | identidad no comprobada
+05804,actos,descubierta,portales-sitio-05804,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munivillalemana.gob.cl/oficinas/secretaria-municipal/actas-de-concejos/
+05804,cuenta_publica,descubierta,portales-sitio-05804,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munivillalemana.gob.cl/cuenta-publica/
+05804,obras,descubierta,portales-sitio-05804,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munivillalemana.gob.cl/oficinas/direccion-de-obras-municipales/
+05804,sitio,verificada,portales-sitio-05804,knowledge/territorio/portales/evidencia-portadas.json,05804 | https://munivillalemana.gob.cl/ | verificada
+05804,transparencia,descubierta,portales-sitio-05804,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU338
+06101,sitio,descubierta,portales-sitio-06101,knowledge/territorio/portales/evidencia-portadas.json,06101 | https://munirancagua.gob.cl/ | identidad no comprobada
+06102,sitio,verificada,portales-sitio-06102,knowledge/territorio/portales/evidencia-portadas.json,06102 | https://www.municipalidaddecodegua.cl | verificada
+06102,transparencia,descubierta,portales-sitio-06102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU051
+06103,sitio,descubierta,portales-sitio-06103,knowledge/territorio/portales/evidencia-portadas.json,06103 | https://www.municoinco.cl | redirección robots fuera de dominio HTTPS
+06104,obras,descubierta,portales-sitio-06104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.coltauco.cl/rsp/vistamuni3.php?id=13
+06104,sitio,verificada,portales-sitio-06104,knowledge/territorio/portales/evidencia-portadas.json,06104 | https://www.coltauco.cl/rsp/index.php | verificada
+06104,transparencia,descubierta,portales-sitio-06104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU059
+06105,cuenta_publica,descubierta,portales-sitio-06105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mdonihue.cl/municipalidad/cuenta-publica
+06105,obras,descubierta,portales-sitio-06105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://domenlinea.minvu.cl/
+06105,sitio,verificada,portales-sitio-06105,knowledge/territorio/portales/evidencia-portadas.json,06105 | https://www.mdonihue.cl | verificada
+06105,transparencia,descubierta,portales-sitio-06105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU081
+06106,sitio,verificada,portales-sitio-06106,knowledge/territorio/portales/evidencia-portadas.json,06106 | https://www.municipalidadgraneros.cl | verificada
+06106,transparencia,descubierta,portales-sitio-06106,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU100
+06107,actos,descubierta,portales-sitio-06107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munilascabras.cl/concejo/
+06107,compras,descubierta,portales-sitio-06107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/
+06107,cuenta_publica,descubierta,portales-sitio-06107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munilascabras.cl/cuenta-publica/
+06107,obras,descubierta,portales-sitio-06107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munilascabras.cl/direcciones/obras-municipales/
+06107,sitio,verificada,portales-sitio-06107,knowledge/territorio/portales/evidencia-portadas.json,06107 | https://munilascabras.cl/ | verificada
+06107,transparencia,descubierta,portales-sitio-06107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU134
+06108,sitio,descubierta,portales-sitio-06108,knowledge/territorio/portales/evidencia-portadas.json,06108 | https://www.machali.cl | identidad no comprobada
+06109,cuenta_publica,descubierta,portales-sitio-06109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munimalloa.cl/portal/cuentas-publicas/
+06109,obras,descubierta,portales-sitio-06109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munimalloa.cl/portal/obras/
+06109,sitio,verificada,portales-sitio-06109,knowledge/territorio/portales/evidencia-portadas.json,06109 | https://www.munimalloa.cl | verificada
+06109,transparencia,descubierta,portales-sitio-06109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU164
+06110,sitio,verificada,portales-sitio-06110,knowledge/territorio/portales/evidencia-portadas.json,06110 | https://www.mostazal.cl | verificada
+06110,transparencia,descubierta,portales-sitio-06110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU176
+06111,compras,descubierta,portales-sitio-06111,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/Home
+06111,cuenta_publica,descubierta,portales-sitio-06111,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniolivar.cl/cuentas-publicas/
+06111,obras,descubierta,portales-sitio-06111,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniolivar.cl/direccion-de-obras/
+06111,sitio,verificada,portales-sitio-06111,knowledge/territorio/portales/evidencia-portadas.json,06111 | https://muniolivar.cl/ | verificada
+06111,transparencia,descubierta,portales-sitio-06111,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniolivar.cl/transparencia/
+06112,sitio,descubierta,portales-sitio-06112,knowledge/territorio/portales/evidencia-portadas.json,06112 | https://www.mpeumo.cl | SSLCertVerificationError
+06113,sitio,descubierta,portales-sitio-06113,knowledge/territorio/portales/evidencia-portadas.json,06113 | https://www.pichidegua.cl | robots respondió HTML
+06114,obras,descubierta,portales-sitio-06114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.quintadetilcoco.cl/direccion-de-obras-municipales/
+06114,sitio,verificada,portales-sitio-06114,knowledge/territorio/portales/evidencia-portadas.json,06114 | https://www.quintadetilcoco.cl | verificada
+06114,transparencia,descubierta,portales-sitio-06114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU256
+06115,cuenta_publica,descubierta,portales-sitio-06115,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadrengo.cl/municipalidad/cuenta-publica
+06115,obras,descubierta,portales-sitio-06115,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadrengo.cl/tramites-y-servicios/tramites-municipales/direccion-de-obras
+06115,sitio,verificada,portales-sitio-06115,knowledge/territorio/portales/evidencia-portadas.json,06115 | https://www.municipalidadrengo.cl | verificada
+06115,transparencia,descubierta,portales-sitio-06115,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadrengo.cl/transparencia
+06116,actos,descubierta,portales-sitio-06116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://requinoa.cl/Web/menu/actas-municipales
+06116,cuenta_publica,descubierta,portales-sitio-06116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://requinoa.cl/Web/menu/cuenta-publica
+06116,obras,descubierta,portales-sitio-06116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://requinoa.cl/Web/menu/direccion-de-obras
+06116,sitio,verificada,portales-sitio-06116,knowledge/territorio/portales/evidencia-portadas.json,06116 | https://requinoa.cl/ | verificada
+06116,transparencia,descubierta,portales-sitio-06116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU267
+06117,sitio,descubierta,portales-sitio-06117,knowledge/territorio/portales/evidencia-portadas.json,06117 | https://www.municipalidadsanvicente.cl | robots respondió HTML
+06201,cuenta_publica,descubierta,portales-sitio-06201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://pichilemu.cl/municipalidad/transparencia/
+06201,sitio,verificada,portales-sitio-06201,knowledge/territorio/portales/evidencia-portadas.json,06201 | https://pichilemu.cl/ | verificada
+06201,transferencias,descubierta,portales-sitio-06201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://pichilemu.cl/publicaciones/manual-corporativo-subvenciones-municipales/
+06201,transparencia,descubierta,portales-sitio-06201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU219
+06202,sitio,verificada,portales-sitio-06202,knowledge/territorio/portales/evidencia-portadas.json,06202 | https://munilaestrella.cl/ | verificada
+06202,transparencia,descubierta,portales-sitio-06202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU119
+06203,cuenta_publica,descubierta,portales-sitio-06203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://litueche.cl/cuentas-publicas/
+06203,obras,descubierta,portales-sitio-06203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://litueche.cl/obras/
+06203,sitio,verificada,portales-sitio-06203,knowledge/territorio/portales/evidencia-portadas.json,06203 | https://litueche.cl/ | verificada
+06204,sitio,descubierta,portales-sitio-06204,knowledge/territorio/portales/evidencia-portadas.json,06204 | https://www.marchigue.cl | límite de tamaño
+06205,sitio,descubierta,portales-sitio-06205,knowledge/territorio/portales/evidencia-portadas.json,06205 | https://www.muninavidad.cl | robots respondió HTML
+06206,actos,descubierta,portales-sitio-06206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.comunaparedones.cl/index.php/descargas/actas-concejo233
+06206,compras,descubierta,portales-sitio-06206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.comunaparedones.cl/index.php/descargas/licitaciones
+06206,cuenta_publica,descubierta,portales-sitio-06206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.comunaparedones.cl/index.php/municipalidad/video-cuenta-publica-2020
+06206,sitio,verificada,portales-sitio-06206,knowledge/territorio/portales/evidencia-portadas.json,06206 | https://www.comunaparedones.cl | verificada
+06206,transparencia,descubierta,portales-sitio-06206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.comunaparedones.cl/index.php/descargas/transparencia-historica
+06301,actos,descubierta,portales-sitio-06301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsanfernando.cl/actas-de-concejo/
+06301,cuenta_publica,descubierta,portales-sitio-06301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsanfernando.cl/cuentas-publicas/
+06301,obras,descubierta,portales-sitio-06301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsanfernando.cl/direccion-de-obras-municipales/
+06301,sitio,verificada,portales-sitio-06301,knowledge/territorio/portales/evidencia-portadas.json,06301 | https://municipalidadsanfernando.cl/ | verificada
+06301,transparencia,descubierta,portales-sitio-06301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU287
+06302,actos,descubierta,portales-sitio-06302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadchepica.cl/jc/index.php/projects/actas-de-concejo
+06302,cuenta_publica,descubierta,portales-sitio-06302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadchepica.cl/jc/index.php/home/homepage-1
+06302,obras,descubierta,portales-sitio-06302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadchepica.cl/jc/index.php/home/homepage-3/municipalidad/direccion-de-obras
+06302,sitio,verificada,portales-sitio-06302,knowledge/territorio/portales/evidencia-portadas.json,06302 | https://www.municipalidadchepica.cl/jc/ | verificada
+06303,sitio,restringida,portales-sitio-06303,knowledge/territorio/portales/evidencia-portadas.json,06303 | https://www.municipalidadchimbarongo.cl | desafío de acceso
+06304,sitio,caída,portales-sitio-06304,knowledge/territorio/portales/evidencia-portadas.json,06304 | https://www.municipalidaddelolol.cl | HTTP 500
+06305,sitio,descubierta,portales-sitio-06305,knowledge/territorio/portales/evidencia-portadas.json,06305 | https://www.municipalidadnancagua.cl | SSLError
+06306,sitio,descubierta,portales-sitio-06306,knowledge/territorio/portales/evidencia-portadas.json,06306 | https://www.munipalmilla.cl | identidad no comprobada
+06307,compras,descubierta,portales-sitio-06307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniperalillo.cl/informaciones/licitaciones-y-concursos-publicos/
+06307,cuenta_publica,descubierta,portales-sitio-06307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniperalillo.cl/informaciones/cuentas-publicas/
+06307,obras,descubierta,portales-sitio-06307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniperalillo.cl/direcciones-municipales/direccion-de-obras-municipal/
+06307,sitio,verificada,portales-sitio-06307,knowledge/territorio/portales/evidencia-portadas.json,06307 | https://www.muniperalillo.cl | verificada
+06307,transparencia,descubierta,portales-sitio-06307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU213
+06308,sitio,descubierta,portales-sitio-06308,knowledge/territorio/portales/evidencia-portadas.json,06308 | https://www.municipalidadplacilla.cl | redirección fuera de dominio HTTPS
+06309,sitio,verificada,portales-sitio-06309,knowledge/territorio/portales/evidencia-portadas.json,06309 | https://munipumanque.cl/ | verificada
+06309,transparencia,descubierta,portales-sitio-06309,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU237
+06310,sitio,descubierta,portales-sitio-06310,knowledge/territorio/portales/evidencia-portadas.json,06310 | https://www.municipalidadsantacruz.cl | timeout
+07101,obras,descubierta,portales-sitio-07101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.talca.cl/?page_id=9193
+07101,sitio,verificada,portales-sitio-07101,knowledge/territorio/portales/evidencia-portadas.json,07101 | https://www.talca.cl | verificada
+07102,compras,descubierta,portales-sitio-07102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/
+07102,sitio,verificada,portales-sitio-07102,knowledge/territorio/portales/evidencia-portadas.json,07102 | https://www.constitucion.cl/sitio/ | verificada
+07102,transparencia,descubierta,portales-sitio-07102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU064
+07103,sitio,descubierta,portales-sitio-07103,knowledge/territorio/portales/evidencia-portadas.json,07103 | https://www.curepto.cl | redirección fuera de dominio HTTPS
+07104,obras,descubierta,portales-sitio-07104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://empedrado.cl/faq-preguntas-frecuentes/
+07104,sitio,verificada,portales-sitio-07104,knowledge/territorio/portales/evidencia-portadas.json,07104 | https://empedrado.cl/ | verificada
+07104,transparencia,descubierta,portales-sitio-07104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU087
+07105,sitio,descubierta,portales-sitio-07105,knowledge/territorio/portales/evidencia-portadas.json,07105 | https://www.comunademaule.cl | identidad no comprobada
+07106,sitio,descubierta,portales-sitio-07106,knowledge/territorio/portales/evidencia-portadas.json,07106 | https://www.pelarco.cl/ | redirección fuera de dominio HTTPS
+07107,sitio,descubierta,portales-sitio-07107,knowledge/territorio/portales/evidencia-portadas.json,07107 | https://www.mpencahue.cl | identidad no comprobada
+07108,actos,descubierta,portales-sitio-07108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/actas-ordinarias/
+07108,compras,descubierta,portales-sitio-07108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/departamento-de-administracion-y-adquisiciones/
+07108,obras,descubierta,portales-sitio-07108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/direccion-de-obras-municipales/
+07108,remuneraciones,descubierta,portales-sitio-07108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://rioclaro.cl/departamento-de-remuneraciones/
+07108,sitio,verificada,portales-sitio-07108,knowledge/territorio/portales/evidencia-portadas.json,07108 | https://rioclaro.cl/ | verificada
+07108,transparencia,descubierta,portales-sitio-07108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU271
+07109,actos,descubierta,portales-sitio-07109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanclemente.cl/index.php/actas-consejo-comunal-de-seguridad-publica-ccsp/
+07109,cuenta_publica,descubierta,portales-sitio-07109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanclemente.cl/index.php/cuenta-publica/
+07109,sitio,verificada,portales-sitio-07109,knowledge/territorio/portales/evidencia-portadas.json,07109 | https://www.sanclemente.cl | verificada
+07109,transparencia,descubierta,portales-sitio-07109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU283
+07110,actos,descubierta,portales-sitio-07110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munisanrafael.cl/?page_id=369
+07110,sitio,verificada,portales-sitio-07110,knowledge/territorio/portales/evidencia-portadas.json,07110 | https://munisanrafael.cl/ | verificada
+07110,transparencia,verificada,portales-san-rafael-transparencia-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Índice Gobierno Transparente; sección 11 de información presupuestaria | https://munisanrafael.cl/Ley-de-transparencia-2014/2014/index.html
+07201,sitio,descubierta,portales-sitio-07201,knowledge/territorio/portales/evidencia-portadas.json,07201 | https://www.cauquenes.cl | SSLError
+07202,sitio,descubierta,portales-sitio-07202,knowledge/territorio/portales/evidencia-portadas.json,07202 | https://www.chanco.cl | SSLError
+07203,obras,descubierta,portales-sitio-07203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipelluhue.cl/direccion-de-obras-municipales-2/
+07203,sitio,verificada,portales-sitio-07203,knowledge/territorio/portales/evidencia-portadas.json,07203 | https://munipelluhue.cl/ | verificada
+07203,transparencia,descubierta,portales-sitio-07203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU207
+07301,actos,descubierta,portales-sitio-07301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://actas.municurico.cl/
+07301,sitio,verificada,portales-sitio-07301,knowledge/territorio/portales/evidencia-portadas.json,07301 | https://www.curico.cl/home/ | verificada
+07301,transparencia,descubierta,portales-sitio-07301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU078
+07302,obras,descubierta,portales-sitio-07302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.hualane.cl/direcciones/direccion-de-obras/
+07302,sitio,verificada,portales-sitio-07302,knowledge/territorio/portales/evidencia-portadas.json,07302 | https://www.hualane.cl | verificada
+07303,actos,descubierta,portales-sitio-07303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://mlicanten.cl/actas-del-concejo/
+07303,cuenta_publica,descubierta,portales-sitio-07303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://mlicanten.cl/cuenta-publica/
+07303,obras,descubierta,portales-sitio-07303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://mlicanten.cl/direccion-de-obras/
+07303,sitio,verificada,portales-sitio-07303,knowledge/territorio/portales/evidencia-portadas.json,07303 | https://mlicanten.cl/ | verificada
+07303,transparencia,descubierta,portales-sitio-07303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU138
+07304,actos,descubierta,portales-sitio-07304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://web2.molina.cl/elementor-2983/
+07304,obras,descubierta,portales-sitio-07304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://web2.molina.cl/molina/direccion-de-obras-municipales/
+07304,sitio,verificada,portales-sitio-07304,knowledge/territorio/portales/evidencia-portadas.json,07304 | https://web2.molina.cl/ | verificada
+07304,transparencia,descubierta,portales-sitio-07304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU174
+07305,actos,descubierta,portales-sitio-07305,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munirauco.cl/pages/decretos.html
+07305,sitio,verificada,portales-sitio-07305,knowledge/territorio/portales/evidencia-portadas.json,07305 | https://www.munirauco.cl | verificada
+07306,sitio,descubierta,portales-sitio-07306,knowledge/territorio/portales/evidencia-portadas.json,07306 | https://www.muniromeral.cl | identidad no comprobada
+07307,obras,descubierta,portales-sitio-07307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sagradafamilia.cl/direccion-de-obras-municipales/
+07307,presupuesto,descubierta,portales-sitio-07307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sagradafamilia.cl/presentacion-del-presupuesto-municipal-2027-ante-el-consejo-comunal-de-la-sociedad-civil/
+07307,sitio,verificada,portales-sitio-07307,knowledge/territorio/portales/evidencia-portadas.json,07307 | https://www.sagradafamilia.cl | verificada
+07308,cuenta_publica,descubierta,portales-sitio-07308,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.teno.cl/portal2/cuentas-publicas/
+07308,obras,descubierta,portales-sitio-07308,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.teno.cl/portal2/municipalidad-de-teno/direccion-de-obras-municipales/
+07308,sitio,verificada,portales-sitio-07308,knowledge/territorio/portales/evidencia-portadas.json,07308 | https://www.teno.cl/portal2/ | verificada
+07308,transparencia,descubierta,portales-sitio-07308,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU316
+07309,actos,descubierta,portales-sitio-07309,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivichuquen.cl/actas-concejo-municipales/
+07309,compras,descubierta,portales-sitio-07309,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivichuquen.cl/adquisiciones/
+07309,obras,descubierta,portales-sitio-07309,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivichuquen.cl/direccion-de-obras-municipales/
+07309,sitio,verificada,portales-sitio-07309,knowledge/territorio/portales/evidencia-portadas.json,07309 | https://www.munivichuquen.cl | verificada
+07401,sitio,descubierta,portales-sitio-07401,knowledge/territorio/portales/evidencia-portadas.json,07401 | https://www.munilinares.cl | robots respondió HTML
+07402,compras,descubierta,portales-sitio-07402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcolbun.cl/adquisiciones/
+07402,cuenta_publica,descubierta,portales-sitio-07402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcolbun.cl/cuenta-publica/
+07402,obras,descubierta,portales-sitio-07402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcolbun.cl/direccion-de-obras/
+07402,sitio,verificada,portales-sitio-07402,knowledge/territorio/portales/evidencia-portadas.json,07402 | https://municipalidadcolbun.cl/ | verificada
+07403,sitio,descubierta,portales-sitio-07403,knowledge/territorio/portales/evidencia-portadas.json,07403 | https://www.municipalidadlongavi.cl | identidad no comprobada
+07404,actos,descubierta,portales-sitio-07404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://parral.cl/actasdelconcejo/
+07404,cuenta_publica,descubierta,portales-sitio-07404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.parral.cl/cuentaspublicas/
+07404,sitio,verificada,portales-sitio-07404,knowledge/territorio/portales/evidencia-portadas.json,07404 | https://www.parral.cl | verificada
+07404,transparencia,descubierta,portales-sitio-07404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU204
+07405,sitio,descubierta,portales-sitio-07405,knowledge/territorio/portales/evidencia-portadas.json,07405 | https://www.retiro.cl | SSLError
+07406,cuenta_publica,descubierta,portales-sitio-07406,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://imsanjavier.cl/cuenta-publica/
+07406,obras,descubierta,portales-sitio-07406,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://imsanjavier.cl/direccion-de-obras/
+07406,sitio,verificada,portales-sitio-07406,knowledge/territorio/portales/evidencia-portadas.json,07406 | https://imsanjavier.cl/ | verificada
+07407,actos,descubierta,portales-sitio-07407,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://villalegre.cl/actas-concejo/
+07407,cuenta_publica,descubierta,portales-sitio-07407,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://villalegre.cl/cuentas-publicas/
+07407,obras,descubierta,portales-sitio-07407,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://villalegre.cl/direccion-de-obras-municipales/
+07407,sitio,verificada,portales-sitio-07407,knowledge/territorio/portales/evidencia-portadas.json,07407 | https://villalegre.cl/ | verificada
+07407,transparencia,descubierta,portales-sitio-07407,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU337
+07408,sitio,descubierta,portales-sitio-07408,knowledge/territorio/portales/evidencia-portadas.json,07408 | https://www.muniyerbasbuenas.cl | identidad no comprobada
+08101,sitio,verificada,portales-sitio-08101,knowledge/territorio/portales/evidencia-portadas.json,08101 | https://concepcion.cl/ | verificada
+08101,transferencias,descubierta,portales-sitio-08101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://concepcion.cl/subvenciones-municipales/
+08102,sitio,descubierta,portales-sitio-08102,knowledge/territorio/portales/evidencia-portadas.json,08102 | https://www.coronel.cl | identidad no comprobada
+08103,obras,descubierta,portales-sitio-08103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://chiguayante.cl/Chgte/?page_id=45
+08103,sitio,verificada,portales-sitio-08103,knowledge/territorio/portales/evidencia-portadas.json,08103 | https://chiguayante.cl/Chgte/ | verificada
+08103,transparencia,descubierta,portales-sitio-08103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU040
+08104,cuenta_publica,descubierta,portales-sitio-08104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniflorida.cl/cuentas-publicas/
+08104,obras,descubierta,portales-sitio-08104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniflorida.cl/direccion-de-obras/
+08104,sitio,verificada,portales-sitio-08104,knowledge/territorio/portales/evidencia-portadas.json,08104 | https://muniflorida.cl/ | verificada
+08104,transparencia,descubierta,portales-sitio-08104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU090
+08105,compras,descubierta,portales-sitio-08105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munihualqui.cl/departamento-de-adquisiciones-articulo-direcciones-1654788375.html
+08105,obras,descubierta,portales-sitio-08105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munihualqui.cl/direccion-de-obras-municipales-articulo-direcciones-1604978202.html
+08105,sitio,verificada,portales-sitio-08105,knowledge/territorio/portales/evidencia-portadas.json,08105 | https://www.munihualqui.cl | verificada
+08106,sitio,verificada,portales-sitio-08106,knowledge/territorio/portales/evidencia-portadas.json,08106 | https://lota.cl/ | verificada
+08106,transparencia,descubierta,portales-sitio-08106,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | http://www.lotatransparente.cl/
+08107,sitio,descubierta,portales-sitio-08107,knowledge/territorio/portales/evidencia-portadas.json,08107 | https://www.penco.cl | SSLError
+08108,sitio,descubierta,portales-sitio-08108,knowledge/territorio/portales/evidencia-portadas.json,08108 | https://www.sanpedrodelapaz.cl | timeout
+08109,sitio,verificada,portales-sitio-08109,knowledge/territorio/portales/evidencia-portadas.json,08109 | https://santajuana.cl/ | verificada
+08109,transparencia,descubierta,portales-sitio-08109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU306
+08110,actos,descubierta,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.talcahuano.cl/municipalidad/documentos-de-interes/acta-de-traspaso
+08110,cuenta_publica,descubierta,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.talcahuano.cl/municipalidad/documentos-de-interes/cuenta-publica
+08110,obras,descubierta,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.talcahuano.cl/municipalidad/reparticiones-municipales/obras-municipales
+08110,presupuesto,descubierta,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.talcahuano.cl/municipalidad/documentos-de-interes/presupuesto-2026
+08110,sitio,verificada,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,08110 | https://www.talcahuano.cl | verificada
+08110,transferencias,descubierta,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.talcahuano.cl/centro-de-servicios/apoyo-social/subvenciones-municipales
+08110,transparencia,descubierta,portales-sitio-08110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU313
+08111,sitio,descubierta,portales-sitio-08111,knowledge/territorio/portales/evidencia-portadas.json,08111 | https://www.tome.cl | SSLError
+08112,sitio,descubierta,portales-sitio-08112,knowledge/territorio/portales/evidencia-portadas.json,08112 | https://www.hualpenciudad.cl | timeout
+08201,obras,descubierta,portales-sitio-08201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lebu.cl/municipalidad/direccion-de-obras-municipales/
+08201,sitio,verificada,portales-sitio-08201,knowledge/territorio/portales/evidencia-portadas.json,08201 | https://lebu.cl/ | verificada
+08201,transparencia,descubierta,portales-sitio-08201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU137
+08202,compras,descubierta,portales-sitio-08202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | http://www.mercadopublico.cl/
+08202,cuenta_publica,descubierta,portales-sitio-08202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniarauco.cl/cuentas-publicas-2019-2023/
+08202,sitio,verificada,portales-sitio-08202,knowledge/territorio/portales/evidencia-portadas.json,08202 | https://muniarauco.cl/ | verificada
+08202,transparencia,descubierta,portales-sitio-08202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU011
+08203,compras,descubierta,portales-sitio-08203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/Home
+08203,cuenta_publica,descubierta,portales-sitio-08203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municanete.cl/v2/revistas_cuentas_publicas/
+08203,obras,descubierta,portales-sitio-08203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municanete.cl/v2/tramitesObras/
+08203,sitio,verificada,portales-sitio-08203,knowledge/territorio/portales/evidencia-portadas.json,08203 | https://municanete.cl/v2/ | verificada
+08204,sitio,verificada,portales-sitio-08204,knowledge/territorio/portales/evidencia-portadas.json,08204 | https://www.contulmo.cl | verificada
+08205,sitio,caída,portales-sitio-08205,knowledge/territorio/portales/evidencia-portadas.json,08205 | https://www.curanilahue.cl | gaierror
+08206,sitio,descubierta,portales-sitio-08206,knowledge/territorio/portales/evidencia-portadas.json,08206 | https://www.munilosalamos.cl | redirección fuera de dominio HTTPS
+08207,sitio,descubierta,portales-sitio-08207,knowledge/territorio/portales/evidencia-portadas.json,08207 | https://www.munitirua.com | SSLError
+08301,sitio,verificada,portales-sitio-08301,knowledge/territorio/portales/evidencia-portadas.json,08301 | https://www.losangeles.cl | verificada
+08301,transparencia,descubierta,portales-sitio-08301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.losangeles.cl/transparencia-proactiva/
+08302,sitio,descubierta,portales-sitio-08302,knowledge/territorio/portales/evidencia-portadas.json,08302 | https://www.municipalidadantuco.cl | SSLCertVerificationError
+08303,obras,descubierta,portales-sitio-08303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.cabrero.cl/index.php/municipio/direcciones-municipales/direccion-de-obra
+08303,sitio,verificada,portales-sitio-08303,knowledge/territorio/portales/evidencia-portadas.json,08303 | https://www.cabrero.cl | verificada
+08304,sitio,verificada,portales-sitio-08304,knowledge/territorio/portales/evidencia-portadas.json,08304 | https://munilaja.cl/w/ | verificada
+08305,sitio,descubierta,portales-sitio-08305,knowledge/territorio/portales/evidencia-portadas.json,08305 | https://www.munimulchen.cl | identidad no comprobada
+08306,sitio,descubierta,portales-sitio-08306,knowledge/territorio/portales/evidencia-portadas.json,08306 | https://www.nacimiento.cl | identidad no comprobada
+08307,obras,descubierta,portales-sitio-08307,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muninegrete.cl/direccion-de-obras-municipales/
+08307,sitio,verificada,portales-sitio-08307,knowledge/territorio/portales/evidencia-portadas.json,08307 | https://www.muninegrete.cl | verificada
+08308,sitio,descubierta,portales-sitio-08308,knowledge/territorio/portales/evidencia-portadas.json,08308 | https://www.municipalidadquilaco.cl | límite de redirecciones
+08309,sitio,verificada,portales-sitio-08309,knowledge/territorio/portales/evidencia-portadas.json,08309 | https://municipalidadquilleco.cl/ | verificada
+08309,transparencia,descubierta,portales-sitio-08309,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadquilleco.cl/transparencia/
+08310,compras,descubierta,portales-sitio-08310,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsanrosendo.cl/municipio/administracion-y-finanzas/adquisiciones-e-inventarios/
+08310,obras,descubierta,portales-sitio-08310,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsanrosendo.cl/municipio/dom/
+08310,sitio,verificada,portales-sitio-08310,knowledge/territorio/portales/evidencia-portadas.json,08310 | https://municipalidadsanrosendo.cl/ | verificada
+08310,transparencia,descubierta,portales-sitio-08310,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU302
+08311,obras,descubierta,portales-sitio-08311,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.santabarbara.cl/municipalidad/unidades/obras/
+08311,sitio,verificada,portales-sitio-08311,knowledge/territorio/portales/evidencia-portadas.json,08311 | https://www.santabarbara.cl | verificada
+08311,transparencia,descubierta,portales-sitio-08311,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.santabarbara.cl/municipalidad/transparencia-municipal/
+08312,compras,descubierta,portales-sitio-08312,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadtucapel.cl/departamentos/contratos
+08312,sitio,verificada,portales-sitio-08312,knowledge/territorio/portales/evidencia-portadas.json,08312 | https://www.municipalidadtucapel.cl | verificada
+08312,transferencias,descubierta,portales-sitio-08312,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadtucapel.cl/subvenciones/municipales
+08312,transparencia,descubierta,portales-sitio-08312,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | http://www.munitucapel.cl/transparencia/secciones.php
+08313,cuenta_publica,descubierta,portales-sitio-08313,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://yumbel.cl/instrumento-de-gestion/
+08313,obras,descubierta,portales-sitio-08313,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://yumbel.cl/direccion-de-obras/
+08313,sitio,verificada,portales-sitio-08313,knowledge/territorio/portales/evidencia-portadas.json,08313 | https://yumbel.cl/ | verificada
+08314,obras,descubierta,portales-sitio-08314,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munialtobiobio.cl/municipio/registro-de-recepcion-y-permisos-de-edificacion/
+08314,sitio,verificada,portales-sitio-08314,knowledge/territorio/portales/evidencia-portadas.json,08314 | https://munialtobiobio.cl/ | verificada
+08314,transparencia,descubierta,portales-sitio-08314,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munialtobiobio.cl/municipio/transparencia/
+09101,sitio,verificada,portales-sitio-09101,knowledge/territorio/portales/evidencia-portadas.json,09101 | https://www.temuco.cl | verificada
+09102,sitio,verificada,portales-sitio-09102,knowledge/territorio/portales/evidencia-portadas.json,09102 | https://web.carahue.cl/ | verificada
+09102,transparencia,descubierta,portales-sitio-09102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/web/guest/directorio-de-organismos-regulados?org=MU028
+09103,sitio,descubierta,portales-sitio-09103,knowledge/territorio/portales/evidencia-portadas.json,09103 | https://www.municunco.cl | SSLError
+09104,sitio,descubierta,portales-sitio-09104,knowledge/territorio/portales/evidencia-portadas.json,09104 | https://www.curarrehue.cl | SSLError
+09105,sitio,restringida,portales-sitio-09105,knowledge/territorio/portales/evidencia-portadas.json,09105 | https://www.munifreire.cl | desafío de acceso
+09106,sitio,restringida,portales-sitio-09106,knowledge/territorio/portales/evidencia-portadas.json,09106 | https://www.galvarinochile.cl | desafío de acceso
+09107,sitio,descubierta,portales-sitio-09107,knowledge/territorio/portales/evidencia-portadas.json,09107 | https://www.municipalidadgorbea.cl | redirección fuera de dominio HTTPS
+09108,actos,descubierta,portales-sitio-09108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munilautaro.cl/actas-del-concejo-municipal/
+09108,actos,verificada,portales-lautaro-actas-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Repositorio de actas del Concejo y enlaces | https://munilautaro.cl/actas-del-concejo-municipal/
+09108,obras,descubierta,portales-sitio-09108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munilautaro.cl/direccion-de-obras-municipales/
+09108,sitio,verificada,portales-sitio-09108,knowledge/territorio/portales/evidencia-portadas.json,09108 | https://munilautaro.cl/ | verificada
+09108,transparencia,descubierta,portales-sitio-09108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU136
+09109,sitio,descubierta,portales-sitio-09109,knowledge/territorio/portales/evidencia-portadas.json,09109 | https://www.municipalidaddeloncoche.cl | identidad no comprobada
+09110,sitio,verificada,portales-sitio-09110,knowledge/territorio/portales/evidencia-portadas.json,09110 | https://municipalidadmelipeuco.cl/ | verificada
+09110,transparencia,descubierta,portales-sitio-09110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU172
+09111,sitio,descubierta,portales-sitio-09111,knowledge/territorio/portales/evidencia-portadas.json,09111 | https://www.nuevaimperial.cl | identidad no comprobada
+09112,sitio,descubierta,portales-sitio-09112,knowledge/territorio/portales/evidencia-portadas.json,09112 | https://www.padrelascasas.cl | identidad no comprobada
+09113,sitio,descubierta,portales-sitio-09113,knowledge/territorio/portales/evidencia-portadas.json,09113 | https://www.perquenco.cl | SSLError
+09114,compras,descubierta,portales-sitio-09114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/
+09114,cuenta_publica,descubierta,portales-sitio-09114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://mpitrufquen.cl/cuenta-publica
+09114,obras,descubierta,portales-sitio-09114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://dom-en-linea.minvu.cl/
+09114,sitio,verificada,portales-sitio-09114,knowledge/territorio/portales/evidencia-portadas.json,09114 | https://mpitrufquen.cl/?desde=www | verificada
+09114,transparencia,descubierta,portales-sitio-09114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU222
+09115,sitio,caída,portales-sitio-09115,knowledge/territorio/portales/evidencia-portadas.json,09115 | https://www.municipalidadpucon.cl | gaierror
+09116,sitio,descubierta,portales-sitio-09116,knowledge/territorio/portales/evidencia-portadas.json,09116 | https://www.munisaavedra.cl | SSLError
+09117,sitio,descubierta,portales-sitio-09117,knowledge/territorio/portales/evidencia-portadas.json,09117 | https://www.muniteodoro.cl | redirección fuera de dominio HTTPS
+09118,sitio,descubierta,portales-sitio-09118,knowledge/territorio/portales/evidencia-portadas.json,09118 | https://www.tolten.cl | SSLError
+09119,obras,descubierta,portales-sitio-09119,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.vilcun.cl/web/direccion-de-obras-municipales/
+09119,sitio,verificada,portales-sitio-09119,knowledge/territorio/portales/evidencia-portadas.json,09119 | https://www.vilcun.cl/web/ | verificada
+09119,transparencia,descubierta,portales-sitio-09119,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU336
+09120,compras,descubierta,portales-sitio-09120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivillarrica.cl/aviso-de-licitaciones/
+09120,cuenta_publica,descubierta,portales-sitio-09120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivillarrica.cl/cuenta-publica-2017/
+09120,obras,descubierta,portales-sitio-09120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munivillarrica.cl/direccion-de-obras-municipales-2/
+09120,sitio,verificada,portales-sitio-09120,knowledge/territorio/portales/evidencia-portadas.json,09120 | https://www.munivillarrica.cl | verificada
+09120,transparencia,descubierta,portales-sitio-09120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU339
+09121,sitio,descubierta,portales-sitio-09121,knowledge/territorio/portales/evidencia-portadas.json,09121 | https://www.municholchol.cl | identidad no comprobada
+09201,sitio,descubierta,portales-sitio-09201,knowledge/territorio/portales/evidencia-portadas.json,09201 | https://www.angol.cl | SSLError
+09202,actos,descubierta,portales-sitio-09202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcollipulli.cl/actas-de-concejo-municipal/
+09202,cuenta_publica,descubierta,portales-sitio-09202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcollipulli.cl/cuentas-publicas/
+09202,obras,descubierta,portales-sitio-09202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcollipulli.cl/departamentos/direccion-de-obras/
+09202,sitio,verificada,portales-sitio-09202,knowledge/territorio/portales/evidencia-portadas.json,09202 | https://municipalidadcollipulli.cl/ | verificada
+09202,transparencia,descubierta,portales-sitio-09202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU058
+09203,sitio,restringida,portales-sitio-09203,knowledge/territorio/portales/evidencia-portadas.json,09203 | https://www.mcuracautin.cl | robots HTTP 403
+09204,sitio,descubierta,portales-sitio-09204,knowledge/territorio/portales/evidencia-portadas.json,09204 | https://www.muniercilla.cl | SSLError
+09205,compras,descubierta,portales-sitio-09205,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mlonquimay.cl/web/departamentos-2/adquisiciones-2/
+09205,sitio,verificada,portales-sitio-09205,knowledge/territorio/portales/evidencia-portadas.json,09205 | https://www.mlonquimay.cl/web/ | verificada
+09205,transparencia,descubierta,portales-sitio-09205,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU150
+09206,sitio,restringida,portales-sitio-09206,knowledge/territorio/portales/evidencia-portadas.json,09206 | https://www.munilossauces.com | desafío de acceso
+09207,obras,descubierta,portales-sitio-09207,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munilumaco.cl/index.php/departamentos-municipales/direccion-de-obras
+09207,sitio,verificada,portales-sitio-09207,knowledge/territorio/portales/evidencia-portadas.json,09207 | https://www.munilumaco.cl | verificada
+09208,compras,descubierta,portales-sitio-09208,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/departamento-de-adquisiciones/
+09208,cuenta_publica,descubierta,portales-sitio-09208,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/transparencia/cuentas-publicas/
+09208,obras,descubierta,portales-sitio-09208,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/direccion-de-obras-municipales/
+09208,sitio,verificada,portales-sitio-09208,knowledge/territorio/portales/evidencia-portadas.json,09208 | https://munipuren.cl/ | verificada
+09208,transparencia,descubierta,portales-sitio-09208,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuren.cl/transparencia-y-gestion-documental/
+09209,obras,descubierta,portales-sitio-09209,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadrenaico.cl/direccion-de-obras-municipales/
+09209,sitio,verificada,portales-sitio-09209,knowledge/territorio/portales/evidencia-portadas.json,09209 | https://municipalidadrenaico.cl/ | verificada
+09210,obras,descubierta,portales-sitio-09210,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://mtraiguen.cl/direccion-de-obras/
+09210,sitio,verificada,portales-sitio-09210,knowledge/territorio/portales/evidencia-portadas.json,09210 | https://mtraiguen.cl/ | verificada
+09211,sitio,restringida,portales-sitio-09211,knowledge/territorio/portales/evidencia-portadas.json,09211 | https://www.victoriachile.cl | desafío de acceso
+10101,sitio,restringida,portales-sitio-10101,knowledge/territorio/portales/evidencia-portadas.json,10101 | https://www.puertomontt.cl | desafío de acceso
+10102,cuenta_publica,descubierta,portales-sitio-10102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadcalbuco.cl/?page_id=56470
+10102,sitio,verificada,portales-sitio-10102,knowledge/territorio/portales/evidencia-portadas.json,10102 | https://www.municipalidadcalbuco.cl | verificada
+10102,transparencia,descubierta,portales-sitio-10102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU020
+10103,obras,descubierta,portales-sitio-10103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://domenlinea.minvu.cl/
+10103,sitio,verificada,portales-sitio-10103,knowledge/territorio/portales/evidencia-portadas.json,10103 | https://municochamo.cl/ | verificada
+10103,transparencia,descubierta,portales-sitio-10103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU049
+10104,sitio,restringida,portales-sitio-10104,knowledge/territorio/portales/evidencia-portadas.json,10104 | https://www.munifresia.cl | desafío de acceso
+10105,cuenta_publica,descubierta,portales-sitio-10105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munifrutillar.cl/municipalidad-2/cuentas-publicas/
+10105,obras,descubierta,portales-sitio-10105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munifrutillar.cl/departamentos/direccion-obras-municipales-dom/
+10105,sitio,verificada,portales-sitio-10105,knowledge/territorio/portales/evidencia-portadas.json,10105 | https://munifrutillar.cl/ | verificada
+10105,transparencia,descubierta,portales-sitio-10105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU094
+10106,sitio,descubierta,portales-sitio-10106,knowledge/territorio/portales/evidencia-portadas.json,10106 | https://www.muermos.cl | identidad no comprobada
+10107,sitio,descubierta,portales-sitio-10107,knowledge/territorio/portales/evidencia-portadas.json,10107 | https://www.munillanquihue.cl | redirección fuera de dominio HTTPS
+10108,sitio,descubierta,portales-sitio-10108,knowledge/territorio/portales/evidencia-portadas.json,10108 | https://www.munimaullin.cl | SSLError
+10109,sitio,descubierta,portales-sitio-10109,knowledge/territorio/portales/evidencia-portadas.json,10109 | https://www.ptovaras.cl | SSLError
+10201,sitio,descubierta,portales-sitio-10201,knowledge/territorio/portales/evidencia-portadas.json,10201 | https://www.castromunicipio.cl | redirección robots fuera de dominio HTTPS
+10202,sitio,descubierta,portales-sitio-10202,knowledge/territorio/portales/evidencia-portadas.json,10202 | https://www.muniancud.cl | identidad no comprobada
+10203,cuenta_publica,descubierta,portales-sitio-10203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadchonchi.cl/web/documentos/cuenta-publica/
+10203,obras,descubierta,portales-sitio-10203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadchonchi.cl/web/municipio/obras-municipales/
+10203,sitio,verificada,portales-sitio-10203,knowledge/territorio/portales/evidencia-portadas.json,10203 | https://municipalidadchonchi.cl/web/ | verificada
+10203,transparencia,descubierta,portales-sitio-10203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU046
+10204,sitio,verificada,portales-sitio-10204,knowledge/territorio/portales/evidencia-portadas.json,10204 | https://curacodevelez.cl/web/ | verificada
+10204,transparencia,descubierta,portales-sitio-10204,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU074
+10205,cuenta_publica,descubierta,portales-sitio-10205,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munidalcahue.cl/municipalidad/cuenta-publica/
+10205,obras,descubierta,portales-sitio-10205,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munidalcahue.cl/servicios-al-vecino/guia-de-tramites/
+10205,sitio,verificada,portales-sitio-10205,knowledge/territorio/portales/evidencia-portadas.json,10205 | https://www.munidalcahue.cl | verificada
+10205,transparencia,descubierta,portales-sitio-10205,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU079
+10206,actos,descubierta,portales-sitio-10206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuqueldon.cl/acuerdos-y-actas/
+10206,compras,descubierta,portales-sitio-10206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuqueldon.cl/municipio/licitaciones-publicas/
+10206,cuenta_publica,descubierta,portales-sitio-10206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuqueldon.cl/municipio/cuentas-publicas/
+10206,obras,descubierta,portales-sitio-10206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuqueldon.cl/oficinas-municipales/
+10206,sitio,verificada,portales-sitio-10206,knowledge/territorio/portales/evidencia-portadas.json,10206 | https://munipuqueldon.cl/ | verificada
+10206,transparencia,descubierta,portales-sitio-10206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU240
+10207,compras,descubierta,portales-sitio-10207,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniqueilen.cl/direcciones/administracion-y-finanzas/oficina-de-adquisiciones-e-inventario/
+10207,cuenta_publica,descubierta,portales-sitio-10207,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniqueilen.cl/cuentas-publicas/
+10207,obras,descubierta,portales-sitio-10207,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniqueilen.cl/direcciones/dom/
+10207,sitio,verificada,portales-sitio-10207,knowledge/territorio/portales/evidencia-portadas.json,10207 | https://muniqueilen.cl/ | verificada
+10207,transparencia,descubierta,portales-sitio-10207,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU246
+10208,actos,descubierta,portales-sitio-10208,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniquellon.cl/decretos-municipales/
+10208,sitio,verificada,portales-sitio-10208,knowledge/territorio/portales/evidencia-portadas.json,10208 | https://muniquellon.cl/ | verificada
+10209,actos,descubierta,portales-sitio-10209,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniquemchi.cl/decretos-alcaldicios/
+10209,cuenta_publica,descubierta,portales-sitio-10209,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniquemchi.cl/cuenta-publica/
+10209,obras,descubierta,portales-sitio-10209,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniquemchi.cl/direccion-de-obras/
+10209,sitio,verificada,portales-sitio-10209,knowledge/territorio/portales/evidencia-portadas.json,10209 | https://www.muniquemchi.cl | verificada
+10209,transparencia,descubierta,portales-sitio-10209,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MA069
+10210,sitio,descubierta,portales-sitio-10210,knowledge/territorio/portales/evidencia-portadas.json,10210 | https://www.municipalidadquinchao.cl | SSLError
+10301,sitio,descubierta,portales-sitio-10301,knowledge/territorio/portales/evidencia-portadas.json,10301 | https://www.imo.cl | identidad no comprobada
+10302,cuenta_publica,descubierta,portales-sitio-10302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuertoctay.cl/img/logo-cuenta-publica.jpg
+10302,obras,descubierta,portales-sitio-10302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munipuertoctay.cl/direccion-de-obras.html
+10302,sitio,verificada,portales-sitio-10302,knowledge/territorio/portales/evidencia-portadas.json,10302 | https://munipuertoctay.cl/ | verificada
+10302,transparencia,descubierta,portales-sitio-10302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU235
+10303,cuenta_publica,descubierta,portales-sitio-10303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.purranque.cl/municipalidad/cuenta-publica
+10303,obras,descubierta,portales-sitio-10303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.purranque.cl/dom-en-linea
+10303,sitio,verificada,portales-sitio-10303,knowledge/territorio/portales/evidencia-portadas.json,10303 | https://www.purranque.cl | verificada
+10303,transparencia,descubierta,portales-sitio-10303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://purranque.cl/transparencia-historico/web/
+10304,cuenta_publica,descubierta,portales-sitio-10304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidaddepuyehue.cl/cuentas-publicas/
+10304,obras,descubierta,portales-sitio-10304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidaddepuyehue.cl/departamento-de-obras-municipales/
+10304,sitio,verificada,portales-sitio-10304,knowledge/territorio/portales/evidencia-portadas.json,10304 | https://municipalidaddepuyehue.cl/ | verificada
+10304,transparencia,descubierta,portales-sitio-10304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU245
+10305,sitio,caída,portales-sitio-10305,knowledge/territorio/portales/evidencia-portadas.json,10305 | https://www.rionegrochile.cl | gaierror
+10306,obras,descubierta,portales-sitio-10306,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://sanjuandelacosta.cl/dom/
+10306,sitio,verificada,portales-sitio-10306,knowledge/territorio/portales/evidencia-portadas.json,10306 | https://sanjuandelacosta.cl/ | verificada
+10307,sitio,descubierta,portales-sitio-10307,knowledge/territorio/portales/evidencia-portadas.json,10307 | https://www.municipalidadsanpablo.cl | límite de tamaño
+10401,sitio,restringida,portales-sitio-10401,knowledge/territorio/portales/evidencia-portadas.json,10401 | https://www.municipalidadchaiten.cl | robots HTTP 403
+10402,sitio,verificada,portales-sitio-10402,knowledge/territorio/portales/evidencia-portadas.json,10402 | https://www.futaleufu.cl | verificada
+10403,compras,descubierta,portales-sitio-10403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadhualaihue.cl/adquisiciones/
+10403,cuenta_publica,descubierta,portales-sitio-10403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadhualaihue.cl/cuenta-publica-gestion-2019/
+10403,obras,descubierta,portales-sitio-10403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadhualaihue.cl/departamento-de-obras/
+10403,sitio,verificada,portales-sitio-10403,knowledge/territorio/portales/evidencia-portadas.json,10403 | https://municipalidadhualaihue.cl/ | verificada
+10403,transparencia,descubierta,portales-sitio-10403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadhualaihue.cl/transparencia-2/
+10404,cuenta_publica,descubierta,portales-sitio-10404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadpalena.cl/pages/cuenta-publica-2019/
+10404,sitio,verificada,portales-sitio-10404,knowledge/territorio/portales/evidencia-portadas.json,10404 | https://municipalidadpalena.cl/ | verificada
+10404,transparencia,descubierta,portales-sitio-10404,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadpalena.cl/transparencia/
+11101,sitio,descubierta,portales-sitio-11101,knowledge/territorio/portales/evidencia-portadas.json,11101 | https://www.coyhaique.cl | redirección fuera de dominio HTTPS
+11102,sitio,verificada,portales-sitio-11102,knowledge/territorio/portales/evidencia-portadas.json,11102 | https://comunalagoverde.cl/ | verificada
+11102,transparencia,descubierta,portales-sitio-11102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU129
+11201,sitio,descubierta,portales-sitio-11201,knowledge/territorio/portales/evidencia-portadas.json,11201 | https://www.puertoaysen.cl | redirección robots fuera de dominio HTTPS
+11202,sitio,descubierta,portales-sitio-11202,knowledge/territorio/portales/evidencia-portadas.json,11202 | https://www.municipalidadcisnes.cl | SSLError
+11203,cuenta_publica,descubierta,portales-sitio-11203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniguaitecas.cl/pages/cuenta-publica-gestion-ano-2025-municipalidad-de-guaitecas/
+11203,sitio,verificada,portales-sitio-11203,knowledge/territorio/portales/evidencia-portadas.json,11203 | https://muniguaitecas.cl/ | verificada
+11203,transparencia,descubierta,portales-sitio-11203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniguaitecas.cl/transparencia/
+11301,sitio,verificada,portales-sitio-11301,knowledge/territorio/portales/evidencia-portadas.json,11301 | https://municochrane.cl/ | verificada
+11302,compras,descubierta,portales-sitio-11302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/Home
+11302,cuenta_publica,descubierta,portales-sitio-11302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadohiggins.cl/cuenta-publica/
+11302,sitio,verificada,portales-sitio-11302,knowledge/territorio/portales/evidencia-portadas.json,11302 | https://www.municipalidadohiggins.cl | verificada
+11302,transparencia,descubierta,portales-sitio-11302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU187
+11303,sitio,restringida,portales-sitio-11303,knowledge/territorio/portales/evidencia-portadas.json,11303 | https://www.tortel.cl | HTTP 403
+11401,sitio,descubierta,portales-sitio-11401,knowledge/territorio/portales/evidencia-portadas.json,11401 | https://www.chilechico.cl | SSLError
+11402,sitio,verificada,portales-sitio-11402,knowledge/territorio/portales/evidencia-portadas.json,11402 | https://rioibanez.cl/ | verificada
+11402,transparencia,descubierta,portales-sitio-11402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://rioibanez.cl/category/transparencia/
+12101,sitio,descubierta,portales-sitio-12101,knowledge/territorio/portales/evidencia-portadas.json,12101 | https://www.puntaarenas.cl | robots respondió HTML
+12102,sitio,descubierta,portales-sitio-12102,knowledge/territorio/portales/evidencia-portadas.json,12102 | https://www.mlagunablanca.cl/ | SSLCertVerificationError
+12103,remuneraciones,verificada,portales-rio-verde-escala-indice,knowledge/territorio/portales/evidencia-muestras.json,"indice | Selector de período, escala municipal; crédito a Applicatta en el portal | https://rioverde.cl/transparencia_activa/index.php?action=plantillas_selec_fecha&ig=88"
+12103,sitio,descubierta,portales-sitio-12103,knowledge/territorio/portales/evidencia-portadas.json,12103 | https://www.rioverde.cl/ | identidad no comprobada
+12103,transparencia,verificada,portales-rio-verde-transparencia-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Portada temática; crédito explícito a Applicatta | https://www.rioverde.cl/transparencia_activa/
+12104,sitio,verificada,portales-sitio-12104,knowledge/territorio/portales/evidencia-portadas.json,12104 | https://sangregorio.cl/ | verificada
+12104,transparencia,descubierta,portales-sitio-12104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU288
+12201,sitio,descubierta,portales-sitio-12201,knowledge/territorio/portales/evidencia-portadas.json,12201 | https://www.imcabodehornos.cl | SSLCertVerificationError
+12301,obras,descubierta,portales-sitio-12301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniporvenir.cl/direccion-de-obras-municipales-2
+12301,sitio,verificada,portales-sitio-12301,knowledge/territorio/portales/evidencia-portadas.json,12301 | https://www.muniporvenir.cl | verificada
+12301,transferencias,descubierta,portales-sitio-12301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniporvenir.cl/segundo-llamado-a-subvenciones-municipales-2026-en-porvenir/
+12301,transparencia,descubierta,portales-sitio-12301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniporvenir.cl/oficina-de-informatica-y-transparencia-2/
+12302,sitio,descubierta,portales-sitio-12302,knowledge/territorio/portales/evidencia-portadas.json,12302 | https://www.municipalidaddeprimavera.cl | redirección robots fuera de dominio HTTPS
+12303,sitio,descubierta,portales-sitio-12303,knowledge/territorio/portales/evidencia-portadas.json,12303 | https://www.munitimaukel.cl/ | timeout
+12401,cuenta_publica,descubierta,portales-sitio-12401,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://portal.muninatales.cl/cuenta-publica/
+12401,obras,descubierta,portales-sitio-12401,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://portal.muninatales.cl/direccion-de-obras/
+12401,sitio,verificada,portales-sitio-12401,knowledge/territorio/portales/evidencia-portadas.json,12401 | https://portal.muninatales.cl/ | verificada
+12401,transparencia,descubierta,portales-sitio-12401,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://transparencia.muninatales.cl/web/
+12402,actos,muestra reproducida,portales-torres-ordenanza-562,knowledge/territorio/portales/evidencia-muestras.json,"documento | Tabla de ordenanzas, fila del Decreto 562. Extracto público en HTML, sin cotejar el PDF íntegro | https://www.munitorresdelpaine.cl/ordenanzas-municipales/"
+12402,cuenta_publica,descubierta,portales-sitio-12402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munitorresdelpaine.cl/cuentas-publicas/
+12402,cuenta_publica,descubierta,portales-torres-cuenta-2019,knowledge/territorio/portales/evidencia-muestras.json,"documento | Cuenta Pública 2019, portada y primeras 5 páginas | https://www.munitorresdelpaine.cl/Portal%20TA/Otros%20Antecedentes/CUENTA%20PUBLICA/Cuenta%20Publica%202019.pdf"
+12402,obras,descubierta,portales-sitio-12402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munitorresdelpaine.cl/dom/
+12402,obras,verificada,portales-torres-obras-plan,knowledge/territorio/portales/evidencia-muestras.json,ficha | Publicación técnica del plan seccional; urbanismo y planificación | https://www.munitorresdelpaine.cl/actualizacion-plan-seccional/
+12402,obras,verificada,portales-torres-tres-pasos-obra,knowledge/territorio/portales/evidencia-muestras.json,"publicacion | Comunicado municipal sobre pavimentación de Vialidad, 5,7 km y monto de inversión declarado. Publicación institucional | https://www.munitorresdelpaine.cl/inauguran-nuevo-pavimento-de-sector-tres-pasos/"
+12402,sitio,verificada,portales-sitio-12402,knowledge/territorio/portales/evidencia-portadas.json,12402 | https://www.munitorresdelpaine.cl/ | verificada
+12402,transparencia,descubierta,portales-sitio-12402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU325
+13101,cuenta_publica,descubierta,portales-sitio-13101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://documentos.munistgo.cl/category/cuentas-publicas/
+13101,obras,descubierta,portales-sitio-13101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munistgo.cl/obras
+13101,sitio,verificada,portales-sitio-13101,knowledge/territorio/portales/evidencia-portadas.json,13101 | https://www.munistgo.cl | verificada
+13101,transparencia,descubierta,portales-sitio-13101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU308
+13102,sitio,descubierta,portales-sitio-13102,knowledge/territorio/portales/evidencia-portadas.json,13102 | https://www.mcerrillos.cl | SSLError
+13103,obras,descubierta,portales-sitio-13103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.cerronavia.cl/dom/
+13103,sitio,verificada,portales-sitio-13103,knowledge/territorio/portales/evidencia-portadas.json,13103 | https://www.cerronavia.cl | verificada
+13103,transparencia,descubierta,portales-sitio-13103,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU035
+13104,obras,descubierta,portales-sitio-13104,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://domenlinea.minvu.cl/
+13104,sitio,verificada,portales-sitio-13104,knowledge/territorio/portales/evidencia-portadas.json,13104 | https://conchali.cl/ | verificada
+13105,obras,descubierta,portales-sitio-13105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadelbosque.cl/direcciones/direccion-de-obras-municipales/
+13105,sitio,verificada,portales-sitio-13105,knowledge/territorio/portales/evidencia-portadas.json,13105 | https://www.municipalidadelbosque.cl | verificada
+13106,sitio,descubierta,portales-sitio-13106,knowledge/territorio/portales/evidencia-portadas.json,13106 | https://www.estacioncentral.cl/ | SSLCertVerificationError
+13107,cuenta_publica,descubierta,portales-sitio-13107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://huechuraba.cl/municipalidad/cuenta-publica
+13107,obras,descubierta,portales-sitio-13107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://huechuraba.cl/tramites/obras-municipales
+13107,sitio,verificada,portales-sitio-13107,knowledge/territorio/portales/evidencia-portadas.json,13107 | https://huechuraba.cl/ | verificada
+13107,transparencia,descubierta,portales-sitio-13107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://huechuraba.cl/municipalidad/transparencia
+13108,obras,descubierta,portales-sitio-13108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.independencia.cl/tramites-y-servicios/obras/
+13108,sitio,verificada,portales-sitio-13108,knowledge/territorio/portales/evidencia-portadas.json,13108 | https://www.independencia.cl | verificada
+13108,transparencia,descubierta,portales-sitio-13108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU111
+13109,cuenta_publica,descubierta,portales-sitio-13109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.cisterna.cl/revistas/cuenta-publica
+13109,presupuesto,descubierta,portales-sitio-13109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.cisterna.cl/paginas/presupuesto-municipal-transparente
+13109,sitio,verificada,portales-sitio-13109,knowledge/territorio/portales/evidencia-portadas.json,13109 | https://www.cisterna.cl | verificada
+13109,transparencia,descubierta,portales-sitio-13109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU117
+13110,cuenta_publica,descubierta,portales-sitio-13110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU120/MPC/NPC
+13110,obras,descubierta,portales-sitio-13110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.laflorida.cl/sitio/obras-municipales/
+13110,sitio,verificada,portales-sitio-13110,knowledge/territorio/portales/evidencia-portadas.json,13110 | https://www.laflorida.cl/sitio/ | verificada
+13110,transparencia,descubierta,portales-sitio-13110,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU120
+13111,sitio,restringida,portales-sitio-13111,knowledge/territorio/portales/evidencia-portadas.json,13111 | https://www.municipalidadlagranja.cl | desafío de acceso
+13112,sitio,descubierta,portales-sitio-13112,knowledge/territorio/portales/evidencia-portadas.json,13112 | https://www.pintana.cl | identidad no comprobada
+13113,compras,descubierta,portales-sitio-13113,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lareina.cl/unidad-de-adquisiciones/
+13113,cuenta_publica,descubierta,portales-sitio-13113,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lareina.cl/cuentas-publicas/
+13113,obras,descubierta,portales-sitio-13113,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lareina.cl/direccion-de-obras/
+13113,sitio,verificada,portales-sitio-13113,knowledge/territorio/portales/evidencia-portadas.json,13113 | https://lareina.cl/ | verificada
+13113,transparencia,descubierta,portales-sitio-13113,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU125
+13114,compras,descubierta,portales-sitio-13114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://datos.lascondes.cl/licitaciones
+13114,cuenta_publica,descubierta,portales-sitio-13114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.lascondes.cl/municipalidad/cuenta-publica/
+13114,obras,descubierta,portales-sitio-13114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.lascondes.cl/municipalidad/unidades-municipales/obras-municipales/
+13114,sitio,verificada,portales-sitio-13114,knowledge/territorio/portales/evidencia-portadas.json,13114 | https://www.lascondes.cl | verificada
+13114,transparencia,descubierta,portales-sitio-13114,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU135
+13115,sitio,descubierta,portales-sitio-13115,knowledge/territorio/portales/evidencia-portadas.json,13115 | https://www.lobarnechea.cl | identidad no comprobada
+13116,compras,descubierta,portales-sitio-13116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.loespejo.cl/adquisiciones/
+13116,cuenta_publica,descubierta,portales-sitio-13116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.loespejo.cl/cuenta-publica/
+13116,obras,descubierta,portales-sitio-13116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.loespejo.cl/obras-municipales/
+13116,sitio,verificada,portales-sitio-13116,knowledge/territorio/portales/evidencia-portadas.json,13116 | https://www.loespejo.cl | verificada
+13116,transparencia,descubierta,portales-sitio-13116,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU145
+13117,sitio,descubierta,portales-sitio-13117,knowledge/territorio/portales/evidencia-portadas.json,13117 | https://www.loprado.cl | SSLCertVerificationError
+13118,sitio,descubierta,portales-sitio-13118,knowledge/territorio/portales/evidencia-portadas.json,13118 | https://www.munimacul.cl | identidad no comprobada
+13119,sitio,descubierta,portales-sitio-13119,knowledge/territorio/portales/evidencia-portadas.json,13119 | https://www.municipalidadmaipu.cl | robots respondió HTML
+13120,cuenta_publica,descubierta,portales-sitio-13120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.nunoa.cl/cuentas-publicas/
+13120,obras,descubierta,portales-sitio-13120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.nunoa.cl/direcciones-y-coorporaciones/direccion-de-obras-municipales/
+13120,sitio,verificada,portales-sitio-13120,knowledge/territorio/portales/evidencia-portadas.json,13120 | https://www.nunoa.cl | verificada
+13120,transparencia,descubierta,portales-sitio-13120,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU186
+13121,sitio,descubierta,portales-sitio-13121,knowledge/territorio/portales/evidencia-portadas.json,13121 | https://www.pedroaguirrecerda.cl | redirección fuera de dominio HTTPS
+13122,presupuesto,descubierta,portales-sitio-13122,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU212/PA/PRESASIG
+13122,sitio,verificada,portales-sitio-13122,knowledge/territorio/portales/evidencia-portadas.json,13122 | https://www.penalolen.cl | verificada
+13122,transparencia,descubierta,portales-sitio-13122,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU212
+13123,cuenta_publica,descubierta,portales-sitio-13123,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://providencia.cl/provi/site/artic/20191029/pags/20191029114953.html
+13123,obras,descubierta,portales-sitio-13123,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://providencia.cl/provi/site/artic/20191010/pags/20191010093143.html
+13123,remuneraciones,muestra reproducida,portales-providencia-escala-2015,knowledge/territorio/portales/evidencia-muestras.json,"documento | P. 1, escala de empleados y obreros municipales: sueldo base y asignaciones por grado | https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=NYJ9SrPWGV1PtEP9IsDTRw%3D%3D"
+13123,remuneraciones,verificada,portales-providencia-escala-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Tabla de escalas por vigencia; se consulta solo la primera página | https://transparencia.providencia.cl/Carpeta/VerTabla/22487
+13123,sitio,verificada,portales-sitio-13123,knowledge/territorio/portales/evidencia-portadas.json,13123 | https://providencia.cl/provi/site/edic/base/port/inicio.html | verificada
+13123,transparencia,verificada,portales-providencia-transparencia-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Menú institucional de Transparencia Municipal | https://transparencia.providencia.cl/
+13124,sitio,descubierta,portales-sitio-13124,knowledge/territorio/portales/evidencia-portadas.json,13124 | https://www.mpudahuel.cl | robots respondió HTML
+13125,sitio,restringida,portales-sitio-13125,knowledge/territorio/portales/evidencia-portadas.json,13125 | https://www.muniquilicura.cl | HTTP 403
+13126,sitio,descubierta,portales-sitio-13126,knowledge/territorio/portales/evidencia-portadas.json,13126 | https://www.quintanormal.cl | identidad no comprobada
+13127,compras,descubierta,portales-sitio-13127,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.recoleta.cl/direccion-de-abastecimiento-y-gestion-de-compras-publicas/
+13127,cuenta_publica,descubierta,portales-sitio-13127,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.recoleta.cl/cuentas-publicas/
+13127,obras,descubierta,portales-sitio-13127,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.recoleta.cl/obras-municipales/
+13127,sitio,verificada,portales-sitio-13127,knowledge/territorio/portales/evidencia-portadas.json,13127 | https://www.recoleta.cl | verificada
+13127,transparencia,descubierta,portales-sitio-13127,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | http://www.recoletatransparente.cl/web/
+13128,sitio,descubierta,portales-sitio-13128,knowledge/territorio/portales/evidencia-portadas.json,13128 | https://www.renca.cl | timeout
+13129,sitio,descubierta,portales-sitio-13129,knowledge/territorio/portales/evidencia-portadas.json,13129 | https://www.sanjoaquin.cl | SSLError
+13130,sitio,descubierta,portales-sitio-13130,knowledge/territorio/portales/evidencia-portadas.json,13130 | https://www.sanmiguel.cl | identidad no comprobada
+13131,obras,descubierta,portales-sitio-13131,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadsanramon.cl/oficinas-municipales/direccion-de-obras-municipales/
+13131,sitio,verificada,portales-sitio-13131,knowledge/territorio/portales/evidencia-portadas.json,13131 | https://municipalidadsanramon.cl/ | verificada
+13132,compras,descubierta,portales-sitio-13132,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://tramites.vitacura.cl/licitaciones/
+13132,cuenta_publica,descubierta,portales-sitio-13132,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://vitacura.cl/municipalidad/cuenta-publica
+13132,sitio,verificada,portales-sitio-13132,knowledge/territorio/portales/evidencia-portadas.json,13132 | https://vitacura.cl/ | verificada
+13132,transparencia,descubierta,portales-sitio-13132,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU341
+13201,sitio,verificada,portales-sitio-13201,knowledge/territorio/portales/evidencia-portadas.json,13201 | https://www.mpuentealto.cl | verificada
+13201,transparencia,descubierta,portales-sitio-13201,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://transparencia.mpuentealto.cl/tmunicipal.php
+13202,compras,descubierta,portales-sitio-13202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.pirque.cl/concursos-publicos-y-licitaciones/
+13202,cuenta_publica,descubierta,portales-sitio-13202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.pirque.cl/cuenta-publica/
+13202,obras,descubierta,portales-sitio-13202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.pirque.cl/direccion-de-obras-municipales/
+13202,sitio,verificada,portales-sitio-13202,knowledge/territorio/portales/evidencia-portadas.json,13202 | https://www.pirque.cl | verificada
+13203,cuenta_publica,descubierta,portales-sitio-13203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanjosedemaipo.cl/municipalidad/cuenta-publica/
+13203,obras,descubierta,portales-sitio-13203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanjosedemaipo.cl/direcciones/direccion-de-obras-municipales/
+13203,presupuesto,descubierta,portales-sitio-13203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.sanjosedemaipo.cl/municipalidad/presupuesto-municipal/
+13203,sitio,verificada,portales-sitio-13203,knowledge/territorio/portales/evidencia-portadas.json,13203 | https://www.sanjosedemaipo.cl | verificada
+13203,transparencia,descubierta,portales-sitio-13203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU292
+13301,actos,descubierta,portales-sitio-13301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.colina.cl/decretos-alcaldicio-de-personal/
+13301,cuenta_publica,descubierta,portales-sitio-13301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.colina.cl/cuenta-publica/
+13301,obras,descubierta,portales-sitio-13301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.colina.cl/obras-municipales-dom/
+13301,sitio,verificada,portales-sitio-13301,knowledge/territorio/portales/evidencia-portadas.json,13301 | https://www.colina.cl | verificada
+13301,transferencias,descubierta,portales-sitio-13301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.colina.cl/transferencias-de-fondos-a-otras-municipalidades/
+13301,transparencia,descubierta,portales-sitio-13301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU057
+13302,compras,descubierta,portales-sitio-13302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lampa.cl/centro-documental-municipal/
+13302,cuenta_publica,descubierta,portales-sitio-13302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lampa.cl/municipalidad/cuenta-publica-2025/
+13302,obras,descubierta,portales-sitio-13302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://lampa.cl/municipalidad/direcciones-municipales/direccion-de-obras-municipales/
+13302,sitio,verificada,portales-sitio-13302,knowledge/territorio/portales/evidencia-portadas.json,13302 | https://lampa.cl/ | verificada
+13302,transparencia,descubierta,portales-sitio-13302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU132
+13303,cuenta_publica,descubierta,portales-sitio-13303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munitiltil.cl/cuenta-publica/
+13303,sitio,verificada,portales-sitio-13303,knowledge/territorio/portales/evidencia-portadas.json,13303 | https://munitiltil.cl/ | verificada
+13303,transparencia,descubierta,portales-sitio-13303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU319
+13401,sitio,descubierta,portales-sitio-13401,knowledge/territorio/portales/evidencia-portadas.json,13401 | https://www.sanbernardo.cl | SSLError
+13402,compras,descubierta,portales-sitio-13402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.buin.cl/licitaciones-secpla/
+13402,obras,descubierta,portales-sitio-13402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.buin.cl/direccion-obras-municipales-buin/
+13402,sitio,verificada,portales-sitio-13402,knowledge/territorio/portales/evidencia-portadas.json,13402 | https://www.buin.cl | verificada
+13402,transparencia,descubierta,portales-sitio-13402,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://transparenciahistorico.buin.cl/intranet/transparencia/vista/muestra.asp
+13403,sitio,verificada,portales-sitio-13403,knowledge/territorio/portales/evidencia-portadas.json,13403 | https://www.caleradetango.cl | verificada
+13403,transparencia,descubierta,portales-sitio-13403,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU022
+13404,sitio,restringida,portales-sitio-13404,knowledge/territorio/portales/evidencia-portadas.json,13404 | https://www.paine.cl | robots excluye recurso
+13501,sitio,descubierta,portales-sitio-13501,knowledge/territorio/portales/evidencia-portadas.json,13501 | https://www.melipilla.cl | SSLError
+13502,cuenta_publica,descubierta,portales-sitio-13502,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadalhue.cl/cuentas-publicas/
+13502,obras,descubierta,portales-sitio-13502,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadalhue.cl/direccion-de-obras/
+13502,sitio,verificada,portales-sitio-13502,knowledge/territorio/portales/evidencia-portadas.json,13502 | https://www.municipalidadalhue.cl | verificada
+13502,transparencia,descubierta,portales-sitio-13502,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadalhue.cl/transparencia-municipal/
+13503,compras,descubierta,portales-sitio-13503,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcuracavi.cl/licitaciones-publicas-mercadopublico/
+13503,obras,descubierta,portales-sitio-13503,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadcuracavi.cl/formularios-de-direccion-de-obras-municipales/
+13503,sitio,verificada,portales-sitio-13503,knowledge/territorio/portales/evidencia-portadas.json,13503 | https://municipalidadcuracavi.cl/ | verificada
+13504,actos,descubierta,portales-sitio-13504,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mpinto.cl/actas-de-consejo/
+13504,cuenta_publica,descubierta,portales-sitio-13504,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.mpinto.cl/cuenta-publica-2025/
+13504,sitio,verificada,portales-sitio-13504,knowledge/territorio/portales/evidencia-portadas.json,13504 | https://www.mpinto.cl | verificada
+13504,transparencia,descubierta,portales-sitio-13504,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU167
+13505,sitio,descubierta,portales-sitio-13505,knowledge/territorio/portales/evidencia-portadas.json,13505 | https://www.munisanpedro.cl | redirección fuera de dominio HTTPS
+13601,sitio,descubierta,portales-sitio-13601,knowledge/territorio/portales/evidencia-portadas.json,13601 | https://www.munitalagante.cl | límite de tamaño
+13601,transparencia,verificada,portales-talagante-transparencia-indice,knowledge/territorio/portales/evidencia-muestras.json,"indice | Menú de Transparencia Activa, pie de Applicatta y enlace institucional a Munitalagante | https://transparencia.munitalagante.cl/index.php"
+13602,sitio,descubierta,portales-sitio-13602,knowledge/territorio/portales/evidencia-portadas.json,13602 | https://www.munielmonte.cl | identidad no comprobada
+13603,obras,descubierta,portales-sitio-13603,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.islademaipo.cl/obras/
+13603,sitio,verificada,portales-sitio-13603,knowledge/territorio/portales/evidencia-portadas.json,13603 | https://www.islademaipo.cl | verificada
+13604,sitio,descubierta,portales-sitio-13604,knowledge/territorio/portales/evidencia-portadas.json,13604 | https://www.portal.mph.cl | robots respondió HTML
+13605,actos,descubierta,portales-sitio-13605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta/-/ta/MU211/AR/AREST/52868604
+13605,cuenta_publica,descubierta,portales-sitio-13605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://penaflor.cl/cuenta-publica-de-penaflor/
+13605,obras,descubierta,portales-sitio-13605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://penaflor.cl/direccion-de-obras/
+13605,presupuesto,descubierta,portales-sitio-13605,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://penaflor.cl/presupuesto/
+13605,sitio,verificada,portales-sitio-13605,knowledge/territorio/portales/evidencia-portadas.json,13605 | https://penaflor.cl/ | verificada
+14101,obras,descubierta,portales-sitio-14101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://munivaldivia.cl/direccion-de-obras-municipales/
+14101,obras,descubierta,portales-valdivia-acta-151-obras,knowledge/territorio/portales/evidencia-muestras.json,"documento | P. 12, Acuerdo 151 del Concejo, obras de urbanización Circunvalación Sur, oferta de $397.770.240 IVA incluido y 355 días. Acuerdo de adjudicación | https://www.munivaldivia.cl/doctos/transparencia/concejo/actas/co05052015.pdf"
+14101,obras,descubierta,portales-valdivia-permiso-muestra,knowledge/territorio/portales/evidencia-muestras.json,"documento | Formulario 2-4.1, p. 1, permiso de obra nueva; superficie total 217,5 m² y destino habitacional. Permiso de obra privada | https://www.munivaldivia.cl/doctos/transparencia/dom/obranueva1722024.pdf"
+14101,obras,muestra reproducida,portales-valdivia-convenio-obras,knowledge/territorio/portales/evidencia-muestras.json,"documento | Convenio 2035, pp. 9–10, Plaza Pedro de Valdivia y Plaza Chile. Tope de M$1.713.953 y regla de recepción provisoria | https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf"
+14101,obras,verificada,portales-valdivia-obras-ficha,knowledge/territorio/portales/evidencia-muestras.json,"ficha | Funciones declaradas de la DOM, sin índice de expedientes | https://munivaldivia.cl/direccion-de-obras-municipales/"
+14101,sitio,verificada,portales-sitio-14101,knowledge/territorio/portales/evidencia-portadas.json,14101 | https://munivaldivia.cl/ | verificada
+14101,transparencia,descubierta,portales-sitio-14101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU330
+14102,sitio,verificada,portales-sitio-14102,knowledge/territorio/portales/evidencia-portadas.json,14102 | https://www.municipalidadcorral.cl | verificada
+14103,sitio,descubierta,portales-sitio-14103,knowledge/territorio/portales/evidencia-portadas.json,14103 | https://www.munilanco.cl | SSLError
+14104,sitio,restringida,portales-sitio-14104,knowledge/territorio/portales/evidencia-portadas.json,14104 | https://www.muniloslagos.cl | desafío de acceso
+14105,cuenta_publica,descubierta,portales-sitio-14105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munimafil.cl/cuenta-publica
+14105,sitio,verificada,portales-sitio-14105,knowledge/territorio/portales/evidencia-portadas.json,14105 | https://www.munimafil.cl | verificada
+14105,transparencia,descubierta,portales-sitio-14105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU162
+14106,sitio,descubierta,portales-sitio-14106,knowledge/territorio/portales/evidencia-portadas.json,14106 | https://www.munimariquina.cl | SSLError
+14107,sitio,restringida,portales-sitio-14107,knowledge/territorio/portales/evidencia-portadas.json,14107 | https://www.munipaillaco.cl | desafío de acceso
+14108,obras,descubierta,portales-sitio-14108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municipalidadpanguipulli.cl/domdigital
+14108,sitio,verificada,portales-sitio-14108,knowledge/territorio/portales/evidencia-portadas.json,14108 | https://municipalidadpanguipulli.cl/ | verificada
+14108,transparencia,descubierta,portales-sitio-14108,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU200
+14201,sitio,descubierta,portales-sitio-14201,knowledge/territorio/portales/evidencia-portadas.json,14201 | https://www.munilaunion.cl | ConnectionRefusedError
+14202,compras,descubierta,portales-sitio-14202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munifutrono.cl/direcciones/daf/adquisiciones/
+14202,cuenta_publica,descubierta,portales-sitio-14202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munifutrono.cl/municipio/cuenta-publica-municipal/
+14202,sitio,verificada,portales-sitio-14202,knowledge/territorio/portales/evidencia-portadas.json,14202 | https://www.munifutrono.cl | verificada
+14202,transparencia,descubierta,portales-sitio-14202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU096
+14203,sitio,restringida,portales-sitio-14203,knowledge/territorio/portales/evidencia-portadas.json,14203 | https://www.municipalidadlagoranco.cl | robots HTTP 403
+14204,obras,descubierta,portales-sitio-14204,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://muniriobueno.cl/direccion-de-obras/
+14204,sitio,verificada,portales-sitio-14204,knowledge/territorio/portales/evidencia-portadas.json,14204 | https://muniriobueno.cl/ | verificada
+14204,transparencia,descubierta,portales-sitio-14204,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/web/guest/directorio-de-organismos-regulados?org=MU270
+15101,sitio,verificada,portales-sitio-15101,knowledge/territorio/portales/evidencia-portadas.json,15101 | https://www.muniarica.cl | verificada
+15101,transferencias,descubierta,portales-sitio-15101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniarica.cl/tramites/subvenciones-municipales
+15101,transparencia,descubierta,portales-sitio-15101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU012
+15102,cuenta_publica,descubierta,portales-sitio-15102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municamarones.cl/index.php/cuenta-publica/
+15102,sitio,verificada,portales-sitio-15102,knowledge/territorio/portales/evidencia-portadas.json,15102 | https://municamarones.cl/ | verificada
+15102,transparencia,descubierta,portales-sitio-15102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU024
+15201,sitio,verificada,portales-sitio-15201,knowledge/territorio/portales/evidencia-portadas.json,15201 | https://imputre.cl/ | verificada
+15202,actos,descubierta,portales-general-lagos-decreto-465,knowledge/territorio/portales/evidencia-muestras.json,"documento | Decreto municipal 465, pp. 1–2, manual de cargos y unidades municipales | https://portalvisviri.cl/transparencia/documentos/decretos/2024/DM_465_14-08-24_MANUAL_DE_DESCRIPCION_DE_CARGOS_UNIDADES_MUNICIPALES.pdf"
+15202,actos,verificada,portales-general-lagos-actas-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Selector anual de actas ordinarias y extraordinarias | https://www.portalvisviri.cl/transparencia/actas_concejomunicipal_acceso.html
+15202,cuenta_publica,descubierta,portales-sitio-15202,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://portalvisviri.cl/cuenta_publica_infgestion.html
+15202,sitio,verificada,portales-sitio-15202,knowledge/territorio/portales/evidencia-portadas.json,15202 | https://portalvisviri.cl/ | verificada
+15202,transparencia,verificada,portales-general-lagos-transparencia-indice,knowledge/territorio/portales/evidencia-muestras.json,indice | Menú de la Ley 20.285; la portada declara actualización 14/04/2016 | https://www.portalvisviri.cl/transparencia/
+16101,obras,descubierta,portales-sitio-16101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadchillan.cl/sitio/menu/tramites/edificacion.php
+16101,sitio,verificada,portales-sitio-16101,knowledge/territorio/portales/evidencia-portadas.json,16101 | https://www.municipalidadchillan.cl/sitio/ | verificada
+16101,transparencia,descubierta,portales-sitio-16101,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | http://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU042
+16102,compras,descubierta,portales-sitio-16102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.imb.cl/servicios/licitaciones/
+16102,sitio,verificada,portales-sitio-16102,knowledge/territorio/portales/evidencia-portadas.json,16102 | https://www.imb.cl | verificada
+16102,transparencia,descubierta,portales-sitio-16102,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU015
+16103,sitio,restringida,portales-sitio-16103,knowledge/territorio/portales/evidencia-portadas.json,16103 | https://www.chillanviejo.cl | robots HTTP 403
+16104,sitio,descubierta,portales-sitio-16104,knowledge/territorio/portales/evidencia-portadas.json,16104 | https://www.municipalidadelcarmen.cl | redirección fuera de dominio HTTPS
+16105,obras,descubierta,portales-sitio-16105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.munipemuco.cl/municipalidad/direccion-de-obras/
+16105,sitio,verificada,portales-sitio-16105,knowledge/territorio/portales/evidencia-portadas.json,16105 | https://www.munipemuco.cl | verificada
+16105,transparencia,descubierta,portales-sitio-16105,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU208
+16106,sitio,restringida,portales-sitio-16106,knowledge/territorio/portales/evidencia-portadas.json,16106 | https://www.municipalidaddepinto.cl | robots HTTP 403
+16107,compras,descubierta,portales-sitio-16107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://home.quillon.cl/licitaciones
+16107,cuenta_publica,descubierta,portales-sitio-16107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://home.quillon.cl/documentos/7298/
+16107,obras,descubierta,portales-sitio-16107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://home.quillon.cl/direccion/direccion-de-obras-municipales/
+16107,sitio,verificada,portales-sitio-16107,knowledge/territorio/portales/evidencia-portadas.json,16107 | https://home.quillon.cl/ | verificada
+16107,transparencia,descubierta,portales-sitio-16107,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU252
+16108,sitio,descubierta,portales-sitio-16108,knowledge/territorio/portales/evidencia-portadas.json,16108 | https://www.munisanignacio.cl | SSLError
+16109,cuenta_publica,descubierta,portales-sitio-16109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.yungay.cl/cuentas-publicas-2/
+16109,obras,descubierta,portales-sitio-16109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.yungay.cl/direccion-de-obras/
+16109,sitio,verificada,portales-sitio-16109,knowledge/territorio/portales/evidencia-portadas.json,16109 | https://www.yungay.cl | verificada
+16109,transparencia,descubierta,portales-sitio-16109,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU344
+16201,sitio,descubierta,portales-sitio-16201,knowledge/territorio/portales/evidencia-portadas.json,16201 | https://www.muniquirihue.cl | identidad no comprobada
+16202,sitio,descubierta,portales-sitio-16202,knowledge/territorio/portales/evidencia-portadas.json,16202 | https://www.cobquecura.cl | redirección robots fuera de dominio HTTPS
+16203,obras,descubierta,portales-sitio-16203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municoelemu.cl/direcciones/
+16203,sitio,verificada,portales-sitio-16203,knowledge/territorio/portales/evidencia-portadas.json,16203 | https://www.municoelemu.cl | verificada
+16203,transparencia,descubierta,portales-sitio-16203,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU052
+16204,sitio,restringida,portales-sitio-16204,knowledge/territorio/portales/evidencia-portadas.json,16204 | https://www.munininhue.cl | robots HTTP 401
+16205,sitio,descubierta,portales-sitio-16205,knowledge/territorio/portales/evidencia-portadas.json,16205 | https://www.municipalidaddeportezuelo.cl | redirección fuera de dominio HTTPS
+16206,actos,descubierta,portales-sitio-16206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadranquil.cl/actas.html
+16206,compras,descubierta,portales-sitio-16206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadranquil.cl/arch-adquisiciones.html
+16206,cuenta_publica,descubierta,portales-sitio-16206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidadranquil.cl/cuentas-publicas.html
+16206,sitio,verificada,portales-sitio-16206,knowledge/territorio/portales/evidencia-portadas.json,16206 | https://www.municipalidadranquil.cl | verificada
+16206,transparencia,descubierta,portales-sitio-16206,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU261
+16207,sitio,descubierta,portales-sitio-16207,knowledge/territorio/portales/evidencia-portadas.json,16207 | https://www.trehuaco.com | identidad no comprobada
+16301,sitio,verificada,portales-sitio-16301,knowledge/territorio/portales/evidencia-portadas.json,16301 | https://munisancarlos.cl/ | verificada
+16301,transparencia,descubierta,portales-sitio-16301,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU282
+16302,obras,descubierta,portales-sitio-16302,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://municoihueco.cl/Inicio/direccion-de-obras-municipales/
+16302,sitio,verificada,portales-sitio-16302,knowledge/territorio/portales/evidencia-portadas.json,16302 | https://municoihueco.cl/Inicio/ | verificada
+16303,actos,descubierta,portales-sitio-16303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino sin consulta | https://www.muniniquen.cl/images/zoom/transparente/nuevas/actas.htm
+16303,sitio,verificada,portales-sitio-16303,knowledge/territorio/portales/evidencia-portadas.json,16303 | https://www.muniniquen.cl | verificada
+16303,transparencia,descubierta,portales-sitio-16303,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU185
+16304,sitio,verificada,portales-sitio-16304,knowledge/territorio/portales/evidencia-portadas.json,16304 | https://www.sanfabian.cl | verificada
+16304,transparencia,descubierta,portales-sitio-16304,knowledge/territorio/portales/evidencia-portadas.json,ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/pdtta?codOrganismo=MU285
+16305,sitio,descubierta,portales-sitio-16305,knowledge/territorio/portales/evidencia-portadas.json,16305 | https://www.municipalidadsannicolas.cl | robots respondió HTML

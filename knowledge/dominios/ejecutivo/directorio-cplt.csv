@@ -1,0 +1,399 @@
+codigo_cplt,nombre_cplt,banner_sai_en_portal,banner_ta_en_portal
+AA001,Presidencia de la República,true,true
+AB001,Subsecretaría del Interior,true,true
+AB002,Subsecretaría de Desarrollo Regional y Administrativo (SUBDERE),true,true
+AB003,Agencia Nacional de Inteligencia (ANI),true,false
+AB004,Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED),true,true
+AB005,Servicio de Gobierno Interior,false,true
+AB006,Servicio Electoral (SERVEL),false,true
+AB091,Subsecretaría de Prevención del Delito,true,true
+AB092,Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol (SENDA),true,true
+AB099,Servicio Nacional de Migraciones,true,true
+AB100,Agencia Nacional de Ciberseguridad (ANCI),true,true
+AB101,Servicio de Auditoría Interna de Gobierno (SAIG),false,false
+AC001,Subsecretaría de Relaciones Exteriores,true,true
+AC002,Dirección General de Relaciones Económicas Internacionales (DIRECON),false,true
+AC003,Dirección Nacional de Fronteras y Límites del Estado (DIFROL),true,true
+AC004,Agencia Chilena de Cooperación Internacional para el Desarrollo (AGCID),true,true
+AC005,Instituto Antártico Chileno (INACH),true,true
+AC006,Dirección General de Promoción de Exportaciones,true,true
+AC007,Subsecretaría de Relaciones Económicas Internacionales,true,true
+AD006,Ejército de Chile,true,true
+AD007,Armada de Chile,true,true
+AD008,Fuerza Aérea de Chile (Incluye al Servicio Aerofotogramétrico),true,true
+AD009,Carabineros de Chile,false,false
+AD010,Policía de Investigaciones (PDI),true,true
+AD012,Defensa Civil de Chile,true,false
+AD013,Dirección General de Movilización Nacional (DGMN),true,true
+AD014,Dirección General del Territorio Marítimo y Marina Mercante (DIRECTEMAR),false,false
+AD015,Caja de Previsión de la Defensa Nacional (CAPREDENA),true,true
+AD016,Dirección de Previsión de Carabineros de Chile (DIPRECA),true,true
+AD018,Servicio Aerofotogramétrico FACH (SAF),false,false
+AD019,Servicio Hidrográfico y Oceanográfico de La Armada (SHOA),false,false
+AD020,Dirección General de Aeronáutica Civil (DGAC),true,true
+AD021,Subsecretaría de Defensa,true,true
+AD022,Subsecretaría para las Fuerzas Armadas (SSFFAA),true,true
+AD023,Estado Mayor Conjunto (EMCO),true,true
+AE001,Subsecretaría de Hacienda,true,true
+AE002,Dirección de Presupuestos (DIPRES),true,true
+AE003,Tesorería General de la República (TGR),true,true
+AE004,Dirección Nacional del Servicio Civil,true,true
+AE005,Unidad de Análisis Financiero (UAF),true,true
+AE006,Servicio de Impuestos Internos (SII),false,false
+AE007,Servicio Nacional de Aduanas,true,true
+AE008,Superintendencia de Bancos e Instituciones Financieras (SBIF) derogada por la CMF,false,true
+AE009,Comisión para el Mercado Financiero CMF ex SVS,true,true
+AE011,Dirección de Compras y Contratación Pública (CHILECOMPRA),true,true
+AE012,Superintendencia de Casinos de Juego (SCJ),true,true
+AE013,Administradora de los Tribunales Tributarios y Aduaneros y del Tribunal de Contratación Pública,true,true
+AE032,Comité para la Fijación de Límites a las Tasas de Intercambio (CTDI),true,true
+AE033,Defensoría del Contribuyente,true,true
+AE034,Comisión para la Fijación de Remuneraciones,false,false
+AF001,Subsecretaría General de La Presidencia (SEGPRES),true,true
+AG001,Subsecretaría General de Gobierno (SEGEGOB),true,true
+AG003,Consejo Nacional de Televisión (CNTV),true,true
+AH001,Subsecretaría de Economía (MINECON),true,true
+AH002,Subsecretaría de Pesca y Acuicultura,true,true
+AH003,Agencia de Promoción de la Inversión Extranjera,true,true
+AH004,Corporación de Fomento de la Producción (CORFO),true,true
+AH005,Fiscalía Nacional Económica (FNE),true,true
+AH007,Instituto Nacional de Estadisticas (INE),true,true
+AH008,Servicio Nacional de Turismo (SERNATUR),true,true
+AH009,Servicio Nacional del Consumidor (SERNAC),true,true
+AH010,Servicio Nacional de Pesca y Acuicultura (SERNAPESCA),true,true
+AH011,Subsecretaría de Turismo,true,true
+AH012,Servicio de Cooperación Técnica (SERCOTEC),true,true
+AH013,Superintendencia de Insolvencia y Reemprendimiento (SUPERIR),true,true
+AH014,Tribunal de Propiedad Industrial (TDPI),false,false
+AH015,Instituto Nacional de Desarrollo Sustentable de la Pesca Artesanal y de la Acuicultura de Pequeña Escala (INDESPA),true,true
+AH016,Instituto de fomento pesquero,false,false
+AH017,Instituto Nacional de Normalización,false,false
+AI001,Subsecretaría de Evaluación Social,true,true
+AI002,Corporación Nacional de Desarrollo Indígena (CONADI),true,true
+AI003,Servicio Nacional de la Discapacidad (SENADIS),true,true
+AI004,Fondo de Solidaridad e Inversión Social (FOSIS),true,true
+AI005,Instituto Nacional de la Juventud (INJUV),true,true
+AI006,Servicio Nacional del Adulto Mayor (SENAMA),true,true
+AI008,Subsecretaría de Servicios Sociales,true,true
+AI009,Subsecretaría de la Niñez,true,true
+AI010,Servicio Nacional de Protección Especializada a la Niñez y Adolescencia,true,true
+AJ001,Subsecretaría de Educación (MINEDUC),true,true
+AJ002,Consejo de Rectores de las Universidades Chilenas (CRUCH),true,true
+AJ003,Consejo Nacional de Educación (CNED),true,true
+AJ004,Comisión Administradora del Sistema de Créditos para Estudios Superiores (INGRESA),true,true
+AJ005,Dirección de Bibliotecas Archivos y Museos (DIBAM),false,false
+AJ007,Consejo de Calificación Cinematográfica,false,false
+AJ008,Agencia Nacional de Investigación y Desarrollo (ANID),true,true
+AJ009,Junta Nacional de Auxilio Escolar y Becas (JUNAEB),true,true
+AJ010,Junta Nacional de Jardines Infantiles (JUNJI),true,true
+AJ011,Superintendencia de Educación Dirección Nacional,true,true
+AJ012,Agencia de Calidad de la Educación,true,true
+AJ014,Subsecretaría de Educación Parvularia,true,true
+AJ016,Servicio Local de Educación Pública de Barrancas (SLEP Barrancas),true,true
+AJ017,Servicio Local de Educación Pública Puerto Cordillera,true,true
+AJ018,Dirección de Educación Pública,true,true
+AJ019,Servicio Local de Educación Pública Huasco (SLEP Huasco),true,true
+AJ020,Servicio Local de Educación Pública Costa Araucanía (SLEP Costa Araucanía),true,true
+AJ021,Superintendencia de Educación Superior,true,true
+AJ022,Servicio Local de Educación Pública Gabriela Mistral (SLEP Gabriela Mistral),true,true
+AJ023,Servicio Local de Educación Pública Chinchorro (SLEP Chinchorro),true,true
+AJ024,Servicio Local de Educación Pública Andalién Sur (SLEP Andalién Sur),true,true
+AJ025,Subsecretaría de Educación Superior,true,true
+AJ026,Servicio Local de Educación Pública Colchagua (SLEP Colchagua),true,true
+AJ027,Servicio Local de Educación Pública Atacama (SLEP Atacama),true,true
+AJ028,Servicio Local de Educación Pública Llanquihue (SLEP Llanquihue),true,true
+AJ029,Servicio Local de Educación Pública Valparaíso (SLEP Valparaíso),true,true
+AJ030,Servicio Local de Educación Pública de Magallanes (SLEP Magallanes),true,true
+AJ031,Servicio Local de Educación Pública de Aysén (SLEP Aysén),true,true
+AJ032,Servicio Local de Educación Pública de Iquique (SLEP Iquique),true,true
+AJ033,Servicio Local de educación Pública Punilla Cordillera,true,true
+AJ034,Servicio Local de Educación Pública Maule Costa,true,true
+AJ035,Servicio Local de Educación Pública Licancabur,true,true
+AJ036,Servicio Localde Educación Pública Santa Corina,true,true
+AJ037,Servicio Local de Educación Pública Santa Rosa,true,true
+AJ038,Servicio Local de Educación Pública de Andalién Costa (SLEP Andalién Costa),true,true
+AJ039,Servicio Local de Educación Pública Costa Central (SLEP Costa Central),true,true
+AJ040,Servicio Local de Educación Pública de Los Parques,true,true
+AJ041,Servicio Local de Educación Pública del Pino,true,true
+AJ042,Servicio Local de Educación Pública Elqui (SLEP Elqui),true,true
+AJ043,Servicio Local de Educación Pública los Libertadores,true,true
+AJ044,Servicio Local de Educación Pública Marga Marga (SLEP Marga Marga),true,true
+AJ045,Servicio Local de Educación Pública del Tamarugal,true,true
+AJ046,Servicio Local de Educación Pública Valdivia (SLEP Valdivia),true,true
+AJ047,Servicio Local de Educación Pública de Antofagasta (SLEP Antofagasta),true,true
+AJ048,Servicio Local de Educación Pública del Aconcagua,true,true
+AJ049,Servicio Local de Educación Pública Chiloé (SLEP Chiloé),true,true
+AJ050,Servicio Local de Educación Pública Los Álamos (SLEP Los Álamos),true,true
+AJ051,Servicio Local de Educación Pública Los Andes (SLEP Los Andes),true,true
+AJ052,Servicio Local de Educación Pública Petorca (SLEP Petorca),true,true
+AJ053,Servicio Local de Educación Pública Puelche (SLEP Puelche),true,true
+AJ054,Servicio Local de Educación Pública Santiago Centro (SLEP Santiago Centro),true,true
+AJ055,Servicio Local de Educación Pública Valle Cachapoal,true,true
+AJ056,Servicio Local de Educación Pública Valle Diguillín (SLEP Valle Diguillín),true,true
+AJ058,Servicio Local de Educación Pública Hanga Roa (SLEP Hanga Roa),true,true
+AJ059,Servicio Local de Educación Pública La Quebrada,true,true
+AJ060,Servicio Local de Educación Pública Litoral,true,true
+AJ061,Servicio Local de Educación Pública Los Cerezos,false,true
+AJ062,Servicio Local de Educación Pública Los Copihues,true,true
+AJ063,Servicio Local de Educación Pública Manquehue (SLEP Manquehue),false,false
+AJ064,Servicio Local de Educación Pública Maule Valle,false,false
+AJ065,Servicio Local de Educación Pública Reloncaví (SLEP Reloncaví),true,true
+AJ066,Servicio Local de Educación Pública Talagante (SLEP Talagante),true,true
+AJ067,Servicio Local de Educación Pública Los Viñedos (SLEP Los Viñedos)),false,true
+AJ068,Servicio Local de Educación Pública Chacabuco (SLEP Chacabuco),false,true
+AK001,Subsecretaría de Justicia,true,true
+AK002,Servicio de Registro Civil e Identificación,true,true
+AK003,Servicio Médico Legal (SML),true,true
+AK004,Servicio Nacional de Menores (SENAME),false,true
+AK005,Defensoría Penal Pública (DPP),true,true
+AK006,Gendarmería de Chile,true,true
+AK008,Corporación de Asistencia Judicial de la Región Metropolitana (CAJMETRO),true,true
+AK009,Corporación de Asistencia Judicial Región Valparaíso (CAJVAL),true,true
+AK010,Corporación de Asistencia Judicial Regiones Tarapacá y Antofagasta (CAJTA),true,true
+AK011,Corporación de Asistencia Judicial Región Bío Bío (CAJBIOBIO),true,true
+AK012,Subsecretaría de Derechos Humanos,true,true
+AK013,Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas,false,false
+AL001,Subsecretaría del Trabajo (MINTRAB),true,true
+AL002,Subsecretaría de Previsión Social (SPS),true,true
+AL003,Dirección del Trabajo (DT),true,true
+AL004,Dirección General de Crédito Prendario (DICREP),true,true
+AL005,Instituto de Previsión Social (IPS),true,true
+AL006,Instituto de Seguridad Laboral (ISL),true,true
+AL007,Servicio Nacional de Capacitación y Empleo (SENCE),true,true
+AL008,Superintendencia de Pensiones (SP),true,true
+AL009,Superintendencia de Seguridad Social (SUSESO),true,true
+AL010,Comisión del Sistema Nacional de Certificación de Competencias Laborales,true,true
+AL011,Comisión Médica central,false,false
+AL012,Comisión Médica Regional Arica y Parinacota,false,false
+AL013,Comisión Médica Regional Concepción,false,false
+AL014,Comisión Médica Regional de Antofagasta,false,false
+AL015,Comisión Médica Regional de Castro,false,false
+AL016,Comisión Médica Regional de Chillán,false,false
+AL017,Comisión Médica Regional de Copiapó,false,false
+AL018,Comisión Médica Regional de Coquimbo,false,false
+AL019,Comisión Médica Regional de Coyhaique,false,false
+AL020,Comisión Médica Regional de Iquique,false,false
+AL021,Comisión Médica Regional de los Andes,false,false
+AL022,Comisión Médica Regional de los Ángeles,false,false
+AL023,Comisión Médica Regional de Osorno,false,false
+AL024,Comisión Médica Regional de Puerto Montt,false,false
+AL025,Comisión Médica Regional de Rancagua,false,false
+AL026,Comisión Médica Regional de Talca,false,false
+AL027,Comisión Médica Regional de Temuco,false,false
+AL028,Comisión Médica Regional de Valdivia,false,false
+AL029,Comisión Médica Regional de Viña del Mar,false,false
+AL030,Comisión Médica Regional Metropolitana Centro,false,false
+AL031,Comisión Médica Regional Metropolitana Sur,false,false
+AL032,Comisión Médica Regional Punta Arenas,false,false
+AM001,Subsecretaría de Obras Públicas (MOP),true,true
+AM002,Dirección General de Obras Públicas (DGOP),true,true
+AM003,Dirección de Contabilidad y Finanzas (MOP),true,true
+AM004,Dirección de Aeropuertos (DAP),true,true
+AM005,Dirección de Arquitectura (DARQ),true,true
+AM006,Dirección General de Aguas (DGA),true,true
+AM007,Dirección de Obras Hidráulicas (DOH),true,true
+AM008,Dirección de Obras Portuarias (DOP),true,true
+AM009,Dirección de Planeamiento (DIRPLAN),true,true
+AM010,Dirección de Vialidad (VIALIDAD),true,true
+AM011,Superintendencia de Servicios Sanitarios (SISS),true,true
+AM012,Instituto Nacional de Hidráulica (INH),true,true
+AM013,Fiscalía de Obras Públicas,true,true
+AM014,Dirección General de Concesiones (DGC),true,true
+AN001,Subsecretaría de Transportes (MTT),true,true
+AN002,Subsecretaría de Telecomunicaciones (SUBTEL),true,true
+AN003,Junta de Aeronáutica Civil (JAC),true,true
+AO001,Subsecretaría de Salud Pública (MINSAL),true,true
+AO002,Subsecretaría de Redes Asistenciales,true,true
+AO003,Central de Abastecimiento del Sistema Nacional de Servicios de Salud (CENABAST),true,true
+AO004,Fondo Nacional de Salud (FONASA),true,true
+AO005,Instituto de Salud Pública (ISP),true,true
+AO006,Superintendencia de Salud (SdS),true,true
+AO007,Servicio de Salud Metropolitano Central,true,true
+AO008,Servicio de Salud Metropolitano Norte,true,true
+AO009,Servicio de Salud Metropolitano Occidente,true,true
+AO010,Servicio de Salud Metropolitano Oriente,true,true
+AO011,Servicio de Salud Metropolitano Sur,true,true
+AO012,Servicio de Salud Metropolitano Sur Oriente,true,true
+AO013,Hospital Padre Hurtado,true,true
+AO014,Centro de Referencia de Salud de Peñalolén Cordillera Oriente (CRSORIENTE),true,true
+AO015,Centro de Referencia de Salud de Maipú (CRSM),true,true
+AO016,Servicio de Salud Arica y Parinacota,true,true
+AO017,Servicio de Salud Tarapacá,true,true
+AO018,Servicio de Salud Antofagasta,true,true
+AO019,Servicio de Salud Atacama,true,true
+AO020,Servicio de Salud Coquimbo,true,true
+AO021,Servicio de Salud Aconcagua,true,true
+AO022,Servicio de Salud Valparaíso San Antonio,true,true
+AO023,Servicio de Salud Viña del Mar Quillota,true,true
+AO024,Servicio de Salud OHiggins,true,true
+AO025,Servicio de Salud Maule,true,true
+AO026,Servicio de Salud Ñuble,true,true
+AO027,Servicio de Salud Concepción,true,true
+AO028,Servicio de Salud Talcahuano,true,true
+AO029,Servicio de Salud Bíobío,true,true
+AO030,Servicio de Salud Arauco,true,true
+AO031,SERVICIO DE SALUD ARAUCANIA NORTE,true,true
+AO032,Servicio de Salud Araucanía Sur,true,true
+AO033,Servicio de Salud Valdivia,true,true
+AO034,Servicio de Salud Osorno,true,true
+AO035,Servicio de Salud de Chiloé,true,true
+AO036,Servicio de Salud Aysén,true,true
+AO037,Servicio de Salud del Reloncaví,true,true
+AO038,Servicio de Salud Magallanes,true,true
+AO039,SEREMI de Salud de Arica y Parinacota,true,true
+AO040,SEREMI de Salud de Tarapacá,true,true
+AO041,SEREMI de Salud de Antofagasta,true,true
+AO042,SEREMI de Salud de Atacama,true,true
+AO043,SEREMI de Salud de Coquimbo,true,true
+AO044,SEREMI de Salud de Valparaíso,true,true
+AO045,SEREMI de Salud Metropolitano de Santiago,true,true
+AO046,SEREMI de Salud de OHiggins,true,true
+AO047,SEREMI de Salud del Maule,true,true
+AO048,SEREMI de Salud del Bío Bío,true,true
+AO049,SEREMI de Salud de La Araucanía,true,true
+AO050,SEREMI de Salud de Los Ríos,true,true
+AO051,SEREMI de Salud región de Los Lagos,true,true
+AO052,SEREMI de Salud de Aysén,true,true
+AO053,SEREMI de Salud de Magallanes y Antártica Chilena,true,true
+AO054,Hospital de San Camilo,true,true
+AO055,Hospital Leonardo Guzmán de Antofagasta,true,true
+AO056,Hospital de Victoria,true,true
+AO057,Hospital Dr. Mauricio Heyermann Torres de Angol,true,true
+AO058,Hospital Juan Noé de Arica,true,true
+AO059,Hospital Regional Coyhaique,true,true
+AO060,Hospital Víctor Ríos Ruiz de Los Angeles,true,true
+AO061,Hospital Dr. Augusto Riffart de Castro,true,true
+AO062,Hospital San José de Coronel,true,true
+AO063,Hospital de Lota,true,true
+AO064,Hospital Guillermo Grant Benavente de Concepción,true,true
+AO065,Hospital de Ovalle,true,true
+AO066,Hospital La Serena,true,true
+AO067,Hospital San Pablo de Coquimbo,true,true
+AO068,Hospital Ernesto Torres de Iquique,true,true
+AO069,Hospital de Urgencia Asistencia Pública (HUAP),true,true
+AO070,Hospital San Borja Arriarán,true,true
+AO071,Hospital San José,true,true
+AO072,Hospital Roberto del Río,true,true
+AO073,Hospital Félix Bulnes,true,true
+AO074,Hospital de Melipilla,true,true
+AO075,Hospital San Juan de Dios,true,true
+AO076,Instituto Nacional de Rehabilitación Pedro Aguirre Cerda,true,true
+AO077,Instituto de Neurocirugía,true,true
+AO078,Instituto Nacional de Geriatría (INGER),true,true
+AO079,Hospital del Salvador,true,true
+AO080,Hospital Barros Luco,true,true
+AO081,Hospital Sótero del Río,true,true
+AO082,Hospital Clínico Magallanes Dr Lautaro Navarro Aravia,true,true
+AO083,Hospital de Curicó,true,true
+AO084,Hospital de Linares,true,true
+AO085,Hospital Regional de Talca,true,true
+AO086,Hospital de San Carlos,true,true
+AO087,Hospital San Juan de Dios de San Fernando,true,true
+AO088,Hospital Franco Ravera Zunino,true,true
+AO089,Hospital de Osorno,true,true
+AO090,Hospital de Puerto Montt,true,true
+AO091,Hospital de Tomé,true,true
+AO092,Hospital de las Higueras,true,true
+AO093,Hospital Base de Valdivia,true,true
+AO094,Hospital Claudio Vicuña de San Antonio,true,true
+AO095,Hospital Carlos Van Buren,true,true
+AO096,Hospital Eduardo Pereira de Valparaíso,true,true
+AO097,Hospital de Quilpué,true,true
+AO098,Hospital Gustavo Fricke,true,true
+AO099,Hospital San Martín de Quillota,true,true
+AO100,Instituto Psiquiátrico,true,true
+AO101,Hospital San Juan de Dios de Los Andes,true,true
+AO102,Hospital Dr. Exequiel González Cortes,true,true
+AO103,Hospital El Pino,true,true
+AO104,Hospital Herminda Martin,true,true
+AO105,Instituto Nacional del Tórax,true,true
+AO106,Hospital Luis Tisné,true,true
+AO107,Instituto Traumatológico,true,true
+AO108,Instituto Nacional del Cáncer,true,true
+AO109,Hospital Luis Calvo Mackenna,true,true
+AO110,Hospital Dr. Hernán Henríquez Aravena de Temuco,true,true
+AO111,Hospital El Carmen Dr. Luis Valentín Ferrada,true,true
+AO112,Hospital Clínico Dra. Eloísa Díaz I. La Florida,true,true
+AO113,Hospital Regional Copiapó San José del Carmen,true,true
+AO114,Hospital Dr. Carlos Cisternas De Calama,true,true
+AO115,Complejo Hospitalario San José de Maipo (CHSJM),false,false
+AO117,SEREMI de Salud del Ñuble,true,true
+AO118,Consejo Consultivo sobre Seguros Previsionales de Salud,false,false
+AO119,Centro de Referencia de Salud Hospital Provincia Cordillera (hpcordillera),true,true
+AO120,Hospital de Puerto Aysén (HPA),false,false
+AO121,Hospital Adriana Cousiño de Quintero,false,false
+AO122,Hospital de Santa Cruz,false,false
+AO123,Hospital Provincial del Huasco Monseñor Fernando Ariztía,false,false
+AO124,Hospital Psiquiátrico Dr. Philippe Pinel de Putaendo,false,false
+AO125,Hospital Ricardo Valenzuela Sáez de Rengo,false,false
+AP001,Subsecretaría de Vivienda y Urbanismo (MINVU),true,true
+AP002,SERVIU Región de Tarapacá,true,true
+AP003,SERVIU Región de Antofagasta,true,true
+AP004,SERVIU Región de Atacama,true,true
+AP005,SERVIU Región de Coquimbo,true,true
+AP006,SERVIU Región de Valparaíso,true,true
+AP007,SERVIU Metropolitano,true,true
+AP008,SERVIU Región del Libertador Bernardo OHiggins,true,true
+AP009,SERVIU Región del Maule,true,true
+AP010,SERVIU Región del Bío Bío,true,true
+AP011,SERVIU Región de la Araucanía,true,true
+AP012,SERVIU Región de Los Lagos,true,true
+AP013,SERVIU Región de Aysén del General Carlos Ibáñez del Campo,true,true
+AP014,SERVIU Región de Magallanes y la Antártica Chilena,true,true
+AP015,SERVIU Región de Los Ríos,true,true
+AP016,SERVIU Región de Arica y Parinacota,true,true
+AP017,Parque Metropolitano de Santiago (PARQUEMET),true,true
+AP018,SERVIU Región del Ñuble,true,true
+AP019,SEREMI de Vivienda y Urbanismo Región de Arica y Parinacota,true,true
+AP020,SEREMI de Vivienda y Urbanismo Región de Tarapacá,true,true
+AP021,SEREMI de Vivienda y Urbanismo Región de Antofagasta,true,true
+AP022,SEREMI de Vivienda y Urbanismo Región de Atacama,true,true
+AP023,SEREMI de Vivienda y Urbanismo Región de Coquimbo,true,true
+AP024,SEREMI de Vivienda y Urbanismo Región de Valparaíso,true,true
+AP025,SEREMI de Vivienda y Urbanismo Región Metropolitana,true,true
+AP026,SEREMI de Vivienda y Urbanismo Región del Libertador Bernardo OHiggins,true,true
+AP027,SEREMI de Vivienda y Urbanismo Región de Maule,true,true
+AP028,SEREMI de Vivienda y Urbanismo Región de Ñuble,true,true
+AP029,SEREMI de Vivienda y Urbanismo Región de Bíobio,true,true
+AP030,SEREMI de Vivienda y Urbanismo Región de La Araucanía,true,true
+AP031,SEREMI de Vivienda y Urbanismo Región de Los Ríos,true,true
+AP032,SEREMI de Vivienda y Urbanismo Región de Los Lagos,true,true
+AP033,SEREMI de Vivienda y Urbanismo Región de Aysén,true,true
+AP034,SEREMI de Vivienda y Urbanismo Región de Magallanes y Antártica Chilena,true,true
+AQ001,Subsecretaría de Bienes Nacionales,true,true
+AR001,Subsecretaría de Agricultura,true,true
+AR002,Comisión Nacional de Riego (CNR),true,true
+AR003,Corporación Nacional Forestal (CONAF),true,true
+AR004,Instituto de Desarrollo Agropecuario (INDAP),true,true
+AR005,Oficinas de Estudios y Políticas Agrarias (ODEPA),true,true
+AR006,Servicio Agrícola y Ganadero (SAG),true,true
+AR007,Fundación para la Innovación Agraria (FIA),false,true
+AR008,Instituto de Investigaciones Agropecuarias (INIA),true,true
+AR009,Fundación de Comunicación Capacitación y Cultura del Agro (FUCOA),false,false
+AR010,Centro de Información de Recursos Naturales (CIREN),false,true
+AR011,Instituto Forestal (INFOR),true,true
+AS001,Subsecretaría de Minería,true,true
+AS002,Comisión Chilena del Cobre (COCHILCO),true,true
+AS004,Servicio Nacional de Geología y Minería (SERNAGEOMIN),true,true
+AT001,Servicio Nacional de la Mujer y la Equidad de Género (SERNAMEG),true,true
+AU001,Comisión Nacional de Energía (CNE),true,true
+AU002,Subsecretaría de Energía,true,true
+AU003,Comisión Chilena de Energía Nuclear (CCHEN),true,true
+AU004,Superintendencia de Electricidad y Combustibles (SEC),true,true
+AU005,Coordinador independiente del sistema eléctrico nacional,false,false
+AV001,Ex Consejo Nacional de la Cultura y las Artes (CNCA),false,true
+AW002,Subsecretaría del Medio Ambiente (MMA),true,true
+AW003,Superintendencia del Medio Ambiente (SMA),true,true
+AW004,Servicio de Evaluación Ambiental (SEA),true,true
+AW005,Servicio de Biodiversidad y Áreas Protegidas,true,true
+AX001,Consejo de Defensa del Estado (CDE),true,true
+AY001,Instituto Nacional de Propiedad Industrial (INAPI),true,true
+AZ001,Comisión Nacional de Acreditación (CNA),true,true
+BA001,Subsecretaría del Deporte,true,true
+BA002,Instituto Nacional del Deporte (IND),true,true
+BB001,Subsecretaría de la Mujer y la Equidad de Género,true,true
+BC001,Subsecretaría de las Culturas y las Artes,true,true
+BC002,Subsecretaría del Patrimonio Cultural,true,true
+BC003,Servicio Nacional del Patrimonio Cultural,true,true
+BD001,Subsecretaría de Ciencia Tecnología Conocimiento e Innovación,true,true
+BE001,Subsecretaría de Seguridad Pública,true,true

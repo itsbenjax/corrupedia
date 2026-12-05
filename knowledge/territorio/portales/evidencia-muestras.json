@@ -1,0 +1,999 @@
+{
+  "alto-hospicio-decretos-indice": {
+    "id": "alto-hospicio-decretos-indice",
+    "cut": "01107",
+    "familia": "actos",
+    "nivel": "indice",
+    "url": "https://maho.cl/web/municipalidad/decretos-municipales/",
+    "marcas": [
+      "decretos municipales",
+      "alto hospicio",
+      "decreto alcaldicio"
+    ],
+    "localizador": "Índice de decretos municipales, enlaces de publicación",
+    "url_final": "https://maho.cl/web/municipalidad/decretos-municipales/",
+    "consultas": [
+      {
+        "robots": "https://maho.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://maho.cl/web/municipalidad/decretos-municipales/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://maho.cl/web/municipalidad/decretos-municipales/",
+      "nivel": "indice",
+      "marcas": [
+        "decretos municipales",
+        "alto hospicio",
+        "decreto alcaldicio"
+      ]
+    },
+    "huella": "ccbebda6cfc5431909b9e545fee72bc51781779704819f2e57daef57e136967c"
+  },
+  "andes-cuenta-2011": {
+    "id": "andes-cuenta-2011",
+    "cut": "05301",
+    "familia": "cuenta_publica",
+    "nivel": "documento",
+    "formato": "pdf",
+    "url": "https://www.losandes.cl/download/cuenta-publica-2011/",
+    "paginas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "marcas": [
+      "cuenta publica",
+      "2011",
+      "municipalidad de los andes",
+      "gestion"
+    ],
+    "periodo": "Gestión 2011",
+    "localizador": "Cuenta pública 2011, portada y primeras 5 páginas",
+    "url_final": "https://www.losandes.cl/download/cuenta-publica-2011/",
+    "consultas": [
+      {
+        "robots": "https://www.losandes.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.losandes.cl/download/cuenta-publica-2011/",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "tipo no previsto (text/html)"
+  },
+  "andes-cuenta-2024": {
+    "id": "andes-cuenta-2024",
+    "cut": "05301",
+    "familia": "cuenta_publica",
+    "nivel": "documento",
+    "formato": "pdf",
+    "cap_mib": 20,
+    "url": "https://www.losandes.cl/cuenta/cuenta_publica_2024.pdf",
+    "paginas": [
+      47
+    ],
+    "marcas": [
+      "cuenta publica gestion 2024",
+      "informes trimestrales de ejecucion presupuestaria"
+    ],
+    "periodo": "Gestión 2024",
+    "localizador": "P. 47, línea de informes trimestrales de ejecución y acciones de control de la gestión. PDF de tamaño declarado ~18 MB",
+    "url_final": "https://www.losandes.cl/cuenta/cuenta_publica_2024.pdf",
+    "consultas": [
+      {
+        "robots": "https://www.losandes.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.losandes.cl/cuenta/cuenta_publica_2024.pdf",
+        "http": 200
+      }
+    ],
+    "estado": "muestra reproducida",
+    "proyeccion": {
+      "url_final": "https://www.losandes.cl/cuenta/cuenta_publica_2024.pdf",
+      "nivel": "documento",
+      "marcas": [
+        "cuenta publica gestion 2024",
+        "informes trimestrales de ejecucion presupuestaria"
+      ],
+      "paginas_totales": 182,
+      "paginas_cotejadas": [
+        47
+      ],
+      "bytes": 18719813
+    },
+    "huella": "065356eb252c6fc4e664398bc45af66cbbc139cae5a23276841ad9e44b9b9b57"
+  },
+  "andes-cuentas-indice": {
+    "id": "andes-cuentas-indice",
+    "cut": "05301",
+    "familia": "cuenta_publica",
+    "nivel": "indice",
+    "url": "https://www.losandes.cl/cuentas-publicas-municipales/",
+    "marcas": [
+      "cuentas publicas municipales",
+      "archivo historico",
+      "cuenta publica 2025",
+      "cuenta publica 2024",
+      "cuenta publica 2012"
+    ],
+    "periodo": "2004–2025 según el índice; años discontinuos",
+    "localizador": "Índice de Cuentas Públicas Municipales y enlaces con año",
+    "url_final": "https://www.losandes.cl/cuentas-publicas-municipales/",
+    "consultas": [
+      {
+        "robots": "https://www.losandes.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.losandes.cl/cuentas-publicas-municipales/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.losandes.cl/cuentas-publicas-municipales/",
+      "nivel": "indice",
+      "marcas": [
+        "cuentas publicas municipales",
+        "archivo historico",
+        "cuenta publica 2025",
+        "cuenta publica 2024",
+        "cuenta publica 2012"
+      ]
+    },
+    "huella": "edf4cb0b8aa72700ed0534db4b459c43bf05258112dcfa6b27e20b635d163957"
+  },
+  "antofagasta-cuentas-indice": {
+    "id": "antofagasta-cuentas-indice",
+    "cut": "02101",
+    "familia": "cuenta_publica",
+    "nivel": "indice",
+    "url": "https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica",
+    "marcas": [
+      "cuenta publica",
+      "antofagasta",
+      "2024"
+    ],
+    "localizador": "Entrada de Cuenta Pública, sección y edición 2024",
+    "url_final": "https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica",
+    "consultas": [
+      {
+        "robots": "https://www.municipalidaddeantofagasta.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica",
+      "nivel": "indice",
+      "marcas": [
+        "cuenta publica",
+        "antofagasta",
+        "2024"
+      ]
+    },
+    "huella": "55e8a7f21d34b7e748d056989bec909918c5505f25f54bfc6ae49c6f78b1ba13"
+  },
+  "general-lagos-actas-indice": {
+    "id": "general-lagos-actas-indice",
+    "cut": "15202",
+    "familia": "actos",
+    "nivel": "indice",
+    "url": "https://www.portalvisviri.cl/transparencia/actas_concejomunicipal_acceso.html",
+    "marcas": [
+      "municipalidad de general lagos",
+      "actas concejo municipal",
+      "2025",
+      "2026"
+    ],
+    "periodo": "Índice 2009–2026",
+    "localizador": "Selector anual de actas ordinarias y extraordinarias",
+    "url_final": "https://www.portalvisviri.cl/transparencia/actas_concejomunicipal_acceso.html",
+    "consultas": [
+      {
+        "recurso": "https://www.portalvisviri.cl/transparencia/actas_concejomunicipal_acceso.html",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.portalvisviri.cl/transparencia/actas_concejomunicipal_acceso.html",
+      "nivel": "indice",
+      "marcas": [
+        "municipalidad de general lagos",
+        "actas concejo municipal",
+        "2025",
+        "2026"
+      ]
+    },
+    "huella": "0d1a7635b754f0459b0eca3608238d2d9fd49831605e163d1bc137f5b60f5344"
+  },
+  "general-lagos-decreto-465": {
+    "id": "general-lagos-decreto-465",
+    "cut": "15202",
+    "familia": "actos",
+    "nivel": "documento",
+    "formato": "pdf",
+    "url": "https://portalvisviri.cl/transparencia/documentos/decretos/2024/DM_465_14-08-24_MANUAL_DE_DESCRIPCION_DE_CARGOS_UNIDADES_MUNICIPALES.pdf",
+    "paginas": [
+      1,
+      2
+    ],
+    "marcas": [
+      "municipalidad de general lagos",
+      "manual de descripcion de cargos",
+      "secretaria municipal"
+    ],
+    "periodo": "2024-08-14",
+    "localizador": "Decreto municipal 465, pp. 1–2, manual de cargos y unidades municipales",
+    "url_final": "https://portalvisviri.cl/transparencia/documentos/decretos/2024/DM_465_14-08-24_MANUAL_DE_DESCRIPCION_DE_CARGOS_UNIDADES_MUNICIPALES.pdf",
+    "consultas": [
+      {
+        "robots": "https://portalvisviri.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://portalvisviri.cl/transparencia/documentos/decretos/2024/DM_465_14-08-24_MANUAL_DE_DESCRIPCION_DE_CARGOS_UNIDADES_MUNICIPALES.pdf",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "límite de tamaño"
+  },
+  "general-lagos-transparencia-indice": {
+    "id": "general-lagos-transparencia-indice",
+    "cut": "15202",
+    "familia": "transparencia",
+    "nivel": "indice",
+    "url": "https://www.portalvisviri.cl/transparencia/",
+    "marcas": [
+      "municipalidad de general lagos",
+      "ley de transparencia municipal",
+      "personal y remuneraciones",
+      "actos y resoluciones"
+    ],
+    "localizador": "Menú de la Ley 20.285; la portada declara actualización 14/04/2016",
+    "url_final": "https://www.portalvisviri.cl/transparencia/",
+    "consultas": [
+      {
+        "robots": "https://www.portalvisviri.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://www.portalvisviri.cl/transparencia/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.portalvisviri.cl/transparencia/",
+      "nivel": "indice",
+      "marcas": [
+        "municipalidad de general lagos",
+        "ley de transparencia municipal",
+        "personal y remuneraciones",
+        "actos y resoluciones"
+      ]
+    },
+    "huella": "36250cdca8393ede75ce1d4a1bd927cc4c5a48473010c4b7ab9ec091989529b7"
+  },
+  "lautaro-actas-indice": {
+    "id": "lautaro-actas-indice",
+    "cut": "09108",
+    "familia": "actos",
+    "nivel": "indice",
+    "url": "https://munilautaro.cl/actas-del-concejo-municipal/",
+    "marcas": [
+      "actas del concejo municipal",
+      "lautaro",
+      "acta"
+    ],
+    "localizador": "Repositorio de actas del Concejo y enlaces",
+    "url_final": "https://munilautaro.cl/actas-del-concejo-municipal/",
+    "consultas": [
+      {
+        "robots": "https://munilautaro.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://munilautaro.cl/actas-del-concejo-municipal/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://munilautaro.cl/actas-del-concejo-municipal/",
+      "nivel": "indice",
+      "marcas": [
+        "actas del concejo municipal",
+        "lautaro",
+        "acta"
+      ]
+    },
+    "huella": "39b8c40699b8f5fe4bfd8117968338a71a019fb1b253e375051ed3fdb719de7e"
+  },
+  "los-vilos-escala-indice": {
+    "id": "los-vilos-escala-indice",
+    "cut": "04203",
+    "familia": "remuneraciones",
+    "nivel": "indice",
+    "url": "https://www.munilosvilos.cl/?page_id=45434",
+    "marcas": [
+      "remuneraciones",
+      "los vilos",
+      "escala"
+    ],
+    "localizador": "Enlace de portada «Remuneraciones», vista por escala",
+    "url_final": "https://www.munilosvilos.cl/?page_id=45434",
+    "consultas": [
+      {
+        "robots": "https://www.munilosvilos.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://www.munilosvilos.cl/?page_id=45434",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "criterio de contenido incompleto",
+    "proyeccion": {
+      "url_final": "https://www.munilosvilos.cl/?page_id=45434",
+      "nivel": "indice",
+      "marcas": [
+        "remuneraciones",
+        "los vilos"
+      ]
+    }
+  },
+  "providencia-escala-2015": {
+    "id": "providencia-escala-2015",
+    "cut": "13123",
+    "familia": "remuneraciones",
+    "nivel": "documento",
+    "formato": "pdf",
+    "url": "https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=NYJ9SrPWGV1PtEP9IsDTRw%3D%3D",
+    "paginas": [
+      1
+    ],
+    "marcas": [
+      "escala remuneraciones empleados y obreros municipales",
+      "enero 2015",
+      "sueldo base"
+    ],
+    "periodo": "Escala vigente desde 2015-01-01",
+    "localizador": "P. 1, escala de empleados y obreros municipales: sueldo base y asignaciones por grado",
+    "url_final": "https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=NYJ9SrPWGV1PtEP9IsDTRw%3D%3D",
+    "consultas": [
+      {
+        "robots": "https://firma.providencia.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=NYJ9SrPWGV1PtEP9IsDTRw%3D%3D",
+        "http": 200
+      }
+    ],
+    "estado": "muestra reproducida",
+    "proyeccion": {
+      "url_final": "https://firma.providencia.cl/dsign/cgi/sdoc.exe/sdoc/document?id=NYJ9SrPWGV1PtEP9IsDTRw%3D%3D",
+      "nivel": "documento",
+      "marcas": [
+        "escala remuneraciones empleados y obreros municipales",
+        "enero 2015",
+        "sueldo base"
+      ],
+      "paginas_totales": 2,
+      "paginas_cotejadas": [
+        1
+      ],
+      "bytes": 198753
+    },
+    "huella": "52bbbda8dd1144ba476ca114ee158843c5152b840403303bb07efec37639f7c7"
+  },
+  "providencia-escala-indice": {
+    "id": "providencia-escala-indice",
+    "cut": "13123",
+    "familia": "remuneraciones",
+    "nivel": "indice",
+    "url": "https://transparencia.providencia.cl/Carpeta/VerTabla/22487",
+    "marcas": [
+      "escala de remuneraciones",
+      "junio 2026",
+      "junio 2025"
+    ],
+    "periodo": "Filas visibles de 2025 y 2026",
+    "localizador": "Tabla de escalas por vigencia; se consulta solo la primera página",
+    "url_final": "https://transparencia.providencia.cl/Carpeta/VerTabla/22487",
+    "consultas": [
+      {
+        "recurso": "https://transparencia.providencia.cl/Carpeta/VerTabla/22487",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://transparencia.providencia.cl/Carpeta/VerTabla/22487",
+      "nivel": "indice",
+      "marcas": [
+        "escala de remuneraciones",
+        "junio 2026",
+        "junio 2025"
+      ]
+    },
+    "huella": "8c30f951e5c592508405692af3db2b2292c8e2a2ff151ee0cf14500cd2643d02"
+  },
+  "providencia-transparencia-indice": {
+    "id": "providencia-transparencia-indice",
+    "cut": "13123",
+    "familia": "transparencia",
+    "nivel": "indice",
+    "url": "https://transparencia.providencia.cl/",
+    "marcas": [
+      "transparencia municipal",
+      "personal y remuneraciones",
+      "actos y resoluciones",
+      "adquisiciones y contrataciones"
+    ],
+    "localizador": "Menú institucional de Transparencia Municipal",
+    "url_final": "https://transparencia.providencia.cl/",
+    "consultas": [
+      {
+        "robots": "https://transparencia.providencia.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://transparencia.providencia.cl/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://transparencia.providencia.cl/",
+      "nivel": "indice",
+      "marcas": [
+        "transparencia municipal",
+        "personal y remuneraciones",
+        "actos y resoluciones",
+        "adquisiciones y contrataciones"
+      ]
+    },
+    "huella": "1cacfea82529996e00f8397c632f18ec8b2d2ae89eb721174eaad4422e7a146b"
+  },
+  "rio-verde-escala-indice": {
+    "id": "rio-verde-escala-indice",
+    "cut": "12103",
+    "familia": "remuneraciones",
+    "nivel": "indice",
+    "url": "https://rioverde.cl/transparencia_activa/index.php?action=plantillas_selec_fecha&ig=88",
+    "marcas": [
+      "municipalidad de rio verde",
+      "transparencia activa",
+      "escala de remuneracion municipal"
+    ],
+    "localizador": "Selector de período, escala municipal; crédito a Applicatta en el portal",
+    "url_final": "https://rioverde.cl/transparencia_activa/index.php?action=plantillas_selec_fecha&ig=88",
+    "consultas": [
+      {
+        "robots": "https://rioverde.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://rioverde.cl/transparencia_activa/index.php?action=plantillas_selec_fecha&ig=88",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://rioverde.cl/transparencia_activa/index.php?action=plantillas_selec_fecha&ig=88",
+      "nivel": "indice",
+      "marcas": [
+        "municipalidad de rio verde",
+        "transparencia activa",
+        "escala de remuneracion municipal"
+      ]
+    },
+    "huella": "3d8d1c784f52bdfaf5f126df695b36810b5fccf7b762b4f826a6b4edd4513312"
+  },
+  "rio-verde-transparencia-indice": {
+    "id": "rio-verde-transparencia-indice",
+    "cut": "12103",
+    "familia": "transparencia",
+    "nivel": "indice",
+    "url": "https://www.rioverde.cl/transparencia_activa/",
+    "marcas": [
+      "municipalidad de rio verde",
+      "transparencia activa",
+      "escala de remuneracion municipal",
+      "presupuesto inicial gestion",
+      "actas del concejo",
+      "sitio desarrollado por applicatta"
+    ],
+    "localizador": "Portada temática; crédito explícito a Applicatta",
+    "url_final": "https://www.rioverde.cl/transparencia_activa/",
+    "consultas": [
+      {
+        "robots": "https://www.rioverde.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.rioverde.cl/transparencia_activa/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.rioverde.cl/transparencia_activa/",
+      "nivel": "indice",
+      "marcas": [
+        "municipalidad de rio verde",
+        "transparencia activa",
+        "escala de remuneracion municipal",
+        "presupuesto inicial gestion",
+        "actas del concejo",
+        "sitio desarrollado por applicatta"
+      ]
+    },
+    "huella": "740f3807b6ee70df9a818af015eb84d36ef86ea357e1268300d7f53e3fbf6927"
+  },
+  "san-rafael-transparencia-indice": {
+    "id": "san-rafael-transparencia-indice",
+    "cut": "07110",
+    "familia": "transparencia",
+    "nivel": "indice",
+    "url": "https://munisanrafael.cl/Ley-de-transparencia-2014/2014/index.html",
+    "marcas": [
+      "municipalidad de san rafael",
+      "ley de transparencia",
+      "informacion presupuestaria municipal",
+      "balance de la ejecucion presupuestaria"
+    ],
+    "localizador": "Índice Gobierno Transparente; sección 11 de información presupuestaria",
+    "url_final": "https://munisanrafael.cl/Ley-de-transparencia-2014/2014/index.html",
+    "consultas": [
+      {
+        "robots": "https://munisanrafael.cl/robots.txt",
+        "http": 404
+      },
+      {
+        "recurso": "https://munisanrafael.cl/Ley-de-transparencia-2014/2014/index.html",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://munisanrafael.cl/Ley-de-transparencia-2014/2014/index.html",
+      "nivel": "indice",
+      "marcas": [
+        "municipalidad de san rafael",
+        "ley de transparencia",
+        "informacion presupuestaria municipal",
+        "balance de la ejecucion presupuestaria"
+      ]
+    },
+    "huella": "bea7ee24938cd8becc5a7b5d03d9cfe1c931a55b01f633b9efb7cce5087f6c35"
+  },
+  "talagante-transparencia-indice": {
+    "id": "talagante-transparencia-indice",
+    "cut": "13601",
+    "familia": "transparencia",
+    "nivel": "indice",
+    "url": "https://transparencia.munitalagante.cl/index.php",
+    "marcas": [
+      "transparencia activa",
+      "informacion presupuestaria",
+      "balance ejecucion presupuestaria",
+      "sitio desarrollado por applicatta"
+    ],
+    "localizador": "Menú de Transparencia Activa, pie de Applicatta y enlace institucional a Munitalagante",
+    "url_final": "https://transparencia.munitalagante.cl/index.php",
+    "consultas": [
+      {
+        "robots": "https://transparencia.munitalagante.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://transparencia.munitalagante.cl/index.php",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://transparencia.munitalagante.cl/index.php",
+      "nivel": "indice",
+      "marcas": [
+        "transparencia activa",
+        "informacion presupuestaria",
+        "balance ejecucion presupuestaria",
+        "sitio desarrollado por applicatta"
+      ]
+    },
+    "huella": "b3a4c0fe66c5696b8d3b403497e1aebc23119320fac0927cb6b06b685a22f921"
+  },
+  "torres-cuenta-2019": {
+    "id": "torres-cuenta-2019",
+    "cut": "12402",
+    "familia": "cuenta_publica",
+    "nivel": "documento",
+    "formato": "pdf",
+    "url": "https://www.munitorresdelpaine.cl/Portal%20TA/Otros%20Antecedentes/CUENTA%20PUBLICA/Cuenta%20Publica%202019.pdf",
+    "paginas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "marcas": [
+      "cuenta publica",
+      "2019",
+      "municipalidad de torres del paine",
+      "gestion"
+    ],
+    "periodo": "Gestión 2019",
+    "localizador": "Cuenta Pública 2019, portada y primeras 5 páginas",
+    "url_final": "https://www.munitorresdelpaine.cl/Portal%20TA/Otros%20Antecedentes/CUENTA%20PUBLICA/Cuenta%20Publica%202019.pdf",
+    "consultas": [
+      {
+        "recurso": "https://www.munitorresdelpaine.cl/Portal%20TA/Otros%20Antecedentes/CUENTA%20PUBLICA/Cuenta%20Publica%202019.pdf",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "límite de tamaño"
+  },
+  "torres-obras-plan": {
+    "id": "torres-obras-plan",
+    "cut": "12402",
+    "familia": "obras",
+    "nivel": "ficha",
+    "url": "https://www.munitorresdelpaine.cl/actualizacion-plan-seccional/",
+    "marcas": [
+      "direccion de obras municipales",
+      "plan seccional",
+      "terminos para la elaboracion del anteproyecto"
+    ],
+    "localizador": "Publicación técnica del plan seccional; urbanismo y planificación",
+    "url_final": "https://www.munitorresdelpaine.cl/actualizacion-plan-seccional/",
+    "consultas": [
+      {
+        "recurso": "https://www.munitorresdelpaine.cl/actualizacion-plan-seccional/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.munitorresdelpaine.cl/actualizacion-plan-seccional/",
+      "nivel": "ficha",
+      "marcas": [
+        "direccion de obras municipales",
+        "plan seccional",
+        "terminos para la elaboracion del anteproyecto"
+      ]
+    },
+    "huella": "f49d123ca18d6f74e830e1b5b7d3dfc0084a848394cd3697644b69e6ca608dee"
+  },
+  "torres-ordenanza-562": {
+    "id": "torres-ordenanza-562",
+    "cut": "12402",
+    "familia": "actos",
+    "nivel": "documento",
+    "url": "https://www.munitorresdelpaine.cl/ordenanzas-municipales/",
+    "marcas": [
+      "ordenanza municipal de patentes de alcoholes",
+      "562",
+      "apruebase la ordenanza municipal de patentes de alcoholes"
+    ],
+    "periodo": "2020-10-19",
+    "localizador": "Tabla de ordenanzas, fila del Decreto 562. Extracto público en HTML, sin cotejar el PDF íntegro",
+    "url_final": "https://www.munitorresdelpaine.cl/ordenanzas-municipales/",
+    "consultas": [
+      {
+        "robots": "https://www.munitorresdelpaine.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.munitorresdelpaine.cl/ordenanzas-municipales/",
+        "http": 200
+      }
+    ],
+    "estado": "muestra reproducida",
+    "proyeccion": {
+      "url_final": "https://www.munitorresdelpaine.cl/ordenanzas-municipales/",
+      "nivel": "documento",
+      "marcas": [
+        "ordenanza municipal de patentes de alcoholes",
+        "562",
+        "apruebase la ordenanza municipal de patentes de alcoholes"
+      ]
+    },
+    "huella": "183d209909f0382805c4adf5202cb995cab04b35a93dd059ad63057cae16ee18"
+  },
+  "torres-tres-pasos-obra": {
+    "id": "torres-tres-pasos-obra",
+    "cut": "12402",
+    "familia": "obras",
+    "nivel": "publicacion",
+    "url": "https://www.munitorresdelpaine.cl/inauguran-nuevo-pavimento-de-sector-tres-pasos/",
+    "marcas": [
+      "inauguran nuevo pavimento de sector tres pasos",
+      "5 7 kilometros",
+      "6 700 millones de pesos"
+    ],
+    "periodo": "2024-12-03",
+    "localizador": "Comunicado municipal sobre pavimentación de Vialidad, 5,7 km y monto de inversión declarado. Publicación institucional",
+    "url_final": "https://www.munitorresdelpaine.cl/inauguran-nuevo-pavimento-de-sector-tres-pasos/",
+    "consultas": [
+      {
+        "robots": "https://www.munitorresdelpaine.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.munitorresdelpaine.cl/inauguran-nuevo-pavimento-de-sector-tres-pasos/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://www.munitorresdelpaine.cl/inauguran-nuevo-pavimento-de-sector-tres-pasos/",
+      "nivel": "publicacion",
+      "marcas": [
+        "inauguran nuevo pavimento de sector tres pasos",
+        "5 7 kilometros",
+        "6 700 millones de pesos"
+      ]
+    },
+    "huella": "ddd4e63d0f05312859d4fb6b0d34376e76b2cdb37deeeeff64b6532d178fc603"
+  },
+  "valdivia-acta-151-obras": {
+    "id": "valdivia-acta-151-obras",
+    "cut": "14101",
+    "familia": "obras",
+    "nivel": "documento",
+    "formato": "pdf",
+    "url": "https://www.munivaldivia.cl/doctos/transparencia/concejo/actas/co05052015.pdf",
+    "paginas": [
+      12
+    ],
+    "marcas": [
+      "acuerdo n 151",
+      "circunvalacion sur",
+      "397 770 240",
+      "355 dias corridos"
+    ],
+    "periodo": "2015-05-05",
+    "localizador": "P. 12, Acuerdo 151 del Concejo, obras de urbanización Circunvalación Sur, oferta de $397.770.240 IVA incluido y 355 días. Acuerdo de adjudicación",
+    "url_final": "https://www.munivaldivia.cl/doctos/transparencia/concejo/actas/co05052015.pdf",
+    "consultas": [
+      {
+        "robots": "https://www.munivaldivia.cl/robots.txt",
+        "http": 301
+      },
+      {
+        "robots": "https://munivaldivia.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.munivaldivia.cl/doctos/transparencia/concejo/actas/co05052015.pdf",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "criterio de contenido incompleto",
+    "proyeccion": {
+      "url_final": "https://www.munivaldivia.cl/doctos/transparencia/concejo/actas/co05052015.pdf",
+      "nivel": "documento",
+      "marcas": [],
+      "paginas_totales": 26,
+      "paginas_cotejadas": [
+        12
+      ],
+      "bytes": 4949578
+    }
+  },
+  "valdivia-convenio-obras": {
+    "id": "valdivia-convenio-obras",
+    "cut": "14101",
+    "familia": "obras",
+    "nivel": "documento",
+    "formato": "pdf",
+    "ocr": "vision-macos",
+    "url": "https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf",
+    "paginas": [
+      9,
+      10
+    ],
+    "marcas": [
+      "pedro de valdivia y plaza chile",
+      "1 713 953",
+      "recepcion provisoria"
+    ],
+    "periodo": "Convenio publicado en carpeta 2020",
+    "localizador": "Convenio 2035, pp. 9–10, Plaza Pedro de Valdivia y Plaza Chile. Tope de M$1.713.953 y regla de recepción provisoria",
+    "url_final": "https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf",
+    "consultas": [
+      {
+        "robots": "https://www.munivaldivia.cl/robots.txt",
+        "http": 301
+      },
+      {
+        "robots": "https://munivaldivia.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf",
+        "http": 200
+      }
+    ],
+    "estado": "muestra reproducida",
+    "proyeccion": {
+      "url_final": "https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf",
+      "nivel": "documento",
+      "marcas": [
+        "pedro de valdivia y plaza chile",
+        "1 713 953",
+        "recepcion provisoria"
+      ],
+      "paginas_totales": 34,
+      "paginas_cotejadas": [
+        9,
+        10
+      ],
+      "bytes": 1672906
+    },
+    "huella": "ebd63aaa9a81e727386507ee3ccd3c5b665fe1e956932400c9163837995dccda",
+    "intento_extraccion_textual": {
+      "estado": "descubierta",
+      "detalle": "criterio de contenido incompleto",
+      "proyeccion": {
+        "url_final": "https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf",
+        "nivel": "documento",
+        "marcas": [],
+        "paginas_totales": 34,
+        "paginas_cotejadas": [
+          9,
+          10
+        ],
+        "bytes": 1672906
+      },
+      "consultas": [
+        {
+          "robots": "https://www.munivaldivia.cl/robots.txt",
+          "http": 301
+        },
+        {
+          "robots": "https://munivaldivia.cl/robots.txt",
+          "http": 200
+        },
+        {
+          "recurso": "https://www.munivaldivia.cl/doctos/transparencia/Convenios/2020/CONV_DE_2020_2035.pdf",
+          "http": 200
+        }
+      ]
+    }
+  },
+  "valdivia-obras-ficha": {
+    "id": "valdivia-obras-ficha",
+    "cut": "14101",
+    "familia": "obras",
+    "nivel": "ficha",
+    "url": "https://munivaldivia.cl/direccion-de-obras-municipales/",
+    "marcas": [
+      "direccion de obras municipales",
+      "permisos correspondientes",
+      "dirigir las construcciones"
+    ],
+    "localizador": "Funciones declaradas de la DOM, sin índice de expedientes",
+    "url_final": "https://munivaldivia.cl/direccion-de-obras-municipales/",
+    "consultas": [
+      {
+        "robots": "https://munivaldivia.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://munivaldivia.cl/direccion-de-obras-municipales/",
+        "http": 200
+      }
+    ],
+    "estado": "verificada",
+    "proyeccion": {
+      "url_final": "https://munivaldivia.cl/direccion-de-obras-municipales/",
+      "nivel": "ficha",
+      "marcas": [
+        "direccion de obras municipales",
+        "permisos correspondientes",
+        "dirigir las construcciones"
+      ]
+    },
+    "huella": "0121b59dfc44eb99fba1a45dd4177d6c63c01c7588c88869a2c0cfecb0b210c9"
+  },
+  "valdivia-permiso-muestra": {
+    "id": "valdivia-permiso-muestra",
+    "cut": "14101",
+    "familia": "obras",
+    "nivel": "documento",
+    "formato": "pdf",
+    "url": "https://www.munivaldivia.cl/doctos/transparencia/dom/obranueva1722024.pdf",
+    "paginas": [
+      1
+    ],
+    "marcas": [
+      "permiso de edificacion",
+      "217 5",
+      "habitacional"
+    ],
+    "periodo": "2024",
+    "localizador": "Formulario 2-4.1, p. 1, permiso de obra nueva; superficie total 217,5 m² y destino habitacional. Permiso de obra privada",
+    "url_final": "https://www.munivaldivia.cl/doctos/transparencia/dom/obranueva1722024.pdf",
+    "consultas": [
+      {
+        "robots": "https://www.munivaldivia.cl/robots.txt",
+        "http": 301
+      },
+      {
+        "robots": "https://munivaldivia.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.munivaldivia.cl/doctos/transparencia/dom/obranueva1722024.pdf",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "criterio de contenido incompleto",
+    "proyeccion": {
+      "url_final": "https://www.munivaldivia.cl/doctos/transparencia/dom/obranueva1722024.pdf",
+      "nivel": "documento",
+      "marcas": [],
+      "paginas_totales": 4,
+      "paginas_cotejadas": [
+        1
+      ],
+      "bytes": 1570050
+    }
+  },
+  "zapallar-cuentas-indice": {
+    "id": "zapallar-cuentas-indice",
+    "cut": "05405",
+    "familia": "cuenta_publica",
+    "nivel": "indice",
+    "url": "https://www.munizapallar.cl/cuenta-publica",
+    "marcas": [
+      "municipalidad de zapallar",
+      "cuenta publica",
+      "descargar documento",
+      "ano 2025",
+      "ano 2018"
+    ],
+    "periodo": "Años 2018–2026 declarados en el índice",
+    "localizador": "Tarjetas de descarga por año",
+    "url_final": "https://www.munizapallar.cl/cuenta-publica",
+    "consultas": [
+      {
+        "robots": "https://www.munizapallar.cl/robots.txt",
+        "http": 200
+      },
+      {
+        "recurso": "https://www.munizapallar.cl/cuenta-publica",
+        "http": 200
+      }
+    ],
+    "estado": "descubierta",
+    "detalle": "límite de tamaño"
+  }
+}

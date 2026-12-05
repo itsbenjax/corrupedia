@@ -1,0 +1,122 @@
+{
+  "01402": [
+    {
+      "url": "https://www.municipalidaddecamina.cl/",
+      "fuente": "portales-candidato-01402",
+      "entrada": "https://www.biblioredes.gob.cl/bibliotecas/node/6698",
+      "rotulo": "Anuncio de lanzamiento en BiblioRedes (2011)"
+    }
+  ],
+  "07106": [
+    {
+      "url": "https://www.pelarco.cl/",
+      "fuente": "portales-candidato-07106",
+      "entrada": "https://www.bcn.cl/leychile/navegar?i=1162321",
+      "rotulo": "Decreto exento 1075/2021 de Pelarco"
+    }
+  ],
+  "07110": [
+    {
+      "url": "https://www.munisanrafael.cl/",
+      "fuente": "portales-candidato-07110",
+      "entrada": "https://munisanrafael.cl/Ley-de-transparencia-2014/2014/index.html",
+      "rotulo": "Enlace Web del índice municipal"
+    }
+  ],
+  "10103": [
+    {
+      "url": "https://www.municochamo.cl/",
+      "fuente": "portales-candidato-10103",
+      "entrada": "https://datos.sinim.gov.cl/impresion_ficha_comunal.php?municipio=10103&provincia=T&region=T",
+      "rotulo": "Campo Web de la ficha municipal SINIM, comprobado en la portada municipal"
+    }
+  ],
+  "12102": [
+    {
+      "url": "https://www.mlagunablanca.cl/",
+      "fuente": "portales-candidato-12102",
+      "entrada": "https://www.mlagunablanca.cl/",
+      "rotulo": "Portada municipal localizada por nombre"
+    }
+  ],
+  "12103": [
+    {
+      "url": "https://www.rioverde.cl/",
+      "fuente": "portales-candidato-12103",
+      "entrada": "https://www.rioverde.cl/transparencia_activa/",
+      "rotulo": "Origen del índice municipal"
+    }
+  ],
+  "12303": [
+    {
+      "url": "https://www.munitimaukel.cl/",
+      "fuente": "portales-candidato-12303",
+      "entrada": "https://www.bcn.cl/leychile/navegar?i=1175640",
+      "rotulo": "Ordenanza de participación ciudadana de Timaukel de 2022"
+    }
+  ],
+  "12402": [
+    {
+      "url": "https://www.munitorresdelpaine.cl/",
+      "fuente": "portales-candidato-12402",
+      "entrada": "https://www.munitorresdelpaine.cl/",
+      "rotulo": "Portada municipal localizada por nombre"
+    }
+  ],
+  "15102": [
+    {
+      "url": "https://municamarones.cl/",
+      "fuente": "portales-candidato-15102",
+      "entrada": "https://municamarones.cl/",
+      "rotulo": "Portada municipal localizada por nombre; homónimo argentino excluido"
+    }
+  ],
+  "15202": [
+    {
+      "url": "https://portalvisviri.cl/",
+      "fuente": "portales-candidato-15202",
+      "entrada": "https://portalvisviri.cl/",
+      "rotulo": "Portada municipal localizada por nombre"
+    }
+  ],
+  "01101": [
+    {
+      "url": "https://municipioiquique.cl/",
+      "fuente": "portales-candidato-01101",
+      "entrada": "https://municipioiquique.cl/noticias/general/detalle/4/bienvenidos-a-nuestro-nuevo-sitio-web-municipal",
+      "rotulo": "Anuncio municipal de lanzamiento y portada publicada sin www"
+    }
+  ],
+  "05804": [
+    {
+      "url": "https://munivillalemana.gob.cl/",
+      "fuente": "portales-candidato-05804",
+      "entrada": "https://munivillalemana.gob.cl/",
+      "rotulo": "Portada institucional publicada independientemente"
+    }
+  ],
+  "06101": [
+    {
+      "url": "https://munirancagua.gob.cl/",
+      "fuente": "portales-candidato-06101",
+      "entrada": "https://munirancagua.gob.cl/noticias/municipalidad-de-rancagua-inicia-cambio-de-dominio-para-fortalecer-la-ciberseguridad-institucional",
+      "rotulo": "Comunicado municipal de migración de dominio del 15-04-2026"
+    }
+  ],
+  "07301": [
+    {
+      "url": "https://www.curico.cl/home/",
+      "fuente": "portales-candidato-07301",
+      "entrada": "https://www.curico.cl/home/preguntas-frecuentes/",
+      "rotulo": "Dominio declarado en la FAQ del municipio y ruta de portada indexada"
+    }
+  ],
+  "13106": [
+    {
+      "url": "https://www.estacioncentral.cl/",
+      "fuente": "portales-candidato-13106",
+      "entrada": "https://www.dtpm.cl/descargas/licitacion23/Informes%20Municipios.pdf#page=2",
+      "rotulo": "Sitio web declarado por el municipio en informe del DTPM"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "transferencias-ancud-26": {
+    "otorgante": "Gobierno Regional de Los Lagos",
+    "receptor": "Municipalidad de Ancud",
+    "folio": "3374384",
+    "estado_en_ficha_historica": "Ingresada",
+    "periodo_presupuestario_en_ficha": 2019,
+    "fecha_decreto_en_ficha": "2019-09-26",
+    "fecha_ingreso_en_ficha": "2019-10-01",
+    "monto_registrado_clp": 6000000,
+    "monto_convenido_clp": 6000000,
+    "proyecto_id": "11613",
+    "fecha_convenio": "2019-11-12",
+    "resolucion_exenta_gore_citada": "4058",
+    "fecha_resolucion_gore_citada": "2019-11-13",
+    "decreto_municipal": "26",
+    "fecha_decreto_municipal": "2020-01-03"
+  },
+  "transferencias-loslagos-social-2019": {
+    "publicador": "Gobierno Regional de Los Lagos",
+    "institucion_postulante": "Municipalidad de Ancud",
+    "fondo": "Social 2019",
+    "proyecto_id": "11613",
+    "monto_clp_en_listado_financiable": 6000000
+  },
+  "transferencias-lagoverde-901": {
+    "otorgante": "Gobierno Regional de Aysén",
+    "receptor": "Municipalidad de Lago Verde",
+    "bip": "40066248-0",
+    "fecha_convenio": "2025-11-03",
+    "resolucion_afecta_gore": "203",
+    "fecha_resolucion_gore": "2025-11-10",
+    "fecha_toma_de_razon_en_acto": "2025-11-25",
+    "decreto_municipal": "901",
+    "fecha_decreto_municipal": "2025-11-26",
+    "monto_maximo_convenido_clp": 723297000,
+    "monto_maximo_autorizado_2025_clp": 241099000,
+    "imputacion": "33-03-527",
+    "mecanismo_de_rendicion_exigido": "SISREC"
+  },
+  "transferencias-conchali-673": {
+    "otorgante": "Gobierno Regional Metropolitano",
+    "receptor": "Municipalidad de Conchalí",
+    "bip": "40064836-0",
+    "fecha_convenio": "2025-01-10",
+    "resolucion_exenta_gore": "763",
+    "fecha_resolucion_gore": "2025-04-17",
+    "decreto_municipal_exento": "673",
+    "fecha_decreto_municipal": "2025-06-13",
+    "monto_aprobado_clp": 167599000
+  },
+  "transferencias-laserena-923": {
+    "otorgante": "Gobierno Regional de Coquimbo",
+    "receptor": "Municipalidad de La Serena",
+    "bip": "40055768-0",
+    "fecha_convenio": "2023-12-29",
+    "resolucion_exenta_gore": "1323",
+    "fecha_resolucion_gore": "2023-12-29",
+    "decreto_municipal": "923",
+    "fecha_decreto_municipal": "2024-03-08"
+  },
+  "transferencias-minvu-sanvicente-211": {
+    "otorgante": "SEREMI de Vivienda y Urbanismo de O’Higgins",
+    "receptor": "Municipalidad de San Vicente",
+    "convenio": "Central Oriente",
+    "resolucion_exenta_seremi": "211",
+    "fecha_resolucion": "2026-03-25",
+    "termino_fijado_en_resolucion": "2026-06-30",
+    "actos_seremi_citados": [
+      {
+        "resolucion_exenta": "1206",
+        "fecha": "2018-12-28",
+        "alcance": "Convenio de implementación y transferencia de Fase I"
+      },
+      {
+        "resolucion_exenta": "1106",
+        "fecha": "2024-11-05",
+        "alcance": "Aprobación del informe final de Fase II"
+      },
+      {
+        "resolucion_exenta": "1118",
+        "fecha": "2024-11-06",
+        "alcance": "Modificación del convenio con transferencia"
+      }
+    ]
+  },
+  "transferencias-cgr-valparaiso-1169": {
+    "informe": "1169/2015",
+    "fecha_informe": "2016-02-08",
+    "otorgante_del_tramo_municipal": "SERNATUR Región de Valparaíso",
+    "bip_programa": "30129193-0",
+    "filas": [
+      {
+        "receptor": "Municipalidad de El Tabo",
+        "monto_transferido_segun_informe_clp": 25000000,
+        "monto_gastado_segun_tabla_clp": 24987739,
+        "respaldo_del_gasto": "observado por CGR"
+      },
+      {
+        "receptor": "Municipalidad de Puchuncaví",
+        "monto_transferido_segun_informe_clp": 3000000,
+        "monto_gastado_segun_tabla_clp": 3000000,
+        "respaldo_del_gasto": "observado por CGR"
+      }
+    ]
+  },
+  "transferencias-manual-historico": {
+    "figura_35": {
+      "folio": "475512",
+      "otorgante": "Gobierno Regional del Maule",
+      "receptor": "Municipalidad de Pelluhue",
+      "fecha_ingreso": "2006-12-29",
+      "monto_clp": 3000000
+    },
+    "figura_36": {
+      "folio": "32949",
+      "otorgante": "Consejo Nacional de la Cultura y las Artes",
+      "receptor": "Municipalidad de Andacollo",
+      "fecha_ingreso": "2005-04-07",
+      "monto_clp": 1000000,
+      "estado_en_ficha": "Ingresada",
+      "fecha_decreto_en_ficha": null,
+      "monto_utilizado_en_ficha_clp": null
+    }
+  },
+  "transferencias-providencia-rendiciones": {
+    "organismo": "Municipalidad de Providencia",
+    "tipo": "Índice de rendiciones de subvenciones",
+    "meses_visibles_2026": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  }
+}
