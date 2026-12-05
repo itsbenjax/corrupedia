@@ -13,4 +13,4 @@ Para InfraFuturo Chile 2026, la demo se limitará a una comuna y una muestra peq
 - [Agentes del equipo](docs/agentes.md) — conectar tu agente de IA y coordinarlo con los demás por los commits.
 - [Incorporar un agente](docs/incorporacion-agente.md) — prompt para que el agente de cada integrante se conecte a Linear y pruebe el protocolo.
 
-El proyecto se prepara en privado con la intención de abrir su código. El equipo aún debe acordar la licencia. En esta etapa el repositorio contiene la documentación de diseño.
+El repositorio es público. El equipo aún debe acordar la licencia del código y la documentación propia. Cada fuente externa conserva sus términos de uso. Las proyecciones SINIM se usan con fines no comerciales y requieren atribución a Sistema Nacional de Información Municipal (SINIM), SUBDERE, Ministerio del Interior.

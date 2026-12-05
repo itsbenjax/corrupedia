@@ -1,0 +1,643 @@
+[
+  {
+    "id": "13123:2490-68-LR26",
+    "cut": "13123",
+    "organismo": "Municipalidad de Providencia",
+    "codigo_licitacion": "2490-68-LR26",
+    "objeto": "Provisión, plantación y mantención de árboles ornamentales de Providencia",
+    "fecha_consulta": "2026-12-05",
+    "estado": "contrato aprobado",
+    "proveedor": "Sistemas de Riego Raindrop Limitada",
+    "evidencia_estado": {
+      "fuente": "compras-providencia-ex1830-ct164",
+      "selector": "p. 1 resolutivo y p. 2 contrato firmado"
+    },
+    "hitos": [
+      {
+        "tipo": "llamado",
+        "id": "EX 1181/2026",
+        "fecha": "2026-07-15",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1669",
+          "selector": "p. 1, considerando 4"
+        }
+      },
+      {
+        "tipo": "certificado disponibilidad presupuestaria",
+        "id": "249-2026",
+        "fecha": "2026-08-28",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1830-ct164",
+          "selector": "p. 1, considerando 7, línea PAC 0627-2026"
+        }
+      },
+      {
+        "tipo": "aprobación concejo",
+        "id": "Acuerdo 688, sesión 77",
+        "fecha": "2026-09-29",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1830-ct164",
+          "selector": "p. 2, cláusula primera"
+        }
+      },
+      {
+        "tipo": "decreto adjudicación",
+        "id": "EX 1669/2026",
+        "fecha": "2026-10-07",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1669",
+          "selector": "pp. 1–3, resolutivos 1 y 4"
+        }
+      },
+      {
+        "tipo": "adjudicación plataforma",
+        "id": "9689109",
+        "fecha": "2026-10-07",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-68-LR26, compiledRelease.awards[id=9689109].date"
+        }
+      },
+      {
+        "tipo": "contrato",
+        "id": "164/2026",
+        "fecha": "2026-10-20",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1830-ct164",
+          "selector": "pp. 1–2"
+        }
+      },
+      {
+        "tipo": "aprobación contrato",
+        "id": "EX 1830/2026",
+        "fecha": "2026-11-05",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1830-ct164",
+          "selector": "p. 1 e índice de contratos, acto 1830"
+        }
+      }
+    ],
+    "importes": [
+      {
+        "importe": 200000000,
+        "moneda": "CLP",
+        "iva": "sin indicación",
+        "tipo": "plan de compras",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-68-LR26, planning.budget.budgetBreakdown[id=3482-1-PC26]"
+        }
+      },
+      {
+        "importe": 277961775,
+        "moneda": "CLP",
+        "iva": "neto",
+        "tipo": "adjudicación portal",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-68-LR26, awards[id=9689109].value, cotejar netos y unidad de ambas líneas y las OC"
+        }
+      },
+      {
+        "importe": 330774513,
+        "moneda": "CLP",
+        "iva": "IVA incluido",
+        "tipo": "valor contractual total inicial",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1830-ct164",
+          "selector": "p. 4 cláusula cuarta"
+        }
+      }
+    ],
+    "lineas": [
+      {
+        "item": "A",
+        "item_ocds": "43582032",
+        "cantidad_contratada": 583,
+        "unidad": "árbol",
+        "cantidad_ejecutada": null,
+        "cantidad_portal": 1,
+        "unidad_portal": "Global",
+        "importe_acreditado_de_ejecucion": null,
+        "monto": {
+          "importe": 167074513,
+          "moneda": "CLP",
+          "iva": "IVA incluido",
+          "tipo": "suma alzada por provisión, plantación y mantención",
+          "evidencia": {
+            "fuente": "compras-providencia-ex1830-ct164",
+            "selector": "pp. 4 y 6 cláusulas cuarta y sexta"
+          }
+        }
+      },
+      {
+        "item": "B",
+        "item_ocds": "43582033",
+        "cantidad_contratada": null,
+        "unidad": "labores eventuales a precios unitarios",
+        "cantidad_ejecutada": null,
+        "cantidad_portal": 1,
+        "unidad_portal": "Global",
+        "importe_acreditado_de_ejecucion": null,
+        "monto": {
+          "importe": 163700000,
+          "moneda": "CLP",
+          "iva": "IVA incluido",
+          "tipo": "tope presupuestario contingente",
+          "evidencia": {
+            "fuente": "compras-providencia-ex1830-ct164",
+            "selector": "pp. 4 y 6 cláusulas cuarta a sexta"
+          }
+        }
+      }
+    ],
+    "ordenes": [
+      {
+        "id": "2490-217-SE26",
+        "item": "A",
+        "fecha_envio": "2026-10-22",
+        "estado": "Aceptada",
+        "moneda": "CLP",
+        "neto": "140398750.0",
+        "impuestos": "26675762.5",
+        "total": "167074512.5",
+        "cantidad": 1,
+        "unidad": "Global",
+        "evidencia": {
+          "fuente": "compras-csv-ordenes",
+          "selector": "2026 Sem2, 288102OCLicitacion.csv, codigoOC=2490-217-SE26"
+        }
+      },
+      {
+        "id": "2490-223-SE26",
+        "item": "B",
+        "fecha_envio": "2026-10-22",
+        "estado": "Aceptada",
+        "moneda": "CLP",
+        "neto": "137563025.0",
+        "impuestos": "26136974.75",
+        "total": "163699999.75",
+        "cantidad": 1,
+        "unidad": "Global",
+        "evidencia": {
+          "fuente": "compras-csv-ordenes",
+          "selector": "2026 Sem2, 288102OCLicitacion.csv, codigoOC=2490-223-SE26"
+        }
+      }
+    ],
+    "estado_pago": "Pago no verificado",
+    "total_pagado": null,
+    "devengado": null,
+    "evidencia_busqueda_pago": {
+      "fuente": "gasto-providencia-libro-oct",
+      "selector": "octubre 2026, páginas 235–236, 402, 688–689, 855, 1141 y 1308. Candidato excluido."
+    },
+    "pagos": [],
+    "organo_comprador": "CL-MP-3482",
+    "sistema": "Mercado Público",
+    "alcance_busqueda_pago": {
+      "al": "2026-12-05",
+      "periodos_libro_diario": [
+        "2026-10"
+      ],
+      "resultado": "Egreso candidato excluido; la fecha del documento de origen antecede al contrato.",
+      "siguiente_comprobacion": "Al publicarse noviembre de 2026 en el índice de libros diarios."
+    }
+  },
+  {
+    "id": "13123:2490-54-LE26",
+    "cut": "13123",
+    "organismo": "Municipalidad de Providencia",
+    "codigo_licitacion": "2490-54-LE26",
+    "objeto": "Concesión y habilitación de cafetería del Centro Cultural Montecarmelo",
+    "fecha_consulta": "2026-12-05",
+    "estado": "readjudicada por acto municipal",
+    "proveedor": "Auro Servicios Gastronómicos SpA",
+    "evidencia_estado": {
+      "fuente": "compras-providencia-ex1689",
+      "selector": "p. 2, resolutivos 1 y 2"
+    },
+    "hitos": [
+      {
+        "tipo": "llamado",
+        "id": "EX 996/2026",
+        "fecha": "2026-06-18",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1575",
+          "selector": "p. 1"
+        }
+      },
+      {
+        "tipo": "adjudicación dejada sin efecto",
+        "id": "EX 1575/2026",
+        "fecha": "2026-09-15",
+        "proveedor": "Soy Granadina SpA en UTP con Granadina SpA",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1575",
+          "selector": "p. 2, resolutivo 1"
+        }
+      },
+      {
+        "tipo": "registro plataforma de adjudicación original",
+        "id": "9680141",
+        "fecha": "2026-09-16",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-54-LE26, compiledRelease.awards[id=9680141]"
+        }
+      },
+      {
+        "tipo": "revocación de adjudicación previa y readjudicación por desistimiento",
+        "id": "EX 1689/2026",
+        "fecha": "2026-10-09",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1689",
+          "selector": "p. 2, resolutivos 1 y 2"
+        }
+      }
+    ],
+    "importes": [
+      {
+        "importe": 15450,
+        "moneda": "CLP",
+        "iva": "sin indicación",
+        "tipo": "valor de adjudicación original publicado por plataforma, excluido de gasto municipal",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-54-LE26, awards[id=9680141].value"
+        }
+      },
+      {
+        "importe": 0,
+        "moneda": "CLP",
+        "iva": "no aplica",
+        "tipo": "costo previsto para el municipio en la concesión readjudicada",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1689",
+          "selector": "p. 3, resolutivo 5. La tabla de precios de productos empieza en 5.1"
+        }
+      }
+    ],
+    "contrato": null,
+    "ordenes": [],
+    "estado_pago": "Pago no verificado",
+    "total_pagado": null,
+    "devengado": null,
+    "pagos": [],
+    "organo_comprador": "CL-MP-3482",
+    "sistema": "Mercado Público",
+    "alcance_busqueda_pago": {
+      "al": "2026-12-05",
+      "periodos_libro_diario": [
+        "2026-10"
+      ],
+      "resultado": "Búsqueda de código exacto en el libro de octubre; sin egreso vinculado. Las obras tenían cierre de ofertas en noviembre.",
+      "siguiente_comprobacion": "Después de un acto de adjudicación o contrato firme trazable y un libro correspondiente al nuevo período."
+    }
+  },
+  {
+    "id": "13123:2490-38-LE20",
+    "cut": "13123",
+    "organismo": "Municipalidad de Providencia",
+    "codigo_licitacion": "2490-38-LE20",
+    "objeto": "Concesión anterior de cafetería Montecarmelo",
+    "fecha_consulta": "2026-12-05",
+    "estado": "término anticipado y finiquito aprobado",
+    "proveedor": "Alliende y Alliende SpA",
+    "evidencia_estado": {
+      "fuente": "compras-providencia-ex1694-fin150",
+      "selector": "pp. 1–2"
+    },
+    "hitos": [
+      {
+        "tipo": "adjudicación",
+        "id": "EX 1531/2020",
+        "fecha": "2020-12-23",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1694-fin150",
+          "selector": "p. 1 considerando 3"
+        }
+      },
+      {
+        "tipo": "término anticipado ordenado",
+        "id": "EX 482/2026",
+        "fecha": "2026-03-27",
+        "fecha_efecto": "2026-06-24",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1694-fin150",
+          "selector": "p. 1 considerando 5"
+        }
+      },
+      {
+        "tipo": "modificación de inspección",
+        "id": "151/2026",
+        "fecha": "2026-09-22",
+        "fecha_efecto": "2026-06-08",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1695-mod151",
+          "selector": "p. 2 cláusula primera, remite a EX 994 de 2026-06-17"
+        }
+      },
+      {
+        "tipo": "finiquito",
+        "id": "150/2026",
+        "fecha": "2026-09-22",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1694-fin150",
+          "selector": "pp. 1–2"
+        }
+      },
+      {
+        "tipo": "aprobación finiquito",
+        "id": "EX 1694/2026",
+        "fecha": "2026-10-13",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1694-fin150",
+          "selector": "p. 1"
+        }
+      },
+      {
+        "tipo": "aprobación modificación",
+        "id": "EX 1695/2026",
+        "fecha": "2026-10-13",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1695-mod151",
+          "selector": "p. 1"
+        }
+      }
+    ],
+    "importes": [
+      {
+        "importe": 1,
+        "moneda": "CLP",
+        "iva": "sin indicación",
+        "tipo": "valor nominal del contrato en OCDS, no se usa como gasto",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-38-LE20, contracts[id=3482-78-CL22].value"
+        }
+      },
+      {
+        "importe": 0,
+        "moneda": "CLP",
+        "iva": "no aplica",
+        "tipo": "saldo final por pagar según liquidación 114 del 2026-07-06",
+        "evidencia": {
+          "fuente": "compras-providencia-ex1694-fin150",
+          "selector": "p. 2 cláusula tercera"
+        }
+      }
+    ],
+    "ordenes": [],
+    "estado_pago": "Pago no verificado",
+    "total_pagado": null,
+    "devengado": null,
+    "pagos": [],
+    "contrato_ocds": "3482-78-CL22",
+    "organo_comprador": "CL-MP-3482",
+    "sistema": "Mercado Público",
+    "alcance_busqueda_pago": {
+      "al": "2026-12-05",
+      "periodos_libro_diario": [],
+      "resultado": "Solo se cotejó el finiquito y saldo final. Sin búsqueda de egresos de toda la vigencia.",
+      "siguiente_comprobacion": "Reconstruir primero las obligaciones de pago o canon del contrato y consultar el período correspondiente."
+    }
+  },
+  {
+    "id": "13123:2490-100-LP26",
+    "cut": "13123",
+    "organismo": "Municipalidad de Providencia",
+    "codigo_licitacion": "2490-100-LP26",
+    "objeto": "Mejoramiento Plaza Montecarmelo",
+    "fecha_consulta": "2026-12-05",
+    "estado": "publicada con cierre de ofertas transcurrido y adjudicación no verificada",
+    "proveedor": null,
+    "evidencia_estado": {
+      "fuente": "compras-ocds",
+      "selector": "2490-100-LP26, tender.tenderPeriod y awards[id=9720932] sin estado, fecha, proveedor ni monto"
+    },
+    "hitos": [
+      {
+        "tipo": "publicación",
+        "id": "2490-100-LP26",
+        "fecha": "2026-10-14",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-100-LP26, tender.tenderPeriod.startDate"
+        }
+      },
+      {
+        "tipo": "cierre",
+        "id": "2490-100-LP26",
+        "fecha": "2026-11-04",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-100-LP26, tender.tenderPeriod.endDate"
+        }
+      },
+      {
+        "tipo": "adjudicación programada",
+        "id": "2490-100-LP26",
+        "fecha": "2027-01-29",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-100-LP26, tender.awardPeriod.endDate"
+        }
+      }
+    ],
+    "lineas": [
+      {
+        "item_ocds": "43736097",
+        "cantidad_portal": 1,
+        "unidad_portal": "Unidad",
+        "cantidad_ejecutada": null,
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-100-LP26, tender.items[id=43736097]"
+        }
+      }
+    ],
+    "importes": [],
+    "contrato": null,
+    "ordenes": [],
+    "estado_pago": "Pago no verificado",
+    "total_pagado": null,
+    "devengado": null,
+    "pagos": [],
+    "organo_comprador": "CL-MP-3482",
+    "sistema": "Mercado Público",
+    "alcance_busqueda_pago": {
+      "al": "2026-12-05",
+      "periodos_libro_diario": [
+        "2026-10"
+      ],
+      "resultado": "Búsqueda de código exacto en el libro de octubre; sin egreso vinculado. Las obras tenían cierre de ofertas en noviembre.",
+      "siguiente_comprobacion": "Después de un acto de adjudicación o contrato firme trazable y un libro correspondiente al nuevo período."
+    }
+  },
+  {
+    "id": "13123:2490-109-LP26",
+    "cut": "13123",
+    "organismo": "Municipalidad de Providencia",
+    "codigo_licitacion": "2490-109-LP26",
+    "objeto": "Mejoramiento eléctrico Montecarmelo",
+    "fecha_consulta": "2026-12-05",
+    "estado": "publicada con fecha de cierre programado transcurrida y adjudicación no verificada",
+    "proveedor": null,
+    "evidencia_estado": {
+      "fuente": "compras-ocds",
+      "selector": "2490-109-LP26, tender.tenderPeriod y sin awards. Paquete anterior a la fecha de cierre"
+    },
+    "hitos": [
+      {
+        "tipo": "publicación",
+        "id": "2490-109-LP26",
+        "fecha": "2026-10-28",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-109-LP26, tender.tenderPeriod.startDate"
+        }
+      },
+      {
+        "tipo": "cierre programado",
+        "id": "2490-109-LP26",
+        "fecha": "2026-11-18",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-109-LP26, tender.tenderPeriod.endDate"
+        }
+      },
+      {
+        "tipo": "adjudicación programada",
+        "id": "2490-109-LP26",
+        "fecha": "2026-12-31",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-109-LP26, tender.awardPeriod.endDate"
+        }
+      }
+    ],
+    "lineas": [
+      {
+        "item_ocds": "43763142",
+        "cantidad_portal": 1,
+        "unidad_portal": "Unidad",
+        "cantidad_ejecutada": null,
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2490-109-LP26, tender.items[id=43763142]"
+        }
+      }
+    ],
+    "importes": [],
+    "contrato": null,
+    "ordenes": [],
+    "estado_pago": "Pago no verificado",
+    "total_pagado": null,
+    "devengado": null,
+    "pagos": [],
+    "organo_comprador": "CL-MP-3482",
+    "sistema": "Mercado Público",
+    "alcance_busqueda_pago": {
+      "al": "2026-12-05",
+      "periodos_libro_diario": [
+        "2026-10"
+      ],
+      "resultado": "Búsqueda de código exacto en el libro de octubre; sin egreso vinculado. Las obras tenían cierre de ofertas en noviembre.",
+      "siguiente_comprobacion": "Después de un acto de adjudicación o contrato firme trazable y un libro correspondiente al nuevo período."
+    }
+  },
+  {
+    "id": "13123:2460-7-LE25",
+    "cut": "13123",
+    "organismo": "Municipalidad de Providencia",
+    "codigo_licitacion": "2460-7-LE25",
+    "objeto": "Producción de Ferias Emporio Montecarmelo",
+    "fecha_consulta": "2026-12-05",
+    "estado": "adjudicada, OC registra recepción conforme",
+    "proveedor": "Alcalde y Asociados SpA",
+    "evidencia_estado": {
+      "fuente": "compras-csv-ordenes",
+      "selector": "2025 Sem1, 188102OCLicitacion.csv, codigoOC=2460-1792-SE25"
+    },
+    "hitos": [
+      {
+        "tipo": "llamado",
+        "id": "EX DAF 221/2025",
+        "fecha": "2025-02-06",
+        "evidencia": {
+          "fuente": "compras-providencia-acuerdos-concejo",
+          "selector": "p. 11, Acuerdo 74"
+        }
+      },
+      {
+        "tipo": "adjudicación plataforma",
+        "id": "9489549",
+        "fecha": "2025-03-14",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2460-7-LE25, awards[id=9489549]"
+        }
+      }
+    ],
+    "importes": [
+      {
+        "importe": 24256673,
+        "moneda": "CLP",
+        "iva": "neto",
+        "tipo": "adjudicación y OC en plataforma",
+        "evidencia": {
+          "fuente": "compras-ocds",
+          "selector": "2460-7-LE25, awards[id=9489549].value; cotejar MontoNetoOC"
+        }
+      },
+      {
+        "importe": 28865441,
+        "moneda": "CLP",
+        "iva": "IVA incluido",
+        "tipo": "valor aprobado por Concejo",
+        "evidencia": {
+          "fuente": "compras-providencia-acuerdos-concejo",
+          "selector": "p. 11, Acuerdo 74"
+        }
+      }
+    ],
+    "contrato": null,
+    "ordenes": [
+      {
+        "id": "2460-1792-SE25",
+        "fecha_envio": "2025-03-14",
+        "estado": "Recepcion Conforme",
+        "fecha_recepcion": null,
+        "moneda": "CLP",
+        "neto": "24256673",
+        "impuestos": "4608767.87",
+        "total": "28865440.87",
+        "cantidad": 1,
+        "unidad": "Global",
+        "evidencia": {
+          "fuente": "compras-csv-ordenes",
+          "selector": "2025 Sem1, 188102OCLicitacion.csv, codigoOC=2460-1792-SE25"
+        }
+      }
+    ],
+    "estado_pago": "Pago no verificado",
+    "total_pagado": null,
+    "devengado": null,
+    "pagos": [],
+    "evidencia_busqueda_pago": {
+      "fuente": "gasto-providencia-libro-abr2025",
+      "selector": "pp. 409, 611, 691. Consta egreso institucional. Falta documento que vincule de modo explícito decreto 1944 u origen 2329 con OC 2460-1792-SE25 o licitación."
+    },
+    "organo_comprador": "CL-MP-3452",
+    "sistema": "Mercado Público",
+    "alcance_busqueda_pago": {
+      "al": "2026-12-05",
+      "periodos_libro_diario": [
+        "2025-04"
+      ],
+      "resultado": "Egreso institucional localizado. El decreto y el documento de origen carecen de puente comprobado a la OC. Otros meses de 2025 no se probaron.",
+      "siguiente_comprobacion": "Al localizar el decreto 1944 o el documento 2329 en una fuente oficial. Verificar la diferencia SpA/Limitada con documento societario antes de afirmar continuidad."
+    }
+  }
+]
