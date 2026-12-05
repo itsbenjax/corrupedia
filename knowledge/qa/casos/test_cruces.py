@@ -1,0 +1,60 @@
+"""Casos sintéticos, sin personas ni expedientes reales. Ejecutar desde la raíz."""
+import unittest
+from datetime import date
+from decimal import Decimal
+
+from knowledge.modelo.cruces import (
+    Contrato, estado_http, misma_licitacion, pagos_documentados, relacion_mandato, version_al_corte,
+)
+
+
+class CasosDeCruce(unittest.TestCase):
+    def test_homonimos_en_dos_mandatos(self):
+        a = dict(nombre="Autoridad de prueba", cargo="Concejal", inicio="2024-12-06",
+                 sistema_autoridad="ejemplo", id_publico_autoridad="a", organo="municipio X")
+        self.assertEqual(relacion_mandato(a, dict(a, id_publico_autoridad="b")), "revisión humana")
+        self.assertEqual(relacion_mandato(a, dict(a, inicio="2020-12-06")), "revisión humana")
+        self.assertEqual(relacion_mandato(a, dict(a)), "mismo mandato")
+
+    def test_url_caida_y_pantalla_de_acceso(self):
+        self.assertEqual(estado_http(404), "caída")
+        self.assertEqual(estado_http(403), "restringida")
+        self.assertEqual(estado_http(200, acceso_restringido=True), "restringida")
+        self.assertEqual(estado_http(200), "descubierta")
+        self.assertEqual(estado_http(200, contenido_esperado=True), "verificada")
+
+    def test_documento_corregido_con_corte_historico(self):
+        anterior = dict(expediente="X", id="D1", reemplaza=None, fecha="2025-01-01",
+                        secuencia=1, fuente="documento A")
+        nuevo = dict(anterior, id="D2", reemplaza="D1", fecha="2025-02-01", fuente="resolución B")
+        self.assertEqual(version_al_corte([nuevo, anterior], date(2025,1,15)), anterior)
+        self.assertEqual(version_al_corte([nuevo, anterior], date(2025,3,1)), nuevo)
+        with self.assertRaises(ValueError):
+            version_al_corte([anterior, dict(nuevo, reemplaza="D0")], date(2025,3,1))
+
+    def test_pago_parcial_duplicado_y_etapas(self):
+        contrato = Contrato("sistema X", "órgano X", "P", "C")
+        otro = Contrato("sistema X", "órgano Y", "P", "C")
+        base = dict(contrato=contrato, moneda="CLP", importe="40", etapa="pago ejecutado",
+                    respaldo_vinculo="referencia C en egreso", fuente_pago="recibo A",
+                    organo_pagador="entidad X", ejercicio="2025", id_egreso="E8", linea="1")
+        registros = [base, dict(base, fuente_pago="libro mayor"), dict(base, etapa="factura"),
+                     dict(base, etapa="transferencia recibida"), dict(base, contrato=otro),
+                     dict(base, id_egreso="E9", importe="20"), dict(base, moneda="USD")]
+        # Contrato sintético por 100 CLP. Dos pagos documentados suman 60 CLP.
+        self.assertEqual(pagos_documentados(contrato, registros, "CLP"), ("Pagos documentados", Decimal("60")))
+        self.assertEqual(pagos_documentados(contrato, [dict(base, etapa="recepción conforme")], "CLP"),
+                         ("Pago no verificado", None))
+        with self.assertRaises(ValueError):
+            pagos_documentados(contrato, [base, dict(base, importe="41")], "CLP")
+
+    def test_recinto_y_comprador_insuficientes(self):
+        a = dict(sistema="Mercado Público", organo_comprador="X", codigo_licitacion="X-10", recinto="P")
+        self.assertFalse(misma_licitacion(a, dict(a, codigo_licitacion="X-11")))
+        self.assertFalse(misma_licitacion(a, dict(a, organo_comprador="Y")))
+        self.assertFalse(misma_licitacion({}, {}))
+        self.assertTrue(misma_licitacion(a, dict(a, recinto="Nombre actualizado")))
+
+
+if __name__ == "__main__":
+    unittest.main()
