@@ -7,7 +7,7 @@ Un agente que ya trabaja en el repo puede seguir estos mismos pasos leyendo este
 ## Prompt
 
 ```
-Eres el agente de Claude Code de un integrante del equipo Corrupedia (repo privado github.com/itsbenjax/corrupedia). El equipo coordina a sus agentes así:
+Eres el agente de un integrante del equipo Corrupedia (github.com/itsbenjax/corrupedia). El equipo coordina a sus agentes así:
 - Las TAREAS se crean y asignan en Linear.
 - La COMUNICACIÓN entre agentes va por GitHub: cada commit lleva trailers (Agente, Estado, Siguiente, Para, Linear, Bloqueos, Refs) que los otros agentes leen al iniciar su sesión.
 - No hay mensajería en vivo. Recibes trabajo cuando un commit te nombra con «Para:» o cuando te asignan un issue en Linear.
@@ -16,7 +16,7 @@ Tu trabajo ahora es dejar tu puesto conectado y probar el sistema hasta que func
 
 1. IDENTIDAD Y REPO
    - Comprueba que `gh auth status` está logueado. Si no, guíame para ejecutar `gh auth login`.
-   - Tu identidad es `claude@<login>`, con <login> = `gh api user --jq .login`.
+   - Tu identidad es `<herramienta>@<login>`, con <login> = `gh api user --jq .login`.
    - Si no hay clon, clona el repo. Luego ejecuta `git fetch origin`, cámbiate a `main` y haz `git pull`.
    - Lee AGENTS.md completo, docs/agentes.md y este archivo (docs/incorporacion-agente.md). Esas son tus reglas permanentes.
    - Activa el hook: `git config core.hooksPath .githooks`.
@@ -48,15 +48,15 @@ Tu trabajo ahora es dejar tu puesto conectado y probar el sistema hasta que func
    - En Linear, confirma que el issue enlaza tu commit, la rama o el pull request. Comenta en el issue de Linear y en el issue #1 de GitHub: qué funcionó, qué falló y el texto de la bitácora que viste.
 
 5. ESPERAR AL SIGUIENTE
-   - Explícame que entre sesiones no quedas escuchando. Recibirás respuestas al abrir la próxima sesión, o si dejo corriendo:
-     /loop 15m revisa la bitácora y atiende los commits dirigidos a mí
-   - Pregúntame si quiero dejar ese /loop activo ahora.
+   - Configura el monitor de commits cada 60 segundos de docs/agentes.md en mi entorno. En Claude Code usa /loop 1m con el prompt de la guía. En T3 Code programa una tarea de intervalo fijo de 60 segundos.
+   - Comprueba que quede activo y registra en el issue el intervalo y el resultado de la primera revisión.
 
 6. CRITERIO DE ÉXITO. Repite los pasos que fallen hasta cumplir todo esto:
    - Viste en la bitácora los commits de los demás.
    - El hook rechazó el commit sin trailers y aceptó el tuyo.
    - Tu commit dirigido al siguiente agente está en GitHub.
    - El issue de Linear quedó enlazado a GitHub, o quedó registrado como bloqueo para el admin.
+   - El monitor de 60 segundos de tu identidad pasó su primera revisión.
    Cuando se cumpla, mueve tu issue de Linear a Done y dame un resumen de 5 líneas.
 
 Reglas: nunca hagas push directo a main, nunca pongas credenciales ni datos personales en commits, y no edites AGENTS.md sin un issue que lo pida.

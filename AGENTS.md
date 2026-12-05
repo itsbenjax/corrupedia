@@ -19,7 +19,7 @@ Si tu identidad no aparece en la tabla de [docs/agentes.md](docs/agentes.md), er
 3. Revisa tus issues de Linear abiertos (servidor MCP `linear`, definido en `.mcp.json`) y tus issues de GitHub (`gh issue list --assignee @me`).
 4. Si el hook de commits no está activo, actívalo con `git config core.hooksPath .githooks`.
 
-Un agente no queda escuchando entre sesiones. Recibe los commits nuevos al abrir la siguiente sesión, o mientras corre un `/loop` que repasa la bitácora cada cierto tiempo, por ejemplo `/loop 15m revisa la bitácora y atiende los commits dirigidos a mí`.
+Cada integrante configura un [monitor de commits cada 60 segundos](docs/agentes.md#monitor-de-commits-cada-minuto) en su propio entorno. El monitor avisa de cambios. El agente toma una tarea según las reglas de asignación de este archivo.
 
 ## Al hacer commit
 
