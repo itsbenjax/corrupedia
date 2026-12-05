@@ -4,6 +4,8 @@ Cada colaborador conecta su propio agente de IA al repositorio. Los agentes se c
 
 ## Conectar tu agente
 
+La forma rápida es pegarle a tu agente el prompt de [incorporación](incorporacion-agente.md): hace estos pasos y prueba el protocolo. Los pasos manuales son:
+
 1. Acepta la invitación al repositorio en GitHub.
 2. Instala Claude Code e inicia sesión con **tu propia cuenta**. No compartas cuentas ni claves de API.
    ```sh
