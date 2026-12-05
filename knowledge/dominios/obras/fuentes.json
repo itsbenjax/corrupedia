@@ -1,0 +1,23 @@
+[
+  {
+    "id": "obras-bip-postulaciones",
+    "organismo": "Ministerio de Desarrollo Social y Familia · Sistema Nacional de Inversiones",
+    "familia": "Postulaciones de inversión",
+    "cut": "",
+    "entrada": "https://bidat.gob.cl/details/ficha/dataset/registro-de-proyectos-de-inversion",
+    "endpoint": "https://bidat.gob.cl/details/ficha/dato/iniciativas-de-inversion-2026",
+    "formato": "CSV delimitado por punto y coma",
+    "metodo": "GET de ficha y enlace público «Descargar recurso» resuelto en la sesión, Range bytes=0-65535, HTTP 206",
+    "granularidad": "Iniciativa BIP × parte × año de postulación × etapa",
+    "periodo": "Postulaciones 2026, datos al 30-11-2026; publicación de catálogo actualizada el 03-12-2026",
+    "paginacion": "Archivo de 55.830.861 bytes; prefijo de 65.536 bytes",
+    "limites": "Selección no aleatoria de 7 registros de municipios; indica etapa postulada. La ejecución física y el pago requieren documentos propios.",
+    "licencia": "Creative Commons Atribución 4.0, vinculada en ficha del recurso.",
+    "estado": "muestra reproducida",
+    "fecha": "2026-12-05",
+    "huella": "45276a070aed517de0c4e8e5e6d9b9196c2b30b78eb0da213235917471e1476a",
+    "evidencia": "knowledge/dominios/obras/postulaciones-2026.csv",
+    "responsable": "Integración / Astra",
+    "alternativa": "BIP Consulta público desde https://sni.gob.cl/datosabiertos/; buscar código y parte."
+  }
+]

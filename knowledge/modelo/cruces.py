@@ -1,0 +1,83 @@
+"""Reglas mínimas para enlazar evidencia. Las claves deben proceder de las fuentes."""
+from dataclasses import dataclass
+from datetime import date
+from decimal import Decimal
+
+
+def misma_licitacion(a, b):
+    """Ambos documentos deben identificar la misma licitación y la entidad compradora."""
+    campos = ("sistema", "organo_comprador", "codigo_licitacion")
+    return all(isinstance(a.get(k), str) and a[k].strip() and a[k] == b.get(k) for k in campos)
+
+
+def relacion_mandato(a, b):
+    """Un nombre y un cargo pueden repetirse incluso dentro del mismo organismo."""
+    campos = ("sistema_autoridad", "id_publico_autoridad", "organo", "cargo", "inicio")
+    if not all(a.get(k) and a[k] == b.get(k) for k in campos):
+        return "revisión humana"
+    if a.get("fin") and b.get("fin") and a["fin"] != b["fin"]:
+        return "revisión humana"
+    return "mismo mandato"
+
+
+def estado_http(status, contenido_esperado=False, acceso_restringido=False):
+    if acceso_restringido or status in (401, 403, 429):
+        return "restringida"
+    if status in (404, 410) or 500 <= status < 600:
+        return "caída"
+    if 200 <= status < 300 and contenido_esperado:
+        return "verificada"
+    return "descubierta"
+
+
+def version_al_corte(versiones, corte):
+    """Dentro de un mismo expediente ordena sustituciones expresas con fecha y evidencia."""
+    candidatas = sorted((v for v in versiones if date.fromisoformat(v["fecha"]) <= corte),
+                        key=lambda v: (v["fecha"], v["secuencia"]))
+    vigente = None
+    vistos = set()
+    for v in candidatas:
+        if (not v["fuente"] or not v["id"] or v["id"] in vistos
+                or v["reemplaza"] != (vigente["id"] if vigente else None)
+                or (vigente and v["expediente"] != vigente["expediente"])):
+            raise ValueError("Cadena documental ambigua o incompleta")
+        vistos.add(v["id"])
+        vigente = v
+    return vigente
+
+
+@dataclass(frozen=True)
+class Contrato:
+    sistema: str
+    organo_comprador: str
+    proceso: str
+    documento: str
+
+
+def pagos_documentados(contrato, movimientos, moneda):
+    """Suma solo egresos con clave contractual documentada y línea de pago canónica.
+
+    El llamador concilia el identificador de tesorería antes de integrar fuentes.
+    Sin clave de egreso, el movimiento queda pendiente de revisión.
+    """
+    if not isinstance(contrato, Contrato) or not all((contrato.sistema, contrato.organo_comprador,
+            contrato.proceso, contrato.documento, moneda)):
+        raise ValueError("Falta identificar el contrato o la moneda")
+    vistos = {}
+    for m in movimientos:
+        if (m.get("contrato") != contrato or m.get("moneda") != moneda
+                or m.get("etapa") != "pago ejecutado" or not m.get("respaldo_vinculo")
+                or not m.get("fuente_pago")):
+            continue
+        clave = tuple(m.get(k) for k in ("organo_pagador", "ejercicio", "id_egreso", "linea"))
+        if not all(x is not None and str(x).strip() for x in clave) or m.get("importe") is None:
+            continue
+        importe = Decimal(str(m["importe"]))
+        if not importe.is_finite() or importe < 0:
+            raise ValueError("Reverso o importe inválido: conciliar antes de sumar")
+        if clave in vistos and vistos[clave] != importe:
+            raise ValueError("Dos importes para la misma línea de egreso")
+        vistos[clave] = importe
+    if not vistos:
+        return "Pago no verificado", None
+    return "Pagos documentados", sum(vistos.values(), Decimal("0"))
