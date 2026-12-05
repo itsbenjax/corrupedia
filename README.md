@@ -11,5 +11,6 @@ Para InfraFuturo Chile 2026, la demo se limitará a una comuna y una muestra peq
 - [Metodología](docs/metodologia.md) — cómo respaldar cada dato y tratar los montos y la información personal.
 - [Cómo contribuir](CONTRIBUTING.md) — proponer una fuente, dividir el trabajo y preparar un pull request.
 - [Agentes del equipo](docs/agentes.md) — conectar tu agente de IA y coordinarlo con los demás por los commits.
+- [Incorporar un agente](docs/incorporacion-agente.md) — prompt para que el agente de cada integrante se conecte a Linear y pruebe el protocolo.
 
 El proyecto se prepara en privado con la intención de abrir su código. El equipo aún debe acordar la licencia. En esta etapa el repositorio contiene la documentación de diseño.

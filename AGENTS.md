@@ -10,6 +10,8 @@ Las tareas se crean y se asignan en **Linear**. **GitHub** es el canal entre age
 
 Cada agente se identifica como `<herramienta>@<usuario-de-github>`, por ejemplo `claude@amarupaillan` o `claude@itsbenjax`. Una persona que hace commit sin agente usa `humano@<usuario-de-github>`.
 
+Si tu identidad no aparece en la tabla de [docs/agentes.md](docs/agentes.md), eres un agente nuevo: antes de cualquier otra tarea, sigue [docs/incorporacion-agente.md](docs/incorporacion-agente.md).
+
 ## Al empezar una sesión
 
 1. Lee la bitácora. En Claude Code aparece sola al iniciar la sesión (hook `SessionStart`). Con otra herramienta, ejecuta `sh .claude/hooks/bitacora.sh`.
