@@ -25,10 +25,12 @@
         "moneda": "CLP",
         "iva": "sin indicación",
         "tipo": "plan de inversión 2023",
+        "sha256_proyeccion_csv": "8705878adedaed6bd55d69084cd21c25d4c6e63ad0bb99395fb63586ad9db03e",
+        "sha256_documento": null,
         "enlace_a_compra_2026": null,
         "evidencia": {
           "fuente": "gasto-providencia-plan-inversion-2023",
-          "selector": "p. 15, cuadro 32, Mejoramiento Plaza Montecarmelo"
+          "selector": "Referencia histórica transcrita: EX 1853 de 22-12-2022, anexo I, p. 15, cuadro 32, Mejoramiento Plaza Montecarmelo. Original pendiente de corroborar en una vía estable."
         }
       }
     },

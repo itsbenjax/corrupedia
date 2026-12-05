@@ -1,0 +1,173 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "02101",
+  "region_cut": "02",
+  "region": "Antofagasta",
+  "comuna_asiento": "Antofagasta",
+  "entidad": "Municipalidad de Antofagasta",
+  "comunas_administradas": [
+    {
+      "cut": "02101",
+      "nombre": "Antofagasta"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "muestra reproducida",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "verificada",
+    "actos": "muestra reproducida",
+    "obras": "descubierta",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/02.csv",
+      "localizador": "CUT 02101; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/02.csv",
+      "localizador": "CUT 02101; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/02.csv",
+      "localizador": "CUT 02101; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/02.csv",
+      "localizador": "CUT 02101; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 10, id 12902, rol F73-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU009 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU009"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-2.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2430-45-LP26 · publicado 2026-05-08 · institución 87653 · unidad CL-MP-3422 · adjudicaciones activas 9655627"
+    },
+    {
+      "familia": "adjudicaciones",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-2.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2430-45-LP26 · publicado 2026-05-08 · institución 87653 · unidad CL-MP-3422 · adjudicaciones activas 9655627"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 14 · institución 87653 en directorio · 2092 OC"
+    },
+    {
+      "familia": "actos",
+      "estado": "restringida",
+      "fuente": "documentos-antofagasta-ordenanza-2",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "Candidato | Ordenanza 2, visto 3 y cuerpo. El certificado 343 registra la aprobación del Concejo en sesión 18 del 15 de junio de 2011 para reglamentar la entrega de fondos a personas jurídicas. | robots respondió HTML"
+    },
+    {
+      "familia": "actos",
+      "estado": "muestra reproducida",
+      "fuente": "documentos-antofagasta-ordenanza-3",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "CVE 2773103, p. 1, Ordenanza 3, vistos y artículos 1–2. Regula la separación de residuos de envases y embalajes. Certificado 538/2025, sesión 25 del 2 de septiembre de 2025."
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "descubierta",
+      "fuente": "documentos-antofagasta-cuenta-2025",
+      "evidencia": "knowledge/territorio/documentos/evidencia.json",
+      "localizador": "Candidato | Pp. 100–101, Dirección de Secretaría Municipal y Oficina de Concejo Municipal. Enumera actividades y actos emitidos en 2025. | presupuesto de bytes agotado"
+    },
+    {
+      "familia": "actos",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-02101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/home/municipalidad/cosoc/actas-cosoc"
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-02101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica"
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "verificada",
+      "fuente": "portales-antofagasta-cuentas-indice",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "indice | Entrada de Cuenta Pública, sección y edición 2024 | https://www.municipalidaddeantofagasta.cl/index.php/cuenta-publica"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-02101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/home/municipalidad/direcciones-municipales/direccion-de-obras-municipales"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-02101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "02101 | https://www.municipalidaddeantofagasta.cl | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-02101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.municipalidaddeantofagasta.cl/index.php/transparencia-cmdr"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "02101",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": "territorio-mop-dpa-02101-2018"
+      }
+    ]
+  }
+}

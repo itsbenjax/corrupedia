@@ -94,15 +94,21 @@
         "receptor": "Municipalidad de El Tabo",
         "monto_transferido_segun_informe_clp": 25000000,
         "monto_gastado_segun_tabla_clp": 24987739,
-        "respaldo_del_gasto": "observado por CGR"
+        "respaldo_del_gasto": "observado por CGR",
+        "cut": "05605",
+        "pagina_pdf": 48
       },
       {
         "receptor": "Municipalidad de Puchuncaví",
         "monto_transferido_segun_informe_clp": 3000000,
         "monto_gastado_segun_tabla_clp": 3000000,
-        "respaldo_del_gasto": "observado por CGR"
+        "respaldo_del_gasto": "observado por CGR",
+        "cut": "05105",
+        "pagina_pdf": 48
       }
-    ]
+    ],
+    "tipo_evidencia": "importe informado en auditoría",
+    "comprobantes_desembolso_e_ingreso": "sin cotejo"
   },
   "transferencias-manual-historico": {
     "figura_35": {

@@ -1,0 +1,110 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "06117",
+  "region_cut": "06",
+  "region": "Libertador General Bernardo O'Higgins",
+  "comuna_asiento": "San Vicente",
+  "entidad": "Municipalidad de San Vicente",
+  "comunas_administradas": [
+    {
+      "cut": "06117",
+      "nombre": "San Vicente"
+    }
+  ],
+  "familias": {
+    "sitio": "descubierta",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "muestra reproducida",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "sin muestra en este corte",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/06.csv",
+      "localizador": "CUT 06117; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/06.csv",
+      "localizador": "CUT 06117; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/06.csv",
+      "localizador": "CUT 06117; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/06.csv",
+      "localizador": "CUT 06117; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 304, id 13196, rol F367-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU303 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU303"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 154 · institución 135559 en directorio · 1790 OC"
+    },
+    {
+      "familia": "transferencias_instrumentos",
+      "estado": "muestra reproducida",
+      "fuente": "transferencias-minvu-sanvicente-211",
+      "evidencia": "knowledge/dominios/transferencias/proyecciones.json",
+      "localizador": "Resolución Exenta 211 de 25-03-2026, pp. 1 y 3, resuelvo III. Prórroga del convenio Central Oriente. Emisor: SEREMI de Vivienda y Urbanismo de O’Higgins. Receptor: Municipalidad de San Vicente."
+    },
+    {
+      "familia": "sitio",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-06117",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "06117 | https://www.municipalidadsanvicente.cl | robots respondió HTML"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "06117",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

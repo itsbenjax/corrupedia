@@ -1,0 +1,401 @@
+{
+  "sha256_proyecciones": {
+    "transferencias-ancud-26": "fcf4cac85f6d017cda1b65bbb7428ea9ce3f521930fd68c95443e094b58ac5fd",
+    "transferencias-loslagos-social-2019": "95e97a57755fe21ab657359440e11070ab6f7950c27a3f68d0b40277e8bcd0a8",
+    "transferencias-lagoverde-901": "dccf941ffc24dd22c8293e4afb3e2f97bff1dbae4cbf3ea440e10779f8d221a2",
+    "transferencias-conchali-673": "11e11bc28fd1fcbc98b3ba51a1ddad7d26343b3b42363a49bfd3f8febebd5717",
+    "transferencias-laserena-923": "3813455b09ae8aca86221a39eba4a7009f5683c99aa973d8324cc548457c4b3d",
+    "transferencias-minvu-sanvicente-211": "2da8e1762422de5b3911b3126b509b5b333a8071ed0fb520f5564f292b20a3ed",
+    "transferencias-cgr-valparaiso-1169": "43e059ef06ec9769941b34588bbe54ea15b1cfb904b174e8fc35cd9c2a3c97f3",
+    "transferencias-manual-historico": "5c3ea54c85b41dacbdb7f77e4368b037e060ac85122e9b20f31ff2402c7cb695",
+    "transferencias-providencia-rendiciones": "c150772e4c03f12c2afbeb6eba780efd59818edb262e1402b6e77fb03857178e"
+  },
+  "sha256_muestras": "d2fe7a7c5b341524b6138e84e838040759c7615b6cc24a26abccc92c447d52bf",
+  "pdf": {
+    "transferencias-lagoverde-901": {
+      "url": "https://lagoverdeaysen.cl/documentos/07.Acto%20con%20efecto%20sobre%20terceros/Convenios_/2025/d3b016ff-c21a-42f7-9153-7dc15d4e8d0a.pdf",
+      "robots_http": 404,
+      "bytes": 821855,
+      "paginas": 20,
+      "sha256": "4e327a25664238217566a4b5b94b6b4b95f243e5fc0c6eb23968d1f96e822f6a",
+      "selectores": [
+        {
+          "pagina": 1,
+          "modo": "texto",
+          "patron": "decreto: n[°o] (\\d+) lago verde,? (\\d+ de noviembre de \\d{4})",
+          "campos": [
+            [
+              "decreto_municipal",
+              "texto"
+            ],
+            [
+              "fecha_decreto_municipal",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 1,
+          "modo": "texto",
+          "patron": "apruebase, en todas sus partes, el convenio de transferencia de recursos celebrado entre el (gobierno regional de aysen) y la (municipalidad de lago verde)",
+          "campos": [
+            [
+              "otorgante",
+              "texto"
+            ],
+            [
+              "receptor",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 1,
+          "modo": "texto",
+          "patron": "rendicion electronica de cuentas - (sisrec),",
+          "campos": [
+            [
+              "mecanismo_de_rendicion_exigido",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 2,
+          "modo": "texto",
+          "patron": "^(\\d{4}) / (\\d{2}-\\d{2}-\\d{4}) aprueba convenio",
+          "campos": [
+            [
+              "resolucion_afecta_gore",
+              "numero_acto"
+            ],
+            [
+              "fecha_resolucion_gore",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 2,
+          "modo": "texto",
+          "patron": "codigo bip n[°o] (\\d{8}-\\d)",
+          "campos": [
+            [
+              "bip",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 9,
+          "modo": "texto",
+          "patron": "tomado de razon.{0,100}? fecha: (\\d{2}/\\d{2}/\\d{4})",
+          "campos": [
+            [
+              "fecha_toma_de_razon_en_acto",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 10,
+          "modo": "texto",
+          "patron": "el costo total del programa es de hasta m\\$(\\d{3}\\.\\d{3})",
+          "campos": [
+            [
+              "monto_maximo_convenido_clp",
+              "miles_clp"
+            ]
+          ]
+        },
+        {
+          "pagina": 18,
+          "modo": "texto",
+          "patron": "transfierase,.{0,370}? a la municipalidad de lago verde,.{0,270}? el monto de hasta m\\$(\\d{3}\\.\\d{3})",
+          "campos": [
+            [
+              "monto_maximo_autorizado_2025_clp",
+              "miles_clp"
+            ]
+          ]
+        },
+        {
+          "pagina": 18,
+          "modo": "texto",
+          "patron": "al subtitulo (\\d{2}, item \\d{2}, asignacion \\d{3})",
+          "campos": [
+            [
+              "imputacion",
+              "imputacion"
+            ]
+          ]
+        }
+      ]
+    },
+    "transferencias-conchali-673": {
+      "url": "https://www.conchalitransparencia.cl/Actos%20y%20Resoluciones%20con%20efectos%20a%20terceros/CONVENIOS/2025/DE_673.pdf",
+      "robots_http": 404,
+      "bytes": 5998789,
+      "paginas": 25,
+      "sha256": "e80fcec8831c10c94e9c294937c08f34934e6549df00221733a8496808baa084",
+      "selectores": [
+        {
+          "pagina": 1,
+          "modo": "ocr",
+          "patron": "conchali, (\\d{2} jun \\d{4}) decreto exento",
+          "campos": [
+            [
+              "fecha_decreto_municipal",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 5,
+          "modo": "ocr",
+          "patron": "codigo bip n[°o] (\\d{8}-\\d) resolucion exenta n[°o]: (\\d+)",
+          "campos": [
+            [
+              "bip",
+              "texto"
+            ],
+            [
+              "resolucion_exenta_gore",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 5,
+          "modo": "ocr",
+          "patron": "(?<!\\d)(\\d{2}-\\d{2}-\\d{4})(?!\\d)",
+          "campos": [
+            [
+              "fecha_resolucion_gore",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 6,
+          "modo": "ocr",
+          "patron": "por un monto de \\$ (\\d{3}\\.\\d{3}\\.\\d{3})",
+          "campos": [
+            [
+              "monto_aprobado_clp",
+              "entero"
+            ]
+          ]
+        },
+        {
+          "pagina": 6,
+          "modo": "ocr",
+          "patron": "apruebese el convenio de transferencia de recursos, celebrado el (\\d+ de enero de \\d{4}), entre el (gobierno regional metropolitano) y la (municipalidad de conchali)",
+          "campos": [
+            [
+              "fecha_convenio",
+              "fecha"
+            ],
+            [
+              "otorgante",
+              "texto"
+            ],
+            [
+              "receptor",
+              "texto"
+            ]
+          ]
+        }
+      ]
+    },
+    "transferencias-minvu-sanvicente-211": {
+      "url": "https://documentos.minvu.cl/server/api/core/bitstreams/a4436aef-c1c1-4e46-a555-f46abca3500e/content",
+      "robots_http": 200,
+      "bytes": 1683314,
+      "paginas": 3,
+      "sha256": "1c3a910e4520b434878b9c0aa0fe586cff11e129ac85952e721de33192645699",
+      "selectores": [
+        {
+          "pagina": 1,
+          "modo": "ocr",
+          "patron": "fecha: (\\d \\d mar \\d{4}) aprueba nueva vigencia de convenio",
+          "campos": [
+            [
+              "fecha_resolucion",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 1,
+          "modo": "ocr",
+          "patron": "convenio ['\\\"]?(central oriente)['\\\"], suscrito entre la (secretaria regional ministerial de vivienda y urbanismo region de o'higgins), y la ilustre (municipalidad de san vicente)",
+          "campos": [
+            [
+              "convenio",
+              "texto"
+            ],
+            [
+              "otorgante",
+              "seremi"
+            ],
+            [
+              "receptor",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 3,
+          "modo": "ocr",
+          "patron": "nueva fecha de termino el (\\d+ de junio de \\d{4})",
+          "campos": [
+            [
+              "termino_fijado_en_resolucion",
+              "fecha"
+            ]
+          ]
+        }
+      ]
+    },
+    "transferencias-cgr-valparaiso-1169": {
+      "url": "https://www.sernatur.cl/transparencia/archivos/arch-auditoria/Informefinalregional.pdf",
+      "robots_http": 200,
+      "bytes": 29103253,
+      "paginas": 77,
+      "sha256": "1bc273a2186cb650efcb83f3e69e574835798265dd07d9ee9c5f2a6ac1987d2d",
+      "selectores": [
+        {
+          "pagina": 1,
+          "modo": "ocr",
+          "patron": "numero de informe: (\\d\\.\\d{3}/\\d{4}) (\\d+ de febrero de \\d{4})",
+          "campos": [
+            [
+              "informe",
+              "informe"
+            ],
+            [
+              "fecha_informe",
+              "fecha"
+            ]
+          ]
+        },
+        {
+          "pagina": 48,
+          "modo": "ocr_filas",
+          "patron": "que el sernatur de valparaiso no cuenta con el respaldo documental.{0,600}? codigo bip n[°o] (\\d{8}-\\d)",
+          "campos": [
+            [
+              "bip_programa",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 48,
+          "modo": "ocr_filas",
+          "patron": "(el tabo) festival las letras invaden el tabo (\\d{2}\\.\\d{3}\\.\\d{3}) (\\d{2}\\.\\d{3}\\.\\d{3})",
+          "campos": [
+            [
+              "filas.0.receptor",
+              "comuna"
+            ],
+            [
+              "filas.0.monto_transferido_segun_informe_clp",
+              "entero"
+            ],
+            [
+              "filas.0.monto_gastado_segun_tabla_clp",
+              "entero"
+            ]
+          ]
+        },
+        {
+          "pagina": 48,
+          "modo": "ocr_filas",
+          "patron": "(puchuncavi) semana campichana (\\d\\.\\d{3}\\.\\d{3}) (\\d\\.\\d{3}\\.\\d{3})",
+          "campos": [
+            [
+              "filas.1.receptor",
+              "comuna"
+            ],
+            [
+              "filas.1.monto_transferido_segun_informe_clp",
+              "entero"
+            ],
+            [
+              "filas.1.monto_gastado_segun_tabla_clp",
+              "entero"
+            ]
+          ]
+        }
+      ]
+    },
+    "transferencias-manual-historico": {
+      "url": "https://energia.gob.cl/sites/default/files/registros_19862_manual_usuario.pdf",
+      "robots_http": 200,
+      "bytes": 2977308,
+      "paginas": 66,
+      "sha256": "e01907de2bd33588cf02684e32ad0aa1ff15691ddd715c4be6bfc1bf910abdae",
+      "selectores": [
+        {
+          "pagina": 28,
+          "modo": "ocr_filas",
+          "patron": "\\b(475512)\\b.{0,200}? (\\d{2}/\\d{2}/\\d{4}) (?:\\$ )?(\\d\\.\\d{3}\\.\\d{3})",
+          "campos": [
+            [
+              "figura_35.folio",
+              "texto"
+            ],
+            [
+              "figura_35.fecha_ingreso",
+              "fecha"
+            ],
+            [
+              "figura_35.monto_clp",
+              "entero"
+            ]
+          ]
+        },
+        {
+          "pagina": 29,
+          "modo": "ocr",
+          "patron": "numero de folio : (\\d+) clasificacion : cultura fecha decreto (no disponible) fecha de ingreso : (\\d{2}/\\d{2}/\\d{4}) estado actual : (ingresada)",
+          "campos": [
+            [
+              "figura_36.folio",
+              "texto"
+            ],
+            [
+              "figura_36.fecha_decreto_en_ficha",
+              "sin_dato"
+            ],
+            [
+              "figura_36.fecha_ingreso",
+              "fecha"
+            ],
+            [
+              "figura_36.estado_en_ficha",
+              "texto"
+            ]
+          ]
+        },
+        {
+          "pagina": 29,
+          "modo": "ocr",
+          "patron": "monto total :\\$ (\\d\\.\\d{3}\\.\\d{3}) monto real utilizado : (no registrado)",
+          "campos": [
+            [
+              "figura_36.monto_clp",
+              "entero"
+            ],
+            [
+              "figura_36.monto_utilizado_en_ficha_clp",
+              "sin_dato"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

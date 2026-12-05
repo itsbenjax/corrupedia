@@ -1,0 +1,117 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "12101",
+  "region_cut": "12",
+  "region": "Magallanes y de la Antártica Chilena",
+  "comuna_asiento": "Punta Arenas",
+  "entidad": "Municipalidad de Punta Arenas",
+  "comunas_administradas": [
+    {
+      "cut": "12101",
+      "nombre": "Punta Arenas"
+    }
+  ],
+  "familias": {
+    "sitio": "descubierta",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "muestra reproducida",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "sin muestra en este corte",
+    "actos": "sin muestra en este corte",
+    "obras": "sin muestra en este corte",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12101; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12101; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12101; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12101; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 241, id 13132, rol F303-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU239 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU239"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-1.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2355-7-LP26 · publicado 2026-02-20 · institución 86580 · unidad CL-MP-3348 · adjudicaciones activas 9633369"
+    },
+    {
+      "familia": "adjudicaciones",
+      "estado": "muestra reproducida",
+      "fuente": "compras-ocds",
+      "evidencia": "knowledge/dominios/compras/territorial/lote-1.jsonl",
+      "localizador": "Ejercicio 2026 · OCDS 2355-7-LP26 · publicado 2026-02-20 · institución 86580 · unidad CL-MP-3348 · adjudicaciones activas 9633369"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 117 · institución 86580 en directorio · 1459 OC"
+    },
+    {
+      "familia": "sitio",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-12101",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "12101 | https://www.puntaarenas.cl | robots respondió HTML"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "12101",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

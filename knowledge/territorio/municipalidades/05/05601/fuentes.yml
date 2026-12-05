@@ -1,0 +1,145 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "05601",
+  "region_cut": "05",
+  "region": "Valparaíso",
+  "comuna_asiento": "San Antonio",
+  "entidad": "Municipalidad de San Antonio",
+  "comunas_administradas": [
+    {
+      "cut": "05601",
+      "nombre": "San Antonio"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "muestra reproducida",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "descubierta",
+    "actos": "descubierta",
+    "obras": "descubierta",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/05.csv",
+      "localizador": "CUT 05601; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/05.csv",
+      "localizador": "CUT 05601; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/05.csv",
+      "localizador": "CUT 05601; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/05.csv",
+      "localizador": "CUT 05601; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 281, id 13173, rol F344-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU280 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU280"
+    },
+    {
+      "familia": "compras",
+      "estado": "muestra reproducida",
+      "fuente": "compras-territorial-agregado-2025",
+      "evidencia": "knowledge/dominios/compras/territorial/agregado-2025.json",
+      "localizador": "Ejercicio 2025 · fila CSV 69 · institución 100318 en directorio · 1899 OC"
+    },
+    {
+      "familia": "actos",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/municipalidad/concejo-civil/guia-de-uso-actas-cosoc.html"
+    },
+    {
+      "familia": "compras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.mercadopublico.cl/Home"
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/municipalidad/cuenta-publica.html"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/unidades-municipales/obras/departamento-de-permisos-de-edificacion.html"
+    },
+    {
+      "familia": "presupuesto",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/unidades-municipales/secpla/planificacion-del-presupuesto-municipal.html"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "05601 | https://www.sanantonio.cl | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-05601",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.sanantonio.cl/unidades-municipales/secretaria/oficina-de-transparencia.html"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "05601",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

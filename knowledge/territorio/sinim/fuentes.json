@@ -19,5 +19,26 @@
     "evidencia": "knowledge/territorio/sinim/2025/piloto.json",
     "responsable": "Integración / Astra",
     "alternativa": "En Datos Municipales seleccionar año 2025, variables del README y territorio. Descargar planilla Excel."
+  },
+  {
+    "id": "territorio-bcn-sanpablo-gasto-2025",
+    "organismo": "Biblioteca del Congreso Nacional, SIIT; fuente declarada SINIM/SUBDERE",
+    "familia": "Gastos municipales y contraste de unidad",
+    "cut": "10307",
+    "entrada": "https://www.bcn.cl/siit/reportescomunales/",
+    "endpoint": "https://www.bcn.cl/siit/reportescomunales/reporpdf.html?anno=2026&idcom=10307",
+    "metodo": "Lectura pública del informe HTML de BCN, tabla 6.4",
+    "formato": "HTML, vista de impresión",
+    "granularidad": "Comuna × concepto de gasto × ejercicio",
+    "periodo": "2023–2025, edición de reportes 2026",
+    "paginacion": "Una vista HTML, sección 6.4",
+    "limites": "El rubro de viáticos combina planta y contrata y comparte origen SINIM. No mide personas ni acredita el valor de IRH05.",
+    "licencia": "Condiciones de BCN por producto pendientes; solo referencia y selector.",
+    "estado": "verificada",
+    "fecha": "2026-12-05",
+    "huella": "",
+    "evidencia": "knowledge/territorio/sinim/README.md",
+    "responsable": "Integración/Astra",
+    "alternativa": "Cotejar la cuenta pública o una certificación agregada municipal de la planta efectiva en 2025, sin nóminas."
   }
 ]

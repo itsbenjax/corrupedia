@@ -1,0 +1,145 @@
+{
+  "version": "2026-12-05",
+  "municipio_cut": "12402",
+  "region_cut": "12",
+  "region": "Magallanes y de la Antártica Chilena",
+  "comuna_asiento": "Torres del Paine",
+  "entidad": "Municipalidad de Torres del Paine",
+  "comunas_administradas": [
+    {
+      "cut": "12402",
+      "nombre": "Torres del Paine"
+    }
+  ],
+  "familias": {
+    "sitio": "verificada",
+    "transparencia": "descubierta",
+    "presupuesto": "muestra reproducida",
+    "ejecucion": "muestra reproducida",
+    "transferencias_agregadas": "muestra reproducida",
+    "transferencias_registradas": "sin muestra en este corte",
+    "transferencias_instrumentos": "sin muestra en este corte",
+    "compras": "sin muestra en este corte",
+    "adjudicaciones": "sin muestra en este corte",
+    "pago_contrato": "sin muestra en este corte",
+    "cuenta_publica": "descubierta",
+    "actos": "muestra reproducida",
+    "obras": "verificada",
+    "iniciativas": "sin muestra en este corte",
+    "dotacion": "muestra reproducida",
+    "remuneraciones": "sin muestra en este corte",
+    "mandato": "sin muestra en este corte",
+    "fiscalizacion_ta": "muestra reproducida"
+  },
+  "fuentes": [
+    {
+      "familia": "presupuesto",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12402; ejercicio 2025; columnas BPIGM, BPVGM"
+    },
+    {
+      "familia": "ejecucion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12402; ejercicio 2025; columnas IADM11"
+    },
+    {
+      "familia": "transferencias_agregadas",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12402; ejercicio 2025; columnas IADM60"
+    },
+    {
+      "familia": "dotacion",
+      "estado": "muestra reproducida",
+      "fuente": "mun-sinim-agregados-2025",
+      "evidencia": "knowledge/territorio/sinim/2025/12.csv",
+      "localizador": "CUT 12402; ejercicio 2025; columnas IRH05"
+    },
+    {
+      "familia": "fiscalizacion_ta",
+      "estado": "muestra reproducida",
+      "fuente": "mun-cplt-fiscalizacion-111",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/fiscalizaciones.csv",
+      "localizador": "Proceso 111, fila 326, id 13218, rol F389-26"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "mun-cplt-directorio",
+      "evidencia": "knowledge/dominios/transparencia/2026-12-05/directorio.csv",
+      "localizador": "MU325 | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU325"
+    },
+    {
+      "familia": "actos",
+      "estado": "muestra reproducida",
+      "fuente": "portales-torres-ordenanza-562",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "documento | Tabla de ordenanzas, fila del Decreto 562. Extracto público en HTML, sin cotejar el PDF íntegro | https://www.munitorresdelpaine.cl/ordenanzas-municipales/"
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-12402",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.munitorresdelpaine.cl/cuentas-publicas/"
+    },
+    {
+      "familia": "cuenta_publica",
+      "estado": "descubierta",
+      "fuente": "portales-torres-cuenta-2019",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "documento | Cuenta Pública 2019, portada y primeras 5 páginas | https://www.munitorresdelpaine.cl/Portal%20TA/Otros%20Antecedentes/CUENTA%20PUBLICA/Cuenta%20Publica%202019.pdf"
+    },
+    {
+      "familia": "obras",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-12402",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino sin consulta | https://www.munitorresdelpaine.cl/dom/"
+    },
+    {
+      "familia": "obras",
+      "estado": "verificada",
+      "fuente": "portales-torres-obras-plan",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "ficha | Publicación técnica del plan seccional; urbanismo y planificación | https://www.munitorresdelpaine.cl/actualizacion-plan-seccional/"
+    },
+    {
+      "familia": "obras",
+      "estado": "verificada",
+      "fuente": "portales-torres-tres-pasos-obra",
+      "evidencia": "knowledge/territorio/portales/evidencia-muestras.json",
+      "localizador": "publicacion | Comunicado municipal sobre pavimentación de Vialidad, 5,7 km y monto de inversión declarado. Publicación institucional | https://www.munitorresdelpaine.cl/inauguran-nuevo-pavimento-de-sector-tres-pasos/"
+    },
+    {
+      "familia": "sitio",
+      "estado": "verificada",
+      "fuente": "portales-sitio-12402",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "12402 | https://www.munitorresdelpaine.cl/ | verificada"
+    },
+    {
+      "familia": "transparencia",
+      "estado": "descubierta",
+      "fuente": "portales-sitio-12402",
+      "evidencia": "knowledge/territorio/portales/evidencia-portadas.json",
+      "localizador": "ENLACE EN PORTADA. Destino restringido y sin consulta en esta ronda | https://www.portaltransparencia.cl/PortalPdT/directorio-de-organismos-regulados/?org=MU325"
+    }
+  ],
+  "cartografia": {
+    "edicion": "DPA MOP 2018",
+    "fuente_atributos": "territorio-mop-dpa-claves-2018",
+    "comunas": [
+      {
+        "cut": "12402",
+        "presente_en_atributos": true,
+        "fuente_poligono_probado": null
+      }
+    ]
+  }
+}

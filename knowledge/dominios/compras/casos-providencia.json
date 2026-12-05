@@ -284,6 +284,10 @@
     "total_pagado": null,
     "devengado": null,
     "pagos": [],
+    "evidencia_busqueda_pago": {
+      "fuente": "gasto-providencia-libro-oct",
+      "selector": "Libro diario de octubre de 2026, búsqueda textual del código exacto 2490-54-LE26"
+    },
     "organo_comprador": "CL-MP-3482",
     "sistema": "Mercado Público",
     "alcance_busqueda_pago": {
@@ -291,8 +295,8 @@
       "periodos_libro_diario": [
         "2026-10"
       ],
-      "resultado": "Búsqueda de código exacto en el libro de octubre; sin egreso vinculado. Las obras tenían cierre de ofertas en noviembre.",
-      "siguiente_comprobacion": "Después de un acto de adjudicación o contrato firme trazable y un libro correspondiente al nuevo período."
+      "resultado": "El llamado se publicó el 18-06-2026 y el cierre OCDS fue el 09-07-2026. La readjudicación del 09-10-2026 (EX 1689, resolutivos 2 y 5) prevé una concesión sin costo municipal. El código exacto no apareció en el libro diario de octubre de 2026; ese fue el único mes revisado para este expediente.",
+      "siguiente_comprobacion": "Localizar el contrato de readjudicación y sus modificaciones en el índice municipal. Si algún acto documenta una obligación de gasto, buscar sus claves en el libro del período correspondiente."
     }
   },
   {

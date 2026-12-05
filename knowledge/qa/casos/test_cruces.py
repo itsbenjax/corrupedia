@@ -24,7 +24,9 @@ class CasosDeCruce(unittest.TestCase):
         self.assertEqual(estado_http(403), "restringida")
         self.assertEqual(estado_http(200, acceso_restringido=True), "restringida")
         self.assertEqual(estado_http(200), "descubierta")
-        self.assertEqual(estado_http(200, contenido_esperado=True), "verificada")
+        self.assertEqual(estado_http(200, contenido_esperado=True), "descubierta")
+        self.assertEqual(estado_http(200, contenido_esperado=True, acceso_restringido=True), "restringida")
+        self.assertEqual(estado_http(200, contenido_esperado=True, acceso_restringido=False), "verificada")
 
     def test_documento_corregido_con_corte_historico(self):
         anterior = dict(expediente="X", id="D1", reemplaza=None, fecha="2025-01-01",
@@ -65,12 +67,15 @@ class CasosDeCruce(unittest.TestCase):
         m = dict(moneda="CLP", importe="100", etapa="pago ejecutado", respaldo_vinculo=prueba,
                  fuente_pago="tesorería", organo_pagador="Órgano", ejercicio=2026, id_egreso="0008", linea="01")
         for variante in (dict(id_egreso=8), dict(id_egreso="00-08"), dict(id_egreso="00\u200b08"),
-                         dict(organo_pagador="Organo")):
+                         dict(organo_pagador="Organo"), dict(id_egreso="08\u3164"),
+                         dict(id_egreso="\u043008"), dict(id_egreso="\u066008")):
             with self.subTest(variante=variante), self.assertRaises(ValueError):
                 pagos_documentados(c, [m, dict(m, **variante)], "CLP")
         with self.assertRaises(ValueError):
             pagos_documentados(c, [dict(m, importe="12.875.443")], "CLP")
-        for omitido in (dict(importe=0), dict(respaldo_vinculo=dict(prueba, valor="OC-12")),
+        with self.assertRaises(ValueError):
+            pagos_documentados(c, [dict(m, importe=10.3)], "CLP")
+        for omitido in (dict(importe=0), dict(fuente_pago=" "), dict(fuente_pago=True), dict(respaldo_vinculo=dict(prueba, valor="OC-12")),
                         dict(contrato=Contrato("X", "Órgano", "P2", "C2"))):
             self.assertEqual(pagos_documentados(c, [dict(m, **omitido)], "CLP"), ("Pago no verificado", None))
 
